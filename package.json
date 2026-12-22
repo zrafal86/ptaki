@@ -23,5 +23,9 @@
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^9.2.0"
+  },
+  "overrides": {
+    "plist": "^5.2.2",
+    "node-html-parser": "^9.0.22"
   }
 }
