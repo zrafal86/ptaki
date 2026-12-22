@@ -5,6 +5,13 @@
   maskable-512.png             pełne tło, sowa w bezpiecznym kole 80% (Android)
   apple-touch-icon.png         180 px, pełne tło (iOS sam zaokrągla rogi)
 
+oraz źródła dla aplikacji w resources/ (npm run assets → ikony i ekran startowy Androida i iOS):
+
+  icon-only.png                1024 px, pełne tło
+  icon-foreground.png          1024 px, przezroczyste tło (ikona adaptacyjna Androida, strefa 66%)
+  icon-background.png          1024 px, samo tło
+  splash.png, splash-dark.png  2732 px, ikona na jasnym tle aplikacji
+
 Uruchom: .venv/bin/python tools/make_icons.py
 """
 import os
@@ -12,6 +19,7 @@ from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "assets", "icons")
+RES = os.path.join(ROOT, "resources")
 SS = 1024  # rysujemy duże i pomniejszamy, żeby krawędzie były gładkie
 
 MOSS, MOSS_LIGHT = "#2f6b3a", "#3f8049"
@@ -55,16 +63,23 @@ def owl(d, scale):
         d.ellipse(box(x - 0.045, 0.79, x + 0.045, 0.835), fill=SUN)
 
 
-def render(size, scale, rounded):
+def render(size, scale, rounded, bg=True):
     im = Image.new("RGBA", (SS, SS), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     if rounded:
         d.rounded_rectangle([0, 0, SS - 1, SS - 1], radius=SS * 0.22, fill=MOSS)
-    else:
+    elif bg:
         d.rectangle([0, 0, SS, SS], fill=MOSS)
     owl(d, scale)
     im = im.resize((size, size), Image.LANCZOS)
-    return im if rounded else im.convert("RGB")
+    return im if rounded or not bg else im.convert("RGB")
+
+
+def splash(size=2732, icon=760):
+    im = Image.new("RGB", (size, size), "#f5f1e6")
+    ic = render(icon, 0.92, True)
+    im.paste(ic, ((size - icon) // 2, (size - icon) // 2), ic)
+    return im
 
 
 os.makedirs(OUT, exist_ok=True)
@@ -76,3 +91,12 @@ for name, size, scale, rounded in (
 ):
     render(size, scale, rounded).save(os.path.join(OUT, name), optimize=True)
     print("assets/icons/" + name)
+
+os.makedirs(RES, exist_ok=True)
+render(1024, 0.86, False).save(os.path.join(RES, "icon-only.png"))
+render(1024, 0.70, False, bg=False).save(os.path.join(RES, "icon-foreground.png"))
+Image.new("RGB", (1024, 1024), MOSS).save(os.path.join(RES, "icon-background.png"))
+sp = splash()
+sp.save(os.path.join(RES, "splash.png"))
+sp.save(os.path.join(RES, "splash-dark.png"))
+print("resources/: icon-only, icon-foreground, icon-background, splash, splash-dark")

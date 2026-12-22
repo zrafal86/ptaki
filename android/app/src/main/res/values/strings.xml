@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Przyrodnik</string>
+    <string name="title_activity_main">Przyrodnik</string>
+    <string name="package_name">pl.inzordaz.rafal.ptaki</string>
+    <string name="custom_url_scheme">pl.inzordaz.rafal.ptaki</string>
+</resources>

@@ -5,3 +5,7 @@ assets/audio/_raw*
 
 # workflow GitHub Pages (globalny gitignore wyklucza .github)
 !.github/
+
+# Capacitor / npm
+node_modules/
+www/

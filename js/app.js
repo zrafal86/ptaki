@@ -43,8 +43,13 @@
   const MONTHS_SHORT = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
   const ROUND = 10;
 
-  // Strona z serwera (GitHub Pages) – w odróżnieniu od pliku otwartego z dysku (file://)
-  const WEB = /^https?:$/.test(location.protocol);
+  // Aplikacja z Google Play / App Store (Capacitor): tylko tam istnieje most do wtyczek natywnych
+  const CAP = window.Capacitor;
+  const NATIVE = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform() && CAP.registerPlugin);
+  const plugin = (name) => (NATIVE ? CAP.registerPlugin(name) : null);
+  const TTS = plugin("TextToSpeech"), PREFS = plugin("Preferences"), SHARE = plugin("Share");
+  // Strona z serwera (GitHub Pages) – w odróżnieniu od pliku z dysku (file://) i od aplikacji
+  const WEB = /^https?:$/.test(location.protocol) && !NATIVE;
   const ALL = [];
   const BY_ID = {};
   for (const [gid, g] of Object.entries(GROUPS)) {
@@ -66,8 +71,13 @@
   function safeLoad() {
     try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; }
   }
+  // W aplikacji postępy mają też kopię w pamięci natywnej (iOS potrafi wyczyścić localStorage).
+  // Zapis do niej czeka, aż przy starcie sprawdzimy, czy nie trzeba z niej czegoś odtworzyć.
+  let prefsReady = !PREFS || !!localStorage.getItem(STORE_KEY);
   function save() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (e) { /* tryb prywatny */ }
+    const json = JSON.stringify(S);
+    try { localStorage.setItem(STORE_KEY, json); } catch (e) { /* tryb prywatny */ }
+    if (PREFS && prefsReady) PREFS.set({ key: STORE_KEY, value: json }).catch(() => {});
   }
 
   // ---------- Narzędzia ----------
@@ -99,6 +109,10 @@
   }
   if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   function speak(text) {
+    if (TTS) { // WebView Androida nie ma speechSynthesis – w aplikacji mówi system
+      TTS.stop().catch(() => {}).then(() => TTS.speak({ text, lang: "pl-PL", rate: 0.95, category: "playback" })).catch(() => {});
+      return;
+    }
     if (!("speechSynthesis" in window)) return;
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
@@ -125,7 +139,7 @@
     audio.currentTime = 0;
     audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
   }
-  function stopSound() { audio.pause(); setPlaying(false); audioBtn = null; if ("speechSynthesis" in window) speechSynthesis.cancel(); }
+  function stopSound() { audio.pause(); setPlaying(false); audioBtn = null; if (TTS) TTS.stop().catch(() => {}); else if ("speechSynthesis" in window) speechSynthesis.cancel(); }
   const playerHTML = (it) => hasSlot(it, "sound") ? `
     <div class="player">
       <button class="btn round sky" data-play="${esc(it.media.sound.f)}" aria-label="Odtwórz głos: ${esc(it.name)}">▶</button>
@@ -168,7 +182,7 @@
     if (page === "album") return renderAlbum();
     if (page === "rodzic") return renderParents();
     if (page === "autorzy") return renderCredits();
-    if (page === "offline") return renderOffline();
+    if (page === "offline" && !NATIVE) return renderOffline();
     return renderHome();
   }
   window.addEventListener("hashchange", route);
@@ -595,9 +609,10 @@
     app.innerHTML = `
       <div class="section-head"><div><h1>🎒 Wyprawa w teren – ${MONTHS[m - 1]}</h1>
         <p class="lead">${seName} na Pomorzu Zachodnim. Zabierz tę listę na spacer do parku, lasu albo nad wodę. Zaznacz, co udało się zobaczyć – za każde spotkanie dostajesz gwiazdkę!</p></div>
-        <div class="head-btns"><button class="btn alt" onclick="window.print()">🖨️ Wydrukuj kartę</button>
+        <div class="head-btns">${SHARE ? `<button class="btn alt" id="share-list">📤 Wyślij listę</button>`
+          : `<button class="btn alt" onclick="window.print()">🖨️ Wydrukuj kartę</button>`}
         ${CAN_CACHE ? `<a class="btn alt" href="#offline">📲 Bez zasięgu</a>` : ""}</div></div>
-      <h2>Zadania na ${seName.toLowerCase()}</h2>
+      <h2>Zadania na ${{ zima: "zimę", wiosna: "wiosnę", lato: "lato", jesien: "jesień" }[se]}</h2>
       <div class="tasks">${SEASON_TASKS[se].map(([e, t, d]) => `<div class="card task"><div class="e" aria-hidden="true">${e}</div><div><h3>${t}</h3>${d}</div></div>`).join("")}</div>
       <h2>🐦 Ptaki, które teraz spotkasz (${birds.length})</h2>${list(birds)}
       <h2 style="margin-top:22px">🦊 Zwierzęta i ich ślady</h2>${list(animals)}
@@ -608,6 +623,14 @@
       c.closest(".check").classList.toggle("done", c.checked);
       save();
     }));
+    // W aplikacji nie ma drukowania – lista idzie do udostępniania (wiadomość, notatka, drukarka)
+    $("#share-list")?.addEventListener("click", () => {
+      const lines = (title, items) => [title, ...items.map((it) => `${S.field[it.id] ? "☑" : "☐"} ${it.name}`)].join("\n");
+      SHARE.share({
+        title: `Wyprawa w teren – ${MONTHS[m - 1]}`,
+        text: [`🎒 Wyprawa w teren – ${MONTHS[m - 1]}`, lines("🐦 Ptaki", birds), lines("🦊 Zwierzęta", animals), lines("🌳 Drzewa", trees)].join("\n\n"),
+      }).catch(() => {});
+    });
   }
 
   // ---------- Album ----------
@@ -834,11 +857,37 @@
     offlineStatus();
   }
 
+  // ---------- Aplikacja: bramka dla rodzica ----------
+  // Aplikacje dla dzieci (App Store – Kids, Google Play – Families) nie mogą wypuszczać dziecka
+  // poza aplikację bez sprawdzenia, czy to dorosły.
+  if (NATIVE) {
+    $("#offline-link")?.remove();
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest?.("a[href]");
+      if (!a || !/^https?:/i.test(a.getAttribute("href"))) return;
+      e.preventDefault();
+      const x = 6 + Math.floor(Math.random() * 4), y = 6 + Math.floor(Math.random() * 4);
+      const ans = window.prompt(`Ten link otworzy przeglądarkę.\nPytanie dla rodzica: ile to ${x} × ${y}?`);
+      if (ans !== null && +ans.trim() === x * y) window.open(a.href, "_blank");
+    }, true);
+  }
+
   // ---------- Start ----------
   const lv = $("#level");
   lv.value = String(S.level);
   lv.addEventListener("change", () => { S.level = +lv.value; save(); route(); });
   $("#star-count").textContent = S.stars;
+  if (PREFS && !prefsReady) {
+    PREFS.get({ key: STORE_KEY }).then(({ value }) => {
+      prefsReady = true;
+      if (!value) return;
+      Object.assign(S, JSON.parse(value));
+      save();
+      lv.value = String(S.level);
+      $("#star-count").textContent = S.stars;
+      route();
+    }).catch(() => { prefsReady = true; });
+  }
   document.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && $("[data-next]") && document.activeElement?.tagName !== "BUTTON") $("[data-next]").click();
   });

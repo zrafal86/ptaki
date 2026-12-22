@@ -25,11 +25,7 @@ jobs:
 
       - name: Złóż stronę (tylko pliki potrzebne w przeglądarce)
         run: |
-          mkdir _site
-          cp -r index.html manifest.webmanifest sw.js css js _site/
-          mkdir _site/assets
-          cp -r assets/img assets/audio assets/icons _site/assets/
-          rm -rf _site/assets/audio/_raw*
+          node tools/build_web.mjs _site
           du -sh _site
 
       - uses: actions/configure-pages@v5

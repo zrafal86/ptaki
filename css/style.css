@@ -22,6 +22,18 @@
 }
 
 * { box-sizing: border-box; }
+/* Wcięcia ekranu (notch, pasek stanu, pasek gestów): w aplikacji Capacitor na Androidzie podaje
+   --safe-area-inset-*, gdzie indziej działa env(); na zwykłej stronie wszystko to 0. */
+:root {
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --sal: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+  --sar: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+}
+/* tło pod paskiem stanu, żeby przewijana treść nie wchodziła pod zegar */
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: var(--sat); z-index: 20; background: var(--bg);
+}
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; font-family: var(--font); color: var(--ink); background: var(--bg);
@@ -40,12 +52,15 @@ button, select { font: inherit; color: inherit; }
 .top {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 12px clamp(12px, 3vw, 28px); max-width: 1200px; margin: 0 auto;
+  padding-top: calc(12px + var(--sat));
+  padding-left: calc(clamp(12px, 3vw, 28px) + var(--sal)); padding-right: calc(clamp(12px, 3vw, 28px) + var(--sar));
 }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
 .brand-icon { font-size: 34px; }
 .brand-text { font-weight: 900; font-size: 20px; line-height: 1.1; }
 .brand-text small { display: block; font-weight: 700; font-size: 13px; color: var(--muted); }
-.top-right { display: flex; align-items: center; gap: 10px; }
+.top-right { display: flex; align-items: center; gap: 10px; flex: none; }
+.brand { min-width: 0; }
 .level-pick select {
   border: 2px solid var(--line); background: var(--paper); border-radius: 999px;
   padding: 8px 14px; font-weight: 800; cursor: pointer;
@@ -59,7 +74,7 @@ button, select { font: inherit; color: inherit; }
 @keyframes bump { 40% { transform: scale(1.25); } }
 
 .tabs {
-  position: sticky; top: 0; z-index: 10; display: flex; gap: 6px; justify-content: center;
+  position: sticky; top: var(--sat); z-index: 10; display: flex; gap: 6px;
   padding: 8px; background: rgba(245, 241, 230, .92); backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none;
 }
@@ -67,11 +82,15 @@ button, select { font: inherit; color: inherit; }
   flex: 0 0 auto; text-decoration: none; color: var(--ink); font-weight: 800; padding: 10px 16px;
   border-radius: 999px; border: 2px solid transparent; white-space: nowrap;
 }
+/* środkowanie marginesami, a nie justify-content: center – inaczej przy przewijaniu ucina początek */
+.tabs > :first-child { margin-left: auto; }
+.tabs > :last-child { margin-right: auto; }
 .tabs a:hover { background: var(--paper); }
 .tabs a.on { background: var(--moss); color: #fff; }
 
 main { max-width: 1200px; margin: 0 auto; padding: 18px clamp(12px, 3vw, 28px) 40px; outline: none; }
-.foot { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 12px 40px; }
+main { padding-left: calc(clamp(12px, 3vw, 28px) + var(--sal)); padding-right: calc(clamp(12px, 3vw, 28px) + var(--sar)); }
+.foot { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 12px calc(40px + var(--sab)); }
 .foot p { margin: 6px 0 0; font-size: 12px; }
 
 /* ---------- Elementy wspólne ---------- */
@@ -302,6 +321,15 @@ dialog::backdrop { background: rgba(28, 38, 25, .55); backdrop-filter: blur(3px)
   .mem { grid-template-columns: repeat(3, 1fr); }
   .answers { grid-template-columns: 1fr; }
   .answers.pics { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .top { gap: 8px; }
+  .top-right { gap: 6px; }
+  .brand { gap: 6px; }
+  .brand-icon { font-size: 28px; }
+  .brand-text { font-size: 16px; }
+  .level-pick select, .stars { padding: 6px 10px; font-size: 15px; }
+  .tabs a { padding: 8px 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

@@ -1,0 +1,26 @@
+{
+  "appId": "pl.inzordaz.rafal.ptaki",
+  "appName": "Przyrodnik",
+  "webDir": "www",
+  "backgroundColor": "#f5f1e6",
+  "android": {
+    "backgroundColor": "#f5f1e6"
+  },
+  "ios": {
+    "backgroundColor": "#f5f1e6",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover",
+      "style": "LIGHT"
+    },
+    "SplashScreen": {
+      "launchShowDuration": 600,
+      "launchAutoHide": true,
+      "backgroundColor": "#f5f1e6",
+      "showSpinner": false
+    }
+  }
+}

@@ -36,9 +36,11 @@ tools/fetch_media.py                      pobieranie z Wikimedia Commons
 tools/build_data.py                       składanie js/data.js
 tools/contact_sheet.py                    plansze kontrolne do przeglądu zdjęć
 tools/preview_alts.py                     plansze z alternatywami dla wskazanych slotów
-tools/make_icons.py                       ikony aplikacji (assets/icons)
+tools/make_icons.py                       ikony (assets/icons) i źródła ikon aplikacji (resources/)
+tools/build_web.mjs                       składa stronę do _site/ (Pages) albo www/ (aplikacja, --app)
 manifest.webmanifest, sw.js               aplikacja na telefon (PWA) i działanie bez internetu
 .github/workflows/pages.yml               publikacja na GitHub Pages
+capacitor.config.json, android/, ios/     aplikacja do Google Play i App Store (Capacitor)
 ```
 
 ## GitHub Pages i telefon (PWA)
@@ -91,6 +93,33 @@ Przegląd i poprawki:
 Wybrany plik wpisz do `data/overrides.json`, np. `{"kos.flight": "File:Inny plik.jpg"}`, a `null` usuwa slot.
 Żeby skrypt poszukał czegoś innego, dopisz obecny plik do `data/rejects.json`, usuń wpis z `media.json`
 i uruchom pobieranie ponownie.
+
+## Aplikacja na Androida i iOS (Capacitor)
+
+Ten sam kod strony w natywnej powłoce, identyfikator `pl.inzordaz.rafal.ptaki`. Wszystkie zdjęcia
+i nagrania są w paczce, więc aplikacja działa bez internetu od instalacji. Potrzebne: Node, Android Studio
+(z SDK i JDK 21) oraz Xcode.
+
+```bash
+npm install
+npm run sync        # składa www/ (node tools/build_web.mjs www --app) i kopiuje je do android/ i ios/
+npm run android     # sync + otwiera projekt w Android Studio
+npm run ios         # sync + otwiera projekt w Xcode
+npm run assets      # ikony i ekran startowy z resources/ (po zmianie tools/make_icons.py)
+```
+
+Po każdej zmianie strony lub mediów trzeba uruchomić `npm run sync`.
+
+Różnice w aplikacji (`js/app.js`, `NATIVE`):
+
+- czytanie na głos przez wtyczkę `@capacitor-community/text-to-speech` (WebView Androida nie ma
+  `speechSynthesis`);
+- postępy dziecka mają kopię w `@capacitor/preferences`, bo iOS potrafi wyczyścić `localStorage`;
+- „Wydrukuj kartę” zamienia się w „Wyślij listę” (`@capacitor/share`), bo WebView nie drukuje;
+- nie ma service workera ani strony „Bez zasięgu”;
+- linki na zewnątrz (np. do Wikimedia Commons) są za bramką dla rodzica (proste mnożenie), czego
+  wymagają App Store (kategoria Kids) i Google Play (Families);
+- na iOS dźwięk gra także przy wyciszonym dzwonku (`AVAudioSession` w `AppDelegate.swift`).
 
 ## Licencje
 
