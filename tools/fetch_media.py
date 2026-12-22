@@ -33,6 +33,7 @@ BAD = re.compile(
     r"herbar|painting|sculpture|\bcoin\b|postcard|\bbook\b|\bscan\b|emblem|heraldry|chart|"
     r"poster|cartoon|\btoy\b|figurine|ceramic|banknote|x-ray|microscop|\bsem\b|"
     r"naturalis|zoologische|\bnhm\b|collection of|\(AM LB\d|MWNH|Bestanddeelnr|seebohm|brehm|"
+    r"köhler|kohler|sturm|thomé|lindman|medizinal|botanical|\bflora\b|"
     r"british birds|bird notes|\(1[789]\d\d\)|\bRP-F-|\bpl\.\s?\d|plate\s?\d)", re.I)
 
 GROUP_SLOTS = {
@@ -117,7 +118,8 @@ def parse_info(p, key="imageinfo"):
     ii = (p.get(key) or [None])[0]
     if not ii:
         return None
-    md = ii.get("extmetadata", {})
+    md = ii.get("extmetadata") or {}
+    md = md if isinstance(md, dict) else {}
     g = lambda k: (md.get(k) or {}).get("value", "")
     return {"title": p["title"], "url": ii.get("url"), "thumb": ii.get("thumburl"),
             "mime": ii.get("mime"), "w": ii.get("width"), "h": ii.get("height"),
@@ -189,20 +191,27 @@ SLOT_RX = {
     "bark": r"\bbark\b|trunks?",
     "fruit": r"fruits?|cones\b|seeds|acorns|nuts\b|berries|catkins|arils|samaras?|pods\b|conkers|beechnut",
     "sound": r"audio|sounds|songs|vocali[sz]ations|\bcalls\b",
+    "main": r"habitus|solitary|\(habit\)|\(trees?\)|individual trees",
 }
 SUB_BAD = re.compile(
     r"(illustrat|museum|specimen|herbar|\bmaps?\b|\bart\b|\bdead\b|historical|low quality|disease|"
     r"by country|by location|by month|by season|cultivar|anatomy|protein|microscop|folklore|religion|"
     r"legend|products|dishes|hunting|\bzoos?\b|video|with other species|quality images|valued images|"
-    r"people with|captive|drawings|\bflowers\b)", re.I)
+    r"people with|captive|drawings|\bflowers\b|scars?\b|\bbuds?\b|galls?\b|pests|seedlings?|\bwood\b|roots|"
+    r"sections?\b|stomata|cells\b|nest ?boxes|\bdead\b|fossil|\bart\b)", re.I)
+SLOT_WORD = {"leaf": "leaves", "bark": "bark", "fruit": "fruits?|cones|seeds|acorns", "main": "habitus"}
 
 
 def slot_cats(item, slot, extra=()):
+    """Pasujące podkategorie; najpierw dokładne "Gatunek (leaves)", potem reszta."""
     rx = SLOT_RX.get(slot)
     names = list(extra)
     if rx:
-        names += [c for c in subcats(item["latin"]) if re.search(rx, c, re.I) and not SUB_BAD.search(c)
-                  and c not in names]
+        found = [c for c in subcats(item["latin"]) if re.search(rx, c, re.I) and not SUB_BAD.search(c)
+                 and c not in names]
+        w = SLOT_WORD.get(slot)
+        exact = lambda c: 0 if w and re.fullmatch(rf"{re.escape(item['latin'])} \(({w})\)", c, re.I) else 1
+        names += sorted(found, key=exact)
     return names
 
 
@@ -271,12 +280,25 @@ def save_image(item, slot, info, media, alts=()):
     return True
 
 
+REJECTS = {}   # data/rejects.json: {"id.slot": ["File:...", ...]} – pliki odrzucone przy przeglądzie
+
+
 def fetch_slot(item, slot, spec, media, overrides, pageinfo):
     key = f"{item['id']}.{slot}"
     latin = item["latin"]
     q = item.get("q", {}).get(slot, {})
     cands = []
-    if slot == "main" and not q:
+    rej = set(REJECTS.get(key, []))
+    if pageinfo and pageinfo["title"] in rej:
+        pageinfo = None
+    if slot == "main" and item["group"] == "trees" and not q:
+        for cat in slot_cats(item, "main")[:2]:
+            cands += [c for c in cat_files(cat) if score_image(c) > 0 and c["title"] not in rej]
+            if len(cands) >= 3:
+                break
+        if pageinfo and score_image(dict(pageinfo, rank=0)) > 0:
+            cands.append(pageinfo)
+    elif slot == "main" and not q:
         if pageinfo and score_image(dict(pageinfo, rank=0)) > 0:
             cands.append(pageinfo)
         if not cands:
@@ -297,8 +319,9 @@ def fetch_slot(item, slot, spec, media, overrides, pageinfo):
                     break
     kw = SLOT_RX.get(slot)
     bonus = lambda c: 2 if kw and re.search(kw, c["title"], re.I) else 0
-    ranked = sorted([c for c in cands if score_image(c) > 0], key=lambda c: score_image(c) + bonus(c), reverse=True)
-    if slot == "main" and pageinfo and ranked and ranked[0]["title"] != pageinfo["title"] and pageinfo in cands:
+    ranked = sorted([c for c in cands if score_image(c) > 0 and c["title"] not in rej],
+                    key=lambda c: score_image(c) + bonus(c), reverse=True)
+    if slot == "main" and item["group"] != "trees" and pageinfo and ranked and ranked[0]["title"] != pageinfo["title"] and pageinfo in cands:
         ranked.remove(pageinfo)
         ranked.insert(0, pageinfo)
     for i, best in enumerate(ranked[:3]):
@@ -309,7 +332,7 @@ def fetch_slot(item, slot, spec, media, overrides, pageinfo):
 
 AUDIO_GOOD = re.compile(r"(song|call|singing|roar|howl|bark|rut|bellow|voice|drumming)", re.I)
 AUDIO_BAD = re.compile(r"(spectrogram|interview|speech|pronunciation|music|choir|spoken|lecture|"
-                       r"^file:(pl|en|de|fr|nl)-)", re.I)
+                       r"^file:(pl|en|de|fr|nl)-|^file:ll-q\d|lingua.?libre|wikilucas)", re.I)
 
 
 def audio_url(info):
@@ -424,6 +447,8 @@ def main():
     media = json.load(open(mpath)) if os.path.exists(mpath) else {}
     opath = os.path.join(DATA, "overrides.json")
     overrides = json.load(open(opath)) if os.path.exists(opath) else {}
+    rpath = os.path.join(DATA, "rejects.json")
+    REJECTS.update(json.load(open(rpath)) if os.path.exists(rpath) else {})
     items = [it for it in load_items() if not only or it["id"] in only]
 
     def save():
