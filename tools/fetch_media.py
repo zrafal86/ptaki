@@ -140,10 +140,13 @@ def _props(params, audio):
     return params
 
 
-def search_infos(query, audio=False, limit=20, tries=1):
+SEARCH_TRIES = int(os.environ.get("SEARCH_TRIES", "1"))   # >1: cierpliwie czekaj na przeciążoną wyszukiwarkę
+
+
+def search_infos(query, audio=False, limit=20, tries=None):
     """Wyszukiwarka Commons (CirrusSearch) – tylko jako plan B, bywa przeciążona."""
     d = api(_props({"action": "query", "generator": "search", "gsrsearch": query,
-                    "gsrnamespace": 6, "gsrlimit": limit}, audio), tries=tries)
+                    "gsrnamespace": 6, "gsrlimit": limit}, audio), tries=tries or SEARCH_TRIES)
     out = [parse_info(p, "videoinfo" if audio else "imageinfo") for p in d.get("query", {}).get("pages", [])]
     return sorted([o for o in out if o], key=lambda o: o["rank"])
 
