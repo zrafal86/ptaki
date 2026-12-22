@@ -4,7 +4,7 @@
 js/data.js to zwykły skrypt (window.NATURE = ...), żeby strona działała także
 po otwarciu index.html prosto z dysku (file://), bez serwera.
 """
-import json, os
+import hashlib, json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -23,9 +23,13 @@ for g in ("birds", "animals", "trees"):
             if k.startswith("_") or not k.startswith(it["id"] + "."):
                 continue
             slot = k.split(".", 1)[1]
-            if os.path.exists(os.path.join(ROOT, v["file"])):
-                m[slot] = {"f": v["file"], "a": v.get("author", ""), "l": v.get("license", ""),
-                           "s": v.get("src", "")}
+            path = os.path.join(ROOT, v["file"])
+            if os.path.exists(path):
+                raw = open(path, "rb").read()
+                # v: skrót zawartości (adres w pamięci podręcznej zmienia się razem z plikiem),
+                # b: rozmiar w bajtach (pasek postępu przy pobieraniu na wyprawę)
+                m[slot] = {"f": v["file"], "v": hashlib.sha1(raw).hexdigest()[:8], "b": len(raw),
+                           "a": v.get("author", ""), "l": v.get("license", ""), "s": v.get("src", "")}
         it["media"] = m
         if "main" not in m:
             missing.append(f"{g}/{it['id']}.main")

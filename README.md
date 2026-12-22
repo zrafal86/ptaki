@@ -36,7 +36,29 @@ tools/fetch_media.py                      pobieranie z Wikimedia Commons
 tools/build_data.py                       składanie js/data.js
 tools/contact_sheet.py                    plansze kontrolne do przeglądu zdjęć
 tools/preview_alts.py                     plansze z alternatywami dla wskazanych slotów
+tools/make_icons.py                       ikony aplikacji (assets/icons)
+manifest.webmanifest, sw.js               aplikacja na telefon (PWA) i działanie bez internetu
+.github/workflows/pages.yml               publikacja na GitHub Pages
 ```
+
+## GitHub Pages i telefon (PWA)
+
+Każdy push na `main` publikuje stronę przez GitHub Actions (w repo: Settings → Pages → Source:
+**GitHub Actions**). Publikowane są tylko pliki potrzebne w przeglądarce (bez `tools/` i `data/`).
+
+Na stronie z internetu działa service worker (`sw.js`):
+
+- powłoka (HTML, CSS, JS, ikony) zapisuje się przy pierwszej wizycie; przy połączeniu zawsze pobierana jest
+  najnowsza wersja, a bez sieci (lub gdy sieć nie odpowiada przez 4 s) używana jest kopia;
+- zdjęcia i nagrania zapisują się przy pierwszym obejrzeniu, a strona „📲 Na telefon i bez zasięgu”
+  (`#offline`) pozwala pobrać wszystkie naraz przed wyprawą i podpowiada, jak dodać aplikację do ekranu.
+
+`tools/build_data.py` dopisuje do każdego pliku skrót zawartości (`v`) i rozmiar (`b`). Strona dokleja
+skrót do adresu (`…jpg?v=7fc2f344`), więc podmienione zdjęcie dostaje nowy adres i nie utknie w pamięci
+telefonu; nieaktualne wpisy są usuwane przy starcie. Po zmianie mediów wystarczy więc uruchomić
+`build_data.py`. Przy otwieraniu z dysku (`file://`) nic z tego się nie włącza.
+
+Po zmianie listy plików powłoki w `sw.js` podbij `SHELL_CACHE` (np. `shell-v2`).
 
 ## Aktualizacja mediów
 

@@ -2,3 +2,6 @@
 __pycache__/
 assets/audio/_raw*
 .DS_Store
+
+# workflow GitHub Pages (globalny gitignore wyklucza .github)
+!.github/

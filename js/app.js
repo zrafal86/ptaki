@@ -43,10 +43,14 @@
   const MONTHS_SHORT = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
   const ROUND = 10;
 
+  // Strona z serwera (GitHub Pages) – w odróżnieniu od pliku otwartego z dysku (file://)
+  const WEB = /^https?:$/.test(location.protocol);
   const ALL = [];
   const BY_ID = {};
   for (const [gid, g] of Object.entries(GROUPS)) {
     for (const it of N[g.key] || []) {
+      // ?v=skrót: zmieniony plik ma nowy adres, więc pamięć podręczna nie poda starej wersji
+      if (WEB) for (const m of Object.values(it.media || {})) if (m.v) m.f += "?v=" + m.v;
       it.gid = gid;
       ALL.push(it);
       BY_ID[it.id] = it;
@@ -164,6 +168,7 @@
     if (page === "album") return renderAlbum();
     if (page === "rodzic") return renderParents();
     if (page === "autorzy") return renderCredits();
+    if (page === "offline") return renderOffline();
     return renderHome();
   }
   window.addEventListener("hashchange", route);
@@ -590,7 +595,8 @@
     app.innerHTML = `
       <div class="section-head"><div><h1>🎒 Wyprawa w teren – ${MONTHS[m - 1]}</h1>
         <p class="lead">${seName} na Pomorzu Zachodnim. Zabierz tę listę na spacer do parku, lasu albo nad wodę. Zaznacz, co udało się zobaczyć – za każde spotkanie dostajesz gwiazdkę!</p></div>
-        <button class="btn alt" onclick="window.print()">🖨️ Wydrukuj kartę</button></div>
+        <div class="head-btns"><button class="btn alt" onclick="window.print()">🖨️ Wydrukuj kartę</button>
+        ${CAN_CACHE ? `<a class="btn alt" href="#offline">📲 Bez zasięgu</a>` : ""}</div></div>
       <h2>Zadania na ${seName.toLowerCase()}</h2>
       <div class="tasks">${SEASON_TASKS[se].map(([e, t, d]) => `<div class="card task"><div class="e" aria-hidden="true">${e}</div><div><h3>${t}</h3>${d}</div></div>`).join("")}</div>
       <h2>🐦 Ptaki, które teraz spotkasz (${birds.length})</h2>${list(birds)}
@@ -702,6 +708,130 @@
     app.innerHTML = `<article><h1>📷 Autorzy zdjęć i nagrań</h1>
       <p class="lead">Wszystkie zdjęcia i nagrania pochodzą z Wikimedia Commons i są udostępnione na wolnych licencjach (Creative Commons i domena publiczna). Zdjęcia zostały pomniejszone, a nagrania skrócone do 30 sekund. Wiele nagrań ptaków pochodzi z serwisu xeno-canto. Dziękujemy autorom!</p>
       <div class="credits">${rows.join("")}</div></article>`;
+  }
+
+  // ---------- Bez internetu (aplikacja na telefonie) ----------
+  const MEDIA_CACHE = "media-v1"; // ta sama nazwa jest w sw.js
+  const CAN_CACHE = WEB && "serviceWorker" in navigator && "caches" in window;
+  const MEDIA = ALL.flatMap((it) => Object.values(it.media || {}))
+    .map((m) => ({ url: new URL(m.f, location.href).href, b: m.b || 0 }));
+  const MEDIA_BYTES = MEDIA.reduce((s, m) => s + m.b, 0);
+  const MB = (b) => Math.round(b / 1048576);
+  const standalone = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  let installEvt = null;
+  let fetching = false;
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    installEvt = e;
+    $("#install")?.removeAttribute("hidden");
+  });
+  window.addEventListener("appinstalled", () => { installEvt = null; if (location.hash === "#offline") route(); });
+  if (CAN_CACHE) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+      pruneMedia();
+    });
+  }
+
+  async function cachedUrls() {
+    const c = await caches.open(MEDIA_CACHE);
+    return new Set((await c.keys()).map((r) => r.url));
+  }
+  // Usuwa z pamięci pliki, których nie ma już w js/data.js (np. stare wersje zdjęć).
+  async function pruneMedia() {
+    try {
+      const keep = new Set(MEDIA.map((m) => m.url));
+      const c = await caches.open(MEDIA_CACHE);
+      for (const r of await c.keys()) if (!keep.has(r.url)) await c.delete(r);
+    } catch (e) { /* brak dostępu do pamięci */ }
+  }
+
+  async function offlineStatus() {
+    const have = await cachedUrls();
+    const got = MEDIA.filter((m) => have.has(m.url));
+    const bytes = got.reduce((s, m) => s + m.b, 0);
+    const bar = $("#off-bar"), st = $("#off-status");
+    if (!bar || !st) return;
+    bar.max = MEDIA_BYTES; bar.value = bytes;
+    st.textContent = got.length === MEDIA.length
+      ? `✅ Wszystko pobrane: ${MEDIA.length} plików (${MB(MEDIA_BYTES)} MB). Można ruszać w teren!`
+      : `Zapisano ${got.length} z ${MEDIA.length} plików (${MB(bytes)} z ${MB(MEDIA_BYTES)} MB).`;
+    const get = $("#off-get");
+    if (get) get.hidden = got.length === MEDIA.length;
+  }
+
+  async function downloadAll() {
+    if (fetching) return;
+    fetching = true;
+    navigator.storage?.persist?.().catch(() => {});
+    const c = await caches.open(MEDIA_CACHE);
+    const have = await cachedUrls();
+    const todo = MEDIA.filter((m) => !have.has(m.url));
+    let failed = 0, n = 0;
+    const tick = () => { if (++n % 10 === 0 || !todo.length) offlineStatus(); };
+    const worker = async () => {
+      for (let m; (m = todo.shift()); ) {
+        try {
+          const r = await fetch(m.url);
+          if (!r.ok) throw new Error(r.status);
+          await c.put(m.url, r);
+        } catch (e) { failed++; }
+        tick();
+      }
+    };
+    const btn = $("#off-get");
+    if (btn) { btn.disabled = true; btn.textContent = "⏳ Pobieram…"; }
+    await Promise.all(Array.from({ length: 6 }, worker));
+    fetching = false;
+    await offlineStatus();
+    const b = $("#off-get");
+    if (b) { b.disabled = false; b.textContent = "⬇️ Pobierz wszystko"; }
+    const st = $("#off-status");
+    if (failed && st) st.textContent += ` Nie udało się pobrać ${failed} plików: sprawdź internet i spróbuj jeszcze raz.`;
+    else if (!failed) confetti(["📲", "⭐", "🌲", "🐦"]);
+  }
+
+  function renderOffline() {
+    const how = `<ul>
+        <li><b>Android (Chrome):</b> menu ⋮ → „Zainstaluj aplikację” albo „Dodaj do ekranu głównego”.</li>
+        <li><b>iPhone i iPad (Safari):</b> przycisk Udostępnij <span aria-hidden="true">⬆️</span> → „Do ekranu początkowego”.</li>
+        <li><b>Komputer (Chrome, Edge):</b> ikona instalacji na końcu paska adresu.</li>
+      </ul>`;
+    app.innerHTML = `<article class="prose">
+      <h1>📲 Na telefonie i bez zasięgu</h1>
+      <p class="lead">Mały Przyrodnik działa jak aplikacja: można go dodać do ekranu telefonu i używać w lesie, gdzie nie ma internetu.</p>
+      ${!CAN_CACHE ? `<p>${WEB ? "Ta przeglądarka nie potrafi zapisać strony do pracy bez internetu." : "Ta kopia jest otwarta prosto z dysku, więc zdjęcia i nagrania są już na miejscu."}</p>` : `
+      <h2>1. Dodaj do ekranu</h2>
+      ${standalone() ? `<p>✅ Aplikacja jest już na ekranie telefonu.</p>` : `
+        <p><button class="btn" id="install" ${installEvt ? "" : "hidden"}>📲 Zainstaluj aplikację</button></p>${how}`}
+      <h2>2. Pobierz zdjęcia i nagrania</h2>
+      <p>Opisy, quizy i postępy dziecka działają bez internetu od pierwszej wizyty. Zdjęcia i nagrania zapisują się dopiero wtedy, gdy się je obejrzy lub odsłucha. Przed wyprawą pobierz wszystkie naraz (${MB(MEDIA_BYTES)} MB), najlepiej przez Wi-Fi.</p>
+      <div class="card offline-box">
+        <progress id="off-bar" max="1" value="0"></progress>
+        <p id="off-status" aria-live="polite">Sprawdzam, co już jest w pamięci…</p>
+        <div class="head-btns">
+          <button class="btn sun" id="off-get">⬇️ Pobierz wszystko</button>
+          <button class="btn alt" id="off-clear">🗑️ Usuń pobrane</button>
+        </div>
+      </div>`}
+    </article>`;
+    if (!CAN_CACHE) return;
+    $("#install")?.addEventListener("click", async () => {
+      if (!installEvt) return;
+      installEvt.prompt();
+      await installEvt.userChoice.catch(() => {});
+      installEvt = null;
+      $("#install")?.setAttribute("hidden", "");
+    });
+    $("#off-get").addEventListener("click", downloadAll);
+    $("#off-clear").addEventListener("click", async () => {
+      if (fetching || !confirm("Usunąć pobrane zdjęcia i nagrania? Wrócą, gdy znów je obejrzysz z internetem.")) return;
+      await caches.delete(MEDIA_CACHE);
+      offlineStatus();
+    });
+    if (fetching) { const b = $("#off-get"); b.disabled = true; b.textContent = "⏳ Pobieram…"; }
+    offlineStatus();
   }
 
   // ---------- Start ----------
