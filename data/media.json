@@ -1,5 +1,36 @@
 {
  "_alts": {
+  "bazant.main": [],
+  "bazant.nest": [
+   "File:Wladimiro, foto digitali 2011 11.jpg",
+   "File:Fácánfészek tojásokkal.jpg",
+   "File:Gniazdo Bażanta z jajkami.jpg",
+   "File:لانه قرقاول در باغ چای.jpg",
+   "File:California fish and game (19891708233).jpg",
+   "File:NewPheasant.png",
+   "File:Oeufs002b,32.png"
+  ],
+  "bielik.flight": [
+   "File:Adult white-tailed eagle (Haliaeetus albicilla) of central Poland in flight (1).jpg",
+   "File:Adult white-tailed eagle (Haliaeetus albicilla) of central Poland in flight (4).jpg",
+   "File:Adult white-tailed eagle (Haliaeetus albicilla) of central Poland in flight (5).jpg",
+   "File:Adult white-tailed eagle (Haliaeetus albicilla) of central Poland in flight (6).jpg",
+   "File:Adult white-tailed eagle (Haliaeetus albicilla) of central Poland in flight (2).jpg",
+   "File:Canalul Mila 35 - 42 - White-tailed Eagle in flight.jpg",
+   "File:Canalul Mila 35 - 43 - White-tailed Eagle in flight.jpg",
+   "File:DIMG 0496 (6001648024).jpg"
+  ],
+  "bielik.main": [],
+  "bielik.nest": [
+   "File:Haliaeetus albicilla empty nest.jpg",
+   "File:Haliaeetus albicilla empty nest from below.jpg",
+   "File:Haliaeetus albicilla-nest (Ukraine).JPG",
+   "File:JuvenieleZeearend2.jpg",
+   "File:Naturschutzgebiet Meerbruchwiesen am Steinhuder Meer IMG 1523.jpg",
+   "File:Naturschutzgebiet Meerbruchwiesen am Steinhuder Meer IMG 1537.jpg",
+   "File:Seeadlernester im Naturschutzgebiet Meerbruchwiesen am Steinhuder Meer IMG 1522.jpg",
+   "File:Seeadlernester im Naturschutzgebiet Meerbruchwiesen am Steinhuder Meer IMG 1557.jpg"
+  ],
   "bocian.flight": [
    "File:Ciconia ciconia - 01.jpg",
    "File:Vitoria - Buesa Arena - Antigua cúpula 01.jpg",
@@ -11,15 +42,29 @@
    "File:Lübbecke - MI-003 Bastauwiesen (DSC 5975).jpg"
   ],
   "bocian.main": [],
-  "bocian.nest": [
-   "File:Zentbechhofen Störche Nest-20200319-RM-151747.jpg",
-   "File:Black storks (Ciconia nigra) on nest.jpg",
-   "File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1329 5068.jpg",
-   "File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1725 5407.jpg",
-   "File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1329 5067.jpg",
-   "File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1333 5078.jpg",
-   "File:Cicogna e uova.jpg",
-   "File:Ciconia ciconia - Heidelberg.jpg"
+  "bocian.nest": [],
+  "bocian.sound": [
+   "File:Klapperstorch.ogg"
+  ],
+  "bocian_czarny.flight": [
+   "File:Ciconia nigra en São João das Arribas.JPG",
+   "File:Ciconia nigra en São João das Arribas 1.JPG",
+   "File:FFH Senne - 2016-06-05 (48) Schwarzstorch.jpg",
+   "File:Krumovgrad, Bulgaria - panoramio (2).jpg",
+   "File:Crna roda (Ciconia nigra) Black Stork.jpg",
+   "File:Nationalpark Unteres Odertal 01.jpg",
+   "File:Black stork (Ciconia nigra) in flight Danube delta.jpg",
+   "File:Black Stork, Israel (15191377264).jpg"
+  ],
+  "bocian_czarny.main": [],
+  "bocian_czarny.nest": [
+   "File:Nido de cigüeña negra.JPG",
+   "File:CZARNE BOCIANY 06 - panoramio.jpg",
+   "File:Nido de Ciconia nigra (cigüeña negra).jpg",
+   "File:Ciconia.nigra.-.lindsey.jpg",
+   "File:Гніздо чорного лелеки.jpg",
+   "File:Schwarzstorch Heiminghausen Horst.JPG",
+   "File:Schwarzstorchhorst b. Obersalwey.jpg"
   ],
   "bogatka.flight": [
    "File:Great tit (50108339941).jpg",
@@ -52,6 +97,35 @@
    "File:Parus major - Great Tit XC516976.mp3",
    "File:Parus major - Great Tit XC518420.mp3"
   ],
+  "borsuk.main": [],
+  "czajka.flight": [
+   "File:20141102 021 Kessel Weerdbeemden Kievit (15074461934).jpg",
+   "File:Kiebitz im Deichvorland vor Windrädern.jpg",
+   "File:Herons and Lapwings (50147314676).jpg",
+   "File:Abibe, Northern Shoveler (50737039261).jpg",
+   "File:Kiebitz (53961271088).jpg",
+   "File:Kiebitz VS Schwarzmilan (54537644980).jpg",
+   "File:Kiebitze (Vanellus vanellus) im Flug 01.jpg",
+   "File:Kiebitze (Vanellus vanellus) im Flug 00.jpg"
+  ],
+  "czajka.main": [],
+  "czajka.nest": [
+   "File:Wiegel zoekt kievitseieren uit protest tegen nieuwe vogel CdK Wiegel zoekt eiere, Bestanddeelnr 933-2901.jpg",
+   "File:Wiegel zoekt kievitseieren uit protest tegen nieuwe vogel CdK Wiegel zoekt eiere, Bestanddeelnr 933-2902.jpg",
+   "File:Het zoeken van kievitseieren, Bestanddeelnr 901-6067.jpg",
+   "File:Eerste kivietsei door Jan Schermer uit Castricum, Bestanddeelnr 903-8731.jpg",
+   "File:LapwingBrehm.jpg",
+   "File:AusgeraubteKiebitzeierVogelschutzgebiet35Hammeniederung.jpg",
+   "File:Kievitseieren Lucie van Dam van Isselt.jpg",
+   "File:Nesten, eieren, grasland, kievitseieren, Bestanddeelnr 165-0127.jpg"
+  ],
+  "czajka.sound": [
+   "File:Vanellus vanellus - Northern Lapwing XC436942.mp3",
+   "File:Vanellus vanellus - Northern Lapwing XC467004.mp3",
+   "File:Northern Lapwing (Vanellus vanellus) (W1CDR0001471 BD4).ogg",
+   "File:Vanellus vanellus - Northern Lapwing XC247886.mp3",
+   "File:Vanellus vanellus - Northern Lapwing XC588231.mp3"
+  ],
   "czapla.flight": [
    "File:Heron jamuna.jpg",
    "File:Ardea cinerea, Lake Kerkini.jpg",
@@ -72,6 +146,68 @@
    "File:Heron's Nest (3419618762).jpg",
    "File:Ardea cinerea EM1B2917 (35181968842).jpg",
    "File:Nesting Grey Heron (19155248590).jpg"
+  ],
+  "czapla.sound": [
+   "File:Ardea cinerea - Grey Heron XC432922.mp3",
+   "File:Ardea cinerea - Grey Heron XC432231.mp3",
+   "File:Ardea cinerea - Grey Heron XC432919.mp3",
+   "File:Ardea cinerea - Grey Heron XC550579.mp3",
+   "File:Ardea cinerea - Grey Heron XC531166.mp3",
+   "File:Ardea cinerea - Grey Heron XC545059.mp3",
+   "File:Ardea cinerea - Grey Heron XC610467.mp3",
+   "File:Grey Heron (Ardea cinerea) (W ARDEA CINEREA R1 C19).ogg"
+  ],
+  "dab.bark": [
+   "File:Herstelde wond van beschadiging veroorzaakt door een landbouwwertuig. Zomereik (Quercus robur). Locatie, Natuurterrein De Famberhorst 01.jpg",
+   "File:Bark of European oak (Quercus robur) in winter, Woodland south of Schlosspark Belvedere, Weimar, Germany 01.jpg",
+   "File:Bark of European oak (Quercus robur) in winter, Woodland south of Schlosspark Belvedere, Weimar, Germany 03.jpg",
+   "File:Hedera helix clinging DSC 1189.jpg",
+   "File:Squirrel nest oak tree cavity in Downhills Park, Haringey London England 1.jpg",
+   "File:Liesborn - Auf der Drift - Stieleiche (ND) - Hornisse.jpg",
+   "File:Pörtschach Winklern Quellweg Wanderweg Nr. 9 Stieleiche Borkenstruktur 01122021 1846.jpg",
+   "File:Leśnica parc 2024 2.jpg"
+  ],
+  "dab.fruit": [
+   "File:Acorns of Quercus robur, Eichel der Stieleiche 02.JPG",
+   "File:Acorns of Quercus robur, Eichel der Stieleiche 03.JPG",
+   "File:Acorns of Quercus robur, Eichel der Stieleiche 04.JPG",
+   "File:Acorns of Quercus robur, Eichel der Stieleiche 06.JPG",
+   "File:Acorns of Quercus robur, Eichel der Stieleiche 08.JPG",
+   "File:Acorns of Quercus robur, Eichel der Stieleiche 09.JPG",
+   "File:20190313 Quercus robur 3.jpg",
+   "File:20190313 Quercus robur 4.jpg"
+  ],
+  "dab.leaf": [
+   "File:Atlas roslin pl Dąb szypułkowy 6555 7714.jpg",
+   "File:20180703Quercus robur1.jpg",
+   "File:20180703Quercus robur2.jpg",
+   "File:20190826Quercus robur4.jpg",
+   "File:Jeunes feuilles de chêne à Grez-Doiceau 003.jpg",
+   "File:Jeunes feuilles de chêne à Grez-Doiceau 002.jpg",
+   "File:20130622Sturmschaden Schwetzinger Hardt08.jpg",
+   "File:20170104Quercus robur2.jpg"
+  ],
+  "dab.main": [],
+  "daniel.main": [],
+  "daniel.sign": [
+   "File:Shed antler of Fallow deer IMG 6925.jpg",
+   "File:Em - Dama dama - 21.jpg",
+   "File:Cervus nippon 002.jpg",
+   "File:'Eric' and his Antlers (4) - geograph.org.uk - 2341077.jpg",
+   "File:Fallow buck deer with palmate antlers in sunlight.jpg",
+   "File:DeerAntler.jpg",
+   "File:Antlers fallow deer.jpg",
+   "File:Em - Dama dama - 20.jpg"
+  ],
+  "daniel.track": [
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 09.jpg",
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 07.jpg",
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 08.jpg",
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 04.jpg",
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 05.jpg",
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 02.jpg",
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 01.jpg",
+   "File:Dama dama on a track in the Spandauer Forst 2020-04-11 03.jpg"
   ],
   "drozd.flight": [
    "File:Song Thrush (Turdus philomelos) in flight.jpg"
@@ -96,6 +232,33 @@
    "File:Turdus philomelos - Song Thrush XC321571.mp3",
    "File:Turdus philomelos - Song Thrush XC434600.mp3",
    "File:Turdus philomelos - Song Thrush XC107864.mp3"
+  ],
+  "dudek.flight": [
+   "File:An Eurasian Hoopoe in Flight (50590509542).jpg",
+   "File:2017-07-16. Птицы Донецка 4.jpg",
+   "File:Hoopoe (52126139104).jpg",
+   "File:Eurasian-Hoopoe.jpg",
+   "File:Dudek na příletu.jpg",
+   "File:Dudek chocholatý při krmení mláďat.jpg",
+   "File:Hoopoe - Hungary.jpg",
+   "File:Brižni pupavac hrani svoje ptiće.jpg"
+  ],
+  "dudek.main": [],
+  "dudek.nest": [
+   "File:Hoopoe nest in rock crevices Arittapatti JEG5845.JPG",
+   "File:British birds with their nests and eggs (1896) (14563971169).jpg",
+   "File:Eurasian hoopoe.jpg",
+   "File:Wiedehopf (Nistkasten) 2022-001.jpg",
+   "File:Wiedehopf im Flug.jpg",
+   "File:Ganden13.JPG",
+   "File:Ganden14.JPG",
+   "File:Chim Đầu Rìu.jpg"
+  ],
+  "dudek.sound": [
+   "File:Upupa africana, 40s uit lang roepsessie, 2023-08-10 08h54, Pta, a.mp3",
+   "File:Upupa epops.ogg",
+   "File:Upupa epops · XC135728.ogg",
+   "File:LS110175UpupaEpops.ogg"
   ],
   "dymowka.flight": [
    "File:080 Wild Barn swallow in flight at Pfyn-Finges Photo by Giles Laurent.jpg",
@@ -161,6 +324,78 @@
    "File:Dendrocopos major sound.wav",
    "File:Dendrocopos major - Buntspecht - Karausche.wav"
   ],
+  "dzieciol_czarny.flight": [],
+  "dzieciol_czarny.main": [
+   "File:Dryocopus martius (14111531623).jpg",
+   "File:87 picchio nero (2).jpg",
+   "File:87 picchio nero (3).jpg",
+   "File:Black Woodpecker Dryocopus martius.jpg",
+   "File:Black woodpecker at the nest.jpg",
+   "File:Black woodpecker（Dryocopus martius）クマゲラ.jpg",
+   "File:Black woodpeckers (Dryocopus martius) female Białowieza.jpg",
+   "File:Black woodpecker (Dryocopus martius), Parc de Woluwé, Brussels (23664278783).jpg"
+  ],
+  "dzieciol_czarny.nest": [],
+  "dzieciol_czarny.sound": [
+   "File:Dryocopus martius - Black Woodpecker XC407246.mp3",
+   "File:Dryocopus martius - Black Woodpecker XC108340.mp3",
+   "File:Dryocopus martius - Black Woodpecker XC538300.mp3",
+   "File:Dryocopus martius call at sitting Kjeee.ogg",
+   "File:Dryocopus martius spring call kuikuikuikui.ogg",
+   "File:Black woodpecker Dryocopus martius female drumming.ogg",
+   "File:Black woodpecker Dryocopus martius, flying call.ogg",
+   "File:BlackWoodpeckerDryocopusMartiusConflictCallKijak.ogg"
+  ],
+  "dzieciol_zielony.flight": [
+   "File:Зелёный дятел (1).jpg"
+  ],
+  "dzieciol_zielony.main": [
+   "File:Erdspecht, Grasspecht (32652506614).jpg",
+   "File:Groen Specht IMG 9790.jpg",
+   "File:Groene specht.jpg",
+   "File:Green woodpecker in Tzar Simeon Garden, Plovdiv, Bulgaria.jpg",
+   "File:Eurasian Green Woodpecker in Novi Sad Serbia.jpg",
+   "File:Bayerischer Spessart Naturpark, Grünspecht (Picus viridis).jpg",
+   "File:Green Woodpecker - RSPB Sandy (15786599451).jpg",
+   "File:Green Woodpecker - RSPB Sandy (23835469054).jpg"
+  ],
+  "dzieciol_zielony.nest": [
+   "File:Дятел (51372945862).jpg",
+   "File:Grünspecht füttert Junge im Geo-Naturpark Bergstraße-Odenwald.jpg",
+   "File:Grünspecht füttert Junge im Geo-Naturpark Bergstraße-Odenwald edited.jpg",
+   "File:In the nest hole (26221493833).jpg",
+   "File:Eggs of British Birds Seebohm 1896 Plate48.jpg"
+  ],
+  "dzieciol_zielony.sound": [
+   "File:Picus viridis - European Green Woodpecker XC416424.mp3",
+   "File:Picus viridis - European Green Woodpecker XC468402.mp3",
+   "File:Picus viridis - European Green Woodpecker XC573514.mp3",
+   "File:Green Woodpecker (Picus viridis) (W1CDR0001497 BD6).ogg",
+   "File:Picus viridis-Clapiers 2018 04 21.ogg",
+   "File:Picus viridis - European Green Woodpecker XC542203.mp3",
+   "File:Green Woodpecker (Picus viridis) - Frogn, Norway 2021-07-05 (01).mp3"
+  ],
+  "dzik.main": [],
+  "dzik.sign": [
+   "File:Ripped ground by wild pigs near houses.jpg",
+   "File:Naturdenkmal Egelpfuhle am Stier 34.JPG",
+   "File:Sandpfuhl 3.JPG",
+   "File:Sandpfuhl 4.JPG",
+   "File:PP Černý orel, ryto od prasat.jpg",
+   "File:08 Bucher Forst.jpg",
+   "File:Stensättning på Getaberget (RAÄ-nr Sörby 58-1) 2022-03-09 med skada (9960).jpg",
+   "File:Rohrwald Wildscheinsuhle.jpg"
+  ],
+  "dzik.track": [
+   "File:Servian - Empreinte de sanglier 02.jpg",
+   "File:Servian - Empreinte de sanglier 01.jpg",
+   "File:Wildschweinspuren im Schnee (Ehemaliger Steinbruch am Windmühlenberg .Seifhennersdorf).jpg",
+   "File:Empreintes de sanglier.jpg",
+   "File:20180218Sus scrofa1.jpg",
+   "File:20180218Sus scrofa2.jpg",
+   "File:20180218Sus scrofa3.jpg",
+   "File:Stopa dospelého diviaka.jpg"
+  ],
   "dzwoniec.flight": [
    "File:Finches - Rutland Water March 2010 (4450944437).jpg",
    "File:Carduelis chloris -Lochwinnoch, Renfrewshire, Scotland -flying-8.jpg",
@@ -191,6 +426,27 @@
    "File:Piprites chloris - Wing-barred Piprites XC249125.mp3",
    "File:Piprites chloris - Wing-barred Piprites XC249832.mp3"
   ],
+  "gagol.flight": [
+   "File:Goldeneye (Bucephala clangula) (3).jpg",
+   "File:Goldeneye (Bucephala clangula) (4).jpg",
+   "File:Male Goldeneye-Bucephala clangula (10367474173).jpg",
+   "File:Goldeneye (Bucephala clangula) (2).jpg",
+   "File:Flying bucephala clangula.jpg",
+   "File:Goldeneye (Bucephala clangula) (5).jpg",
+   "File:Bucephala clangula m Humber River James Gardens Toronto flight.jpg",
+   "File:Patka dupljašica (Bucephala clangula) Common Goldeneye.jpg"
+  ],
+  "gagol.main": [
+   "File:Female common goldeneyes (804589d3-7663-4b51-8f0c-e35958195357).jpg",
+   "File:Common goldeneyes on Lamar River (39636629081).jpg",
+   "File:Female common goldeneyes (25843275087).jpg",
+   "File:Common goldeneyes (53579948822).jpg",
+   "File:Common Goldeneye (34846538896).jpg",
+   "File:Common Goldeneye (34846532856).jpg",
+   "File:Where's Waldo? (51858601583).jpg",
+   "File:Sõtkas rabas.jpg"
+  ],
+  "gagol.nest": [],
   "gawron.flight": [
    "File:Մոխրագույն ագռավ 01.jpg",
    "File:Flickr - law keven - Lets away....jpg",
@@ -215,6 +471,28 @@
   "gawron.sound": [
    "File:INaturalist observation-242592774 sound-1204664.wav"
   ],
+  "gegawa.flight": [
+   "File:Anser anser in flight, Rust, Burgenland, Austria, 20220425 1351 5116.jpg",
+   "File:Anser anser in flight, Rust, Burgenland, Austria, 20220425 1652 5367.jpg",
+   "File:Anser anser in flight, Rust, Burgenland, Austria, 20220425 1351 5117.jpg",
+   "File:Graugans Flug ReinheimerTeich.jpg",
+   "File:Fliegende Graugans im Naturschutzgebiet Ahsewiesen im Kreis Soest 01.jpg",
+   "File:20140327 037 Kessel Weerdbeemden Vliegende grauwe gans (13493487955).jpg",
+   "File:20140202 003 Kessel Weerdbeemden Vliegende grauwe gans (12274679466).jpg",
+   "File:20140105 042 Kessel Weerdbeemden Vliegende grauwe ganzen (11785571844).jpg"
+  ],
+  "gegawa.main": [],
+  "gegawa.nest": [
+   "File:Three summers among the birds of Russian Lapland (14280805230).jpg",
+   "File:Different kinds of chicken and goose eggs.jpg",
+   "File:Graugans Gelege mit vier Eiern.jpg",
+   "File:Nyári lúd fészekalja.jpg"
+  ],
+  "gegawa.sound": [
+   "File:Anser anser - Greylag Goose XC518305.mp3",
+   "File:Oca Vulgar.ogg",
+   "File:Greylag Goose (Anser anser) - Bærum, Norway 2021-04-03.mp3"
+  ],
   "gil.flight": [
    "File:26 Gramm Fluggewicht erreicht ein Dompfaff. 10.jpg",
    "File:26 Gramm Fluggewicht erreicht ein Dompfaff. 02.jpg",
@@ -226,39 +504,16 @@
    "File:26 Gramm Fluggewicht erreicht ein Dompfaff. 12.jpg"
   ],
   "gil.main": [],
-  "gil.nest": [
-   "File:Pyrrhula pyrrhula (AM LB10235-1).jpg",
-   "File:Pyrrhula pyrrhula (AM LB10772-1).jpg",
-   "File:Pyrrhula pyrrhula (AM LB12114-1).jpg",
-   "File:Oeufsbouvreuil2.JPG",
-   "File:Pyrrhula pyrrhula (AM LB12306-1).jpg",
-   "File:Bullfinch Nest 12-05-12 (7181655884).jpg",
-   "File:Pyrrhula pyrrhula (AM LB12330-2).jpg",
-   "File:Pyrrhulapyrrhulaeggs.JPG"
-  ],
+  "gil.nest": [],
   "gil.sound": [
    "File:Pyrrhula pyrrhula - Eurasian Bullfinch XC543712.mp3",
    "File:Pyrrhula pyrrhula - Eurasian Bullfinch XC543718.mp3",
    "File:Pyrrhula pyrrhula - Eurasian Bullfinch XC531892.mp3",
    "File:Mystery mystery - Identity unknown XC513157.mp3"
   ],
-  "golab.flight": [
-   "File:Swat Valley50,Pakistan Iqrah95.JPG",
-   "File:Columba livia - Rock doves, Malatya 2018-09-29 03.jpg",
-   "File:Rock Dove at Bressay, Shetland, Scotland 2.jpg",
-   "File:Rock Doves (Columba livia) (33161549654).jpg"
-  ],
+  "golab.flight": [],
   "golab.main": [],
-  "golab.nest": [
-   "File:Kirchplatz 14 Pirna 117843183.jpg",
-   "File:Five-day-old chicks of the Columba livia. Zaporizhzhia Region, Berdyansk.jpg",
-   "File:Columba livia nest 2 eggs.jpg",
-   "File:Columba livia on the nest.jpg",
-   "File:Pigeons Visiting Ooty Mar21 A7C 00685.jpg",
-   "File:Balandis lizdas.JPG",
-   "File:Britain's birds and their nests (1910) (14568703129).jpg",
-   "File:Pigeon Revivim 2.jpg"
-  ],
+  "golab.nest": [],
   "golab.sound": [
    "File:Columba livia - Rock Dove XC541143.mp3"
   ],
@@ -273,20 +528,68 @@
    "File:Pigeon in flight (26642590593).jpg"
   ],
   "grzywacz.main": [],
-  "grzywacz.nest": [
-   "File:Wood Pigeon Nest 12-06-09 (4483079508).jpg",
-   "File:Nido de paloma torcaz.JPG",
-   "File:2023032401 Bruetende Ringeltaube in Baum bei Leipziger Strasse 118 2023.jpg",
-   "File:Ringeltaube-ei hg.jpg",
-   "File:Golub grivnaš, odrasla jedinka i mladunac (Columba palumbus) Wood Pigeon, adult and juvenille.jpg",
-   "File:2010-06-06-lueneburg-by-RalfR-06.jpg",
-   "File:V korunách stromu.jpg",
-   "File:Ringduvebo Åbo 2015.jpg"
-  ],
+  "grzywacz.nest": [],
   "grzywacz.sound": [
    "File:Columba palumbus - Common Wood Pigeon XC108354.mp3",
    "File:Corvus corone - Carrion Crow XC524682.mp3",
    "File:Corvus corone - Carrion Crow XC524681.mp3"
+  ],
+  "jastrzab.flight": [
+   "File:Roofvogel (49695397066).jpg",
+   "File:Accipiter gentilis juv flying.jpg",
+   "File:Goshawk in flight.JPG",
+   "File:AccipterGentilisJuvenileFlight3.jpg",
+   "File:AccipterGentilisJuvenileFlight2.jpg",
+   "File:Accipiter gentilis (35254608560).jpg",
+   "File:AccipterGentilisJuvenileFlight1.jpg",
+   "File:Northern Goshawk (Accipiter gentilis) (49249669598).jpg"
+  ],
+  "jastrzab.main": [],
+  "jastrzab.sound": [
+   "File:Accipiter gentilis - Northern Goshawk XC382023.mp3",
+   "File:Accipiter gentilis - Northern Goshawk XC382022.mp3",
+   "File:Accipiter gentilis - Northern Goshawk XC401498.mp3",
+   "File:Accipiter gentilis - Northern Goshawk XC400472.mp3",
+   "File:Accipiter gentilis - Northern Goshawk XC396773.mp3",
+   "File:Accipiter gentilis - Northern Goshawk XC395460.mp3",
+   "File:Accipiter gentilis - Northern Goshawk XC382024.mp3",
+   "File:Accipiter gentilis - Northern Goshawk XC396289.mp3"
+  ],
+  "jelen.main": [],
+  "jelen.sign": [
+   "File:Em - Cervus elaphus elaphus feces - 1.jpg",
+   "File:Simplonpass Juni 2021 (28).jpg",
+   "File:Domaniale de Coume de Lègue 19.jpg",
+   "File:Domaniale de Coume de Lègue 20.jpg",
+   "File:Cervus.elaphus.dung.jpg",
+   "File:Red Deer Droppings.jpg",
+   "File:Red deer droppings and traces.jpg"
+  ],
+  "jelen.track": [
+   "File:Em - Cervus elaphus elaphus hoofprint - 1.jpg",
+   "File:Trace de Cerf élaphe (Cervus elaphus) en forêt de Mormal.jpg",
+   "File:Em - Cervus elaphus elaphus hoofprint - 3.jpg",
+   "File:Em - Cervus elaphus elaphus hoofprint - 2.jpg",
+   "File:Red deer droppings and traces.jpg",
+   "File:Red deer traces with urine.jpg",
+   "File:Traces of red deer in Borjomi Kharagauli.jpg"
+  ],
+  "jemiolowka.flight": [
+   "File:Bohemian waxwing, Bunsen Peak (32997593216).jpg",
+   "File:Bombycilla garrulus 9584 (30433623985).jpg",
+   "File:Bombycilla garrulus 9625 (30316741372).jpg",
+   "File:Waxwing (Bombycilla garrulus) at Baltasound - geograph.org.uk - 1039411.jpg",
+   "File:Пролет стаи свиристелей в Екатеринбурге 27 февраля 2020 года.jpg",
+   "File:Waxwings visit Elgin - geograph.org.uk - 1150911.jpg",
+   "File:Bohemian waxwing From The Crossley ID Guide Eastern Birds.jpg",
+   "File:Birds and nature (1905) (14755527095).jpg"
+  ],
+  "jemiolowka.main": [],
+  "jemiolowka.nest": [
+   "File:Bombycilla garrulus eggs 1861.jpg",
+   "File:Atlas de poche des oiseaux de France, Suisse, et Belgique, utiles ou nuisibles (Pl. 36) (10069158654).jpg",
+   "File:Bombycilla garrulus egg.jpg",
+   "File:A chapter on birds (Pl. 12) (9092014835).jpg"
   ],
   "jerzyk.flight": [
    "File:Common Swift 2025 07 18 02.jpg",
@@ -310,16 +613,38 @@
    "File:Apus affinis, swerm sirkel oor Austin Roberts-vr, Pta, a.mp3",
    "File:LL-Q33424 (iba)-Song GK-apus.wav"
   ],
-  "kawka.flight": [
-   "File:Corvus-01.jpg",
-   "File:Corvus monedula Oulu 20100905.JPG",
-   "File:Smygehuk (9063931029).jpg",
-   "File:Jackdaw In Flight.jpg",
-   "File:Coloeus monedula Perpezac-le-Blanc (1).jpg",
-   "File:Vogel im Flug.jpg",
-   "File:Wateringen 9-11-2014 (15735207326).jpg",
-   "File:2017-07. Птицы Донецка 10.jpg"
+  "jez.main": [],
+  "jez.sign": [
+   "File:Egagrópila de búho real tras comerse un erizo.JPG",
+   "File:Swamp Harrier chicks.jpg",
+   "File:Swamp Harrier chicks and hedgehog.jpg"
   ],
+  "jez.sound": [
+   "File:Sleeping Hegehog2.ogg",
+   "File:Sleeping Hegehog3.ogg",
+   "File:Sleeping Hegehog4.ogg"
+  ],
+  "jez.track": [
+   "File:Erinaceus.europaeus.tracks.jpg"
+  ],
+  "kania.flight": [
+   "File:Costa milan royal 1.jpg",
+   "File:Atterissage 2.jpg",
+   "File:A imposant bird of prey with attacking craw at Schaffhausen - panoramio.jpg",
+   "File:Dhünntalsperre Greifvogel im Flug.jpg",
+   "File:Domaniale des Soulanes de Nore 52.jpg",
+   "File:20210404 16-45 alpha6k iso100 f6.3 400s Rotmilan Nagoldtalsperre.jpg",
+   "File:Delbrück - 2022-03-16 - NSG Gunnewiesen (DSC 5097).jpg",
+   "File:2013-04-10 Regiono Wil (Foto Dietrich Michael Weidmann) 158.JPG"
+  ],
+  "kania.main": [],
+  "kania.nest": [
+   "File:Eggs of British Birds Seebohm 1896 Plate3.jpg"
+  ],
+  "kania.sound": [
+   "File:Milvus milvus - Red Kite XC576967.mp3"
+  ],
+  "kawka.flight": [],
   "kawka.main": [],
   "kawka.nest": [
    "File:Stonehenge birds nesting in megalith cavity April 2005.jpg",
@@ -334,16 +659,29 @@
   "kawka.sound": [
    "File:Jackdaws (Coloeus monedula) calling - Bærum, Norway 2021-04-03 (01).mp3"
   ],
-  "kos.flight": [
-   "File:Amsel weiblich Angriff.JPG",
-   "File:Merle-2.jpg",
-   "File:2010-05-26-Amsel2-1.jpg",
-   "File:NZ7 6931 (51844641169).jpg",
-   "File:2010-05-26-Amsel2-2.jpg",
-   "File:Blackbird Lodz(Poland)(js)05.jpg",
-   "File:20060413-Blackbird-MrBlackInFlight.jpg",
-   "File:2010-05-26-Amsel2-5.jpg"
+  "kormoran.flight": [
+   "File:Awkward Flying (192416885).jpeg",
+   "File:Cormorant (13541524243).jpg",
+   "File:Cormoran - Corvo mariño - Phalacrocorax carbo - 02.jpg",
+   "File:Anátidas en la Albufera de Valencia 14.jpg",
+   "File:Anátida volando en la Albufera de Valencia 02.jpg",
+   "File:Anátida volando en la Albufera de Valencia 03.jpg",
+   "File:Anátida volando en la Albufera de Valencia 04.jpg",
+   "File:Anátida volando en la Albufera de Valencia 01.jpg"
   ],
+  "kormoran.main": [],
+  "kormoran.nest": [
+   "File:Female lays 2 to 6 eggs, usually 3-4 in average.jpg",
+   "File:Eurasian great cormorants on nest (32462945067).jpg",
+   "File:Great Cormorant Nesting From Thrissur P3A0184.jpg",
+   "File:Kormorani munad.jpg",
+   "File:Bongsche Kiesgrube Totholz 1.jpg",
+   "File:Bongsche Kiesgrube Totholz 2.jpg",
+   "File:Seeadlermann unter Kormoranen.jpg",
+   "File:Kormoran - The great cormorant - Phalacrocorax carbo.jpg"
+  ],
+  "kormoran.sound": [],
+  "kos.flight": [],
   "kos.main": [],
   "kos.nest": [
    "File:Périgueux nid de merle (1).JPG",
@@ -365,13 +703,7 @@
    "File:Turdus merula - Common Blackbird XC550669.mp3",
    "File:Turdus merula - Common Blackbird XC546159.mp3"
   ],
-  "kowalik.flight": [
-   "File:Eurasian nuthatch (52439233334).jpg",
-   "File:2006 war der Kleiber Vogel des Jahres in Deutschland und Österreich.. 01.jpg",
-   "File:Bird Feeding time.jpg",
-   "File:Kleiber Flug.jpg",
-   "File:Nuthatch flying (3573369922).jpg"
-  ],
+  "kowalik.flight": [],
   "kowalik.main": [],
   "kowalik.nest": [
    "File:Kleiberei.jpg",
@@ -392,6 +724,32 @@
    "File:Kleiber (Sitta europaea) - Schwerin (Karausche) 2023-02-28 08 40 35.wav",
    "File:LL-Q150 (fra)-Totodu74-Sitta europaea europaea.wav",
    "File:LL-Q150 (fra)-Totodu74-Sitta europaea caucasica.wav"
+  ],
+  "krogulec.flight": [
+   "File:Aa Épervier d'Europe Accipiter nisus DSC 1124 (51408416265).jpg",
+   "File:Arrival - Flickr - Andy Morffew.jpg",
+   "File:Accipiter nisus (51133203363).jpg",
+   "File:Accipiter nisus -in flight-8.jpg",
+   "File:Eurasian Sparrowhawk (50900828456).jpg",
+   "File:Eurasian Sparrowhawk (49643350011).jpg",
+   "File:Eurasian Sparrowhawk (49643626387).jpg",
+   "File:AccipiterNisusFlightB.jpg"
+  ],
+  "krogulec.main": [],
+  "krogulec.nest": [
+   "File:Sparrowhawk Nest 01.07.12 (7538502016).jpg",
+   "File:Sparrowhawk Nest 01.07.12 (7538491050).jpg",
+   "File:Sparrowhawk Nest 01.07.12 (7521711388).jpg",
+   "File:Sparrowhawk Nest 01.07.12 (7538496512).jpg",
+   "File:Sparrowhawk Nest 09-07-09 (4483095060).jpg",
+   "File:Sparrowhawk Nest 09-07-09 (4482431561).jpg",
+   "File:Sparrowhawk Nest 09-07-09 (4482444343).jpg",
+   "File:Sparrowhawk Nest 09-07-09 (4482432527).jpg"
+  ],
+  "krogulec.sound": [
+   "File:Accipiter nisus - Eurasian Sparrowhawk XC234158.mp3",
+   "File:Accipiter nisus - Eurasian Sparrowhawk XC467097.mp3",
+   "File:Accipiter nisus.ogg"
   ],
   "kruk.flight": [
    "File:Corvus corax massif du Sancy 20230506.jpg",
@@ -429,16 +787,7 @@
    "File:Anas platyrhynchos in flight.jpg"
   ],
   "krzyzowka.main": [],
-  "krzyzowka.nest": [
-   "File:Ma - Anas platyrhynchos - 81.jpg",
-   "File:De jacht met de camera; (1909) (20659006998).jpg",
-   "File:Female mallard nest - natures pics edit2.jpg",
-   "File:Mallard female on nest RWD.jpg",
-   "File:Uovo di Germano Reale - panoramio.jpg",
-   "File:Female mallard nest - natures pics.jpg",
-   "File:Ma - Anas platyrhynchos - 78.jpg",
-   "File:Pictures of bird life - on woodland meadow, mountain and marsh (1903) (14563795097).jpg"
-  ],
+  "krzyzowka.nest": [],
   "krzyzowka.sound": [
    "File:Anas platyrhynchos - Mallard XC518422.mp3",
    "File:Anas platyrhynchos - Mallard XC62258.mp3"
@@ -454,6 +803,13 @@
    "File:Cuckoo - Minsmere (7873177286).jpg"
   ],
   "kukulka.main": [],
+  "kukulka.nest": [
+   "File:Kuckuck-Gartenrotschwanz-4.jpg",
+   "File:Kuckuck-Goldammer-4.jpg",
+   "File:Kuckuck-Gartengrasmücke-4.jpg",
+   "File:Kuckuck-Neuntöter-4.jpg",
+   "File:Cuckoo Eggs Mimicking Reed Warbler Eggs.JPG"
+  ],
   "kukulka.sound": [
    "File:Cuculus canorus - Common Cuckoo XC546155.mp3",
    "File:Cuculus canorus - Common Cuckoo XC539049.mp3",
@@ -513,6 +869,100 @@
    "File:Cygnus cygnus - Whooper Swan XC561008.mp3",
    "File:Cygnus olor - Mute Swan XC434964.mp3"
   ],
+  "lis.main": [],
+  "lis.sign": [
+   "File:Fox Den (48068670297).jpg",
+   "File:Fox Den (48068669832).jpg",
+   "File:Fox Den (48068615978).jpg",
+   "File:Fox Den (48068567156).jpg",
+   "File:Fox Den (48068566906).jpg",
+   "File:Fox Den (48068566691).jpg",
+   "File:Fox Den (48068668757).jpg",
+   "File:Fox Den (48068565541).jpg"
+  ],
+  "lis.track": [
+   "File:2024-12-25 09 08 41 Fresh red fox tracks in snow on a White Christmas along Aquetong Lane in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+   "File:Rävspår i snö i Väsmestorp, Sörby sn 9920.jpg",
+   "File:Fußabdruck vom Rotfuchs .jpg",
+   "File:Лисячі сліди на снігу - 20261130 144324.jpg",
+   "File:Red fox track in snow.jpg",
+   "File:Vulpes.vulpes.tracks.jpg",
+   "File:Fox Track (26191985512).jpg",
+   "File:Vulpes vulpes.jpg"
+  ],
+  "los.main": [],
+  "los.sign": [
+   "File:Isase ja emase põdra pabulad.JPG",
+   "File:Питкярантский р-н, Кютёсюрья, фекалии лося.jpg",
+   "File:Alces alces scat2.jpg",
+   "File:Elk droppings, Norway.jpg",
+   "File:Snowpoop.JPG",
+   "File:Moosepoop.JPG",
+   "File:Elk Poop (3948888316).jpg",
+   "File:Elk excrement.jpg"
+  ],
+  "los.track": [
+   "File:My glove beside moose track, Cape Jourimain Trail, NB (34039870486).jpg",
+   "File:Moose track (34316145155).jpg",
+   "File:Follow the Tracks (39903150983).jpg",
+   "File:1. Footprint from alces alces - 26.04.2008.jpg",
+   "File:Põdra külitamislohk ja haava närimise jäljed Kõrvemaal, 2016. aasta veebruaris..jpg",
+   "File:Moose tracks on ice.jpg",
+   "File:Moose Print in Snow with Hand.JPG",
+   "File:Tropy łosi Las Bemowski.jpg"
+  ],
+  "lyska.flight": [
+   "File:Fulica atra Radès lake.jpg",
+   "File:Fulica atra (13734530004).jpg",
+   "File:Fulica atra (13734529734).jpg",
+   "File:Fulica atra (13734526424).jpg",
+   "File:Fulica atra (13734162593).jpg",
+   "File:Fulica atra (13734130645).jpg",
+   "File:Fulica atra (13734532724).jpg",
+   "File:Fulica atra (13734529254).jpg"
+  ],
+  "lyska.main": [],
+  "lyska.nest": [
+   "File:Tervüren - Natur im Frühling - Blässhuhn im Nest P1010249.jpg",
+   "File:Tervüren - Natur im Frühling - Blässhuhn im Nest P1010250.jpg",
+   "File:Nest under construction (27533622668).jpg",
+   "File:Blesshuhn-Nest mit Küken im Naturschutzgebiet Schlosspark von Schloss Augustusburg Brühl im Schlossgraben.jpg",
+   "File:Blässhuhn (Fulica atra) im Nest. Gondelteich (Schwanenteich) in Waldenburg. 2H1A5542WI.jpg",
+   "File:Coot-nest-786.JPG",
+   "File:Coot Nest 31-05-11 (5783207031).jpg",
+   "File:Obersee-Rapperswil-Holzbrücke - leeres Gelege (Fulica atra) 2011-05-22 16-38-22 (Nokia N8).jpg"
+  ],
+  "lyska.sound": [
+   "File:Fulica atra - Eurasian Coot XC434599.mp3",
+   "File:Fulica atra - Eurasian Coot XC432890.mp3",
+   "File:Fulica atra - Eurasian Coot XC481323.mp3",
+   "File:Fulica atra - Eurasian Coot XC476234.mp3",
+   "File:Fulica atra - Eurasian Coot XC476232.mp3",
+   "File:Fulica atra - Eurasian Coot XC467829.mp3",
+   "File:Fulica atra - Eurasian Coot XC519437.mp3",
+   "File:Fulica atra - Eurasian Coot XC519436.mp3"
+  ],
+  "mewa_srebrzysta.flight": [
+   "File:A Gull.JPG",
+   "File:2011 - on the boat (6046956021).jpg",
+   "File:Wanstead Park Heronry Pond, gulls, geese, pigeons, Epping Forest, England 01.jpg",
+   "File:Wanstead Park Heronry Pond, gulls, geese, pigeons, Epping Forest, England 02.jpg",
+   "File:Wanstead Park Heronry Pond, gulls and pigeons, Epping Forest, England 01.jpg",
+   "File:Wanstead Park Heronry Pond, gulls and pigeons, Epping Forest, England 02.jpg",
+   "File:20190424 Zilvermeeuw van wiek.jpg",
+   "File:Angreifende Silbermöwe auf Spiekeroog, Nationalpark niedersächsisches Wattenmeer.jpg"
+  ],
+  "mewa_srebrzysta.main": [],
+  "mewa_srebrzysta.nest": [
+   "File:Herring gull eggs.jpg",
+   "File:Larus argentatus eggs.jpg",
+   "File:198 Île Vierge Nid d'oeufs de goélands.JPG",
+   "File:Солонець-Тузли 154.JPG",
+   "File:Rosenrot og måsegg.jpg",
+   "File:Rosenrot og måsegg 02.jpg",
+   "File:Herrig gulls nest.jpg",
+   "File:Солонець-Тузли 191.JPG"
+  ],
   "modraszka.flight": [
    "File:Patrick-hendry-425640 Tit in flight.jpg",
    "File:Mejsene fodres-3.jpg",
@@ -544,6 +994,79 @@
    "File:Cyanistes caeruleus - Eurasian Blue Tit XC541811.mp3",
    "File:Cyanistes caeruleus - Eurasian Blue Tit XC541761.mp3"
   ],
+  "mysikrolik.flight": [
+   "File:Regulus calendula 106669998.jpg",
+   "File:Regulus calendula 106723010.jpg",
+   "File:Regulus Missile Mail at Naval Air Station Mayport, Florida (USA), 8 June 1959 (L55-16.2.30).jpg",
+   "File:SSM-N-9 Regulus II missile in flight 1957.jpg",
+   "File:Bristol Britannia 253 ‘XM496 496’ “Regulus” (51854963233).jpg",
+   "File:Bristol Britannia 253 ‘XM496 496’ “Regulus” (51855207829).jpg",
+   "File:SSM-N-8 Regulus landing at Murco Lake c1954.jpg",
+   "File:SSM-N-8 Regulus with T-33 Shooting Star at Muroc Lake c1954.jpg"
+  ],
+  "mysikrolik.main": [],
+  "mysikrolik.nest": [
+   "File:Regulus regulus (AM LB12414-2).jpg",
+   "File:Regulus regulus (AM LB12416-1).jpg",
+   "File:Regulus regulus (AM LB12417-1).jpg",
+   "File:Regulus regulus (AM LB12415-1).jpg"
+  ],
+  "mysikrolik.sound": [
+   "File:Regulus regulus - Goldcrest XC513342.mp3",
+   "File:Regulus regulus - Goldcrest XC568419.mp3",
+   "File:XC164989-Eurasian Nuthatch call Oostermaet NL 2014.ogg",
+   "File:Regulus regulus - Goldcrest XC501794.mp3",
+   "File:Regulus regulus - Goldcrest XC475114.mp3",
+   "File:Goldcrest (Regulus regulus) (W1CDR0001500 BD19).ogg",
+   "File:RegulusRegulusSongSlovakiaOlympusLS11file0212.ogg"
+  ],
+  "mysz.flight": [
+   "File:20150726 033 Kessel Weerdbeemden (20022894445).jpg",
+   "File:20150419 003 Kessel Vliegende Buizerd (17201107411).jpg",
+   "File:20150323 039 Kessel Weerdbeemden Vliegende Buizerd (16284589684).jpg",
+   "File:2010-02-18 (54) bird.JPG",
+   "File:2010-02-18 (55) Mäusebussard, Common Buzzard, Buteo buteo.JPG",
+   "File:2010-02-18 (56) Mäusebussard, Common Buzzard, Buteo buteo.JPG",
+   "File:2010-06-15 (32) Mäusebussard, Common Buzzard, Buteo buteo.JPG",
+   "File:2010-06-15 (33) Mäusebussard, Common Buzzard, Buteo buteo.JPG"
+  ],
+  "mysz.main": [],
+  "mysz.nest": [
+   "File:Eggs of British Birds Seebohm 1896 Plate3-Buteo buteo.jpg",
+   "File:Ei van een Buizerd (Buteo buteo) 01.jpg",
+   "File:Eggs of British Birds Seebohm 1896 Plate3.jpg"
+  ],
+  "mysz.sound": [
+   "File:Buteo buteo - Common Buzzard XC538277.mp3",
+   "File:Buteo nitidus - Grey-lined Hawk XC250548.mp3",
+   "File:Buteo platypterus - Broad-winged Hawk XC178041.mp3",
+   "File:Buteo lineatus - Red-shouldered Hawk XC477484.mp3",
+   "File:Buteo platypterus - Broad-winged Hawk XC241108.mp3",
+   "File:Buteo platypterus - Broad-winged Hawk XC250549.mp3",
+   "File:Buteo swainsoni - Swainson's Hawk XC493363.mp3",
+   "File:Buteo platypterus - Broad-winged Hawk XC575078.mp3"
+  ],
+  "perkoz.flight": [
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 11.jpg",
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 12.jpg",
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 14.jpg",
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 18.jpg",
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 19.jpg",
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 23.jpg",
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 13.jpg",
+   "File:Pagney (Jura) Grèbe huppé à l'envol hdsr 1DMkIII 2018 01 11 9999 33.jpg"
+  ],
+  "perkoz.main": [],
+  "perkoz.nest": [
+   "File:Podiceps cristatus -Vaxholm, Sweden -nest-8 (1).jpg",
+   "File:Great crested grebe, nesting (14193907368).jpg",
+   "File:Great crested grebe, nesting (14194062367).jpg",
+   "File:Great crested grebe, nesting (14357409336).jpg",
+   "File:Great Crested Grebe with Eggs.jpg",
+   "File:Great crested grebes (Podiceps cristatus) on nest.jpg",
+   "File:Podiceps cristatus (brütend) - Obersee-Holzbrücke-Rapperswil 2011-05-03 17-08-50.JPG",
+   "File:Podiceps cristatus (brütend) - Obersee-Holzbrücke-Rapperswil 2011-05-03 17-09-24.JPG"
+  ],
   "pliszka.flight": [
    "File:Motacilla alba, Kalkara, (2026) (02).jpg",
    "File:Motacilla alba - Bergeronnette grise04.jpg",
@@ -565,6 +1088,101 @@
    "File:Bachstelzennest.JPG",
    "File:Linerleegg.JPG"
   ],
+  "pliszka.sound": [
+   "File:Motacilla alba - White Wagtail XC501786.mp3"
+  ],
+  "plomykowka.flight": [
+   "File:Barn Owl in Norfolk.jpg",
+   "File:Barn Owl West Acre 1.jpg",
+   "File:Barn owl (30787330414).jpg",
+   "File:Flying owl.jpg",
+   "File:Front view of a barn owl - Tyto alba - in flight.jpg",
+   "File:Barn Owl South Acre 2.jpg",
+   "File:Barn Owl South Acre 1.jpg",
+   "File:Tyto alba 2 Luc Viatour.jpg"
+  ],
+  "plomykowka.main": [],
+  "plomykowka.nest": [
+   "File:Herfstwandeling door het Wijnjeterper Schar 21.jpg",
+   "File:Herfstwandeling door het Wijnjeterper Schar 23.jpg",
+   "File:Tyto alba-ku.jpg",
+   "File:Barn owl conservation in Palestine.jpg"
+  ],
+  "plomykowka.sound": [
+   "File:Tyto alba - Western Barn Owl XC432000.mp3",
+   "File:Tyto alba - Western Barn Owl XC345927.mp3",
+   "File:Tyto alba - Western Barn Owl XC436946.mp3",
+   "File:Tyto alba - Western Barn Owl XC433736.mp3",
+   "File:Tyto alba - Western Barn Owl XC545944.mp3",
+   "File:Tyto alba - Western Barn Owl XC592539.mp3",
+   "File:Barn Owl (Tyto alba) (W TYTO ALBA R1 C16).ogg",
+   "File:Tyto alba - Western Barn Owl XC540358.mp3"
+  ],
+  "pustulka.flight": [
+   "File:A Common Kestrel in Flight (49809813381).jpg",
+   "File:A Common Kestrel in Flight (49620885193).jpg",
+   "File:078 Wild Common kestrel in flight at Pfyn-Finges Photo by Giles Laurent.jpg",
+   "File:A Common Kestrel hovering in the air! (49588028528).jpg",
+   "File:A Kestrel Taking Off (49231789576).jpg",
+   "File:A kestrel prepares to swoop down on its next meal (54297184736).jpg",
+   "File:2-IMG 7582.jpg",
+   "File:20210524 006 Koudum, Torenvalk (Falco tinnunculus).jpg"
+  ],
+  "pustulka.main": [],
+  "pustulka.nest": [
+   "File:Kestrel nest 02.JPG",
+   "File:Kestrel nest 03.JPG",
+   "File:Banding of Protected Birds of Prey (7848303).jpg",
+   "File:Ous de Xoriguer comú.JPG",
+   "File:Falcotinnunculuseggs.JPG",
+   "File:Turmfalken Eier im Blumenkasten.jpg",
+   "File:Falco tinnunculus clutch Paslières 20210514.jpg",
+   "File:Turmfalkeneier.jpg"
+  ],
+  "pustulka.sound": [
+   "File:Falco tinnunculus - Common Kestrel XC474122.mp3",
+   "File:Falco tinnunculus - Common Kestrel XC474112.mp3",
+   "File:Falco tinnunculus - Common Kestrel XC468409.mp3",
+   "File:Falco tinnunculus - Common Kestrel XC468403.mp3",
+   "File:Falco tinnunculus - Common Kestrel XC589714.mp3",
+   "File:Falco tinnunculus - Common Kestrel XC478287.mp3",
+   "File:Falco tinnunculus - Common Kestrel XC463430.mp3",
+   "File:Falco tinnunculus - Common Kestrel XC478472.mp3"
+  ],
+  "puszczyk.flight": [
+   "File:'Aluco' - geograph.org.uk - 2448936.jpg",
+   "File:Tawny owl at night (42511916510).jpg",
+   "File:'Florence' Entertains (5698940457).jpg",
+   "File:'Florence' (5637734399).jpg",
+   "File:'Florence' Makes her Entrance (5648586599).jpg",
+   "File:'Florence' (5541288208).jpg",
+   "File:Strix aluco 1 (Martin Mecnarowski).jpg",
+   "File:Strix aluco 4 (Martin Mecnarowski).jpg"
+  ],
+  "puszczyk.main": [
+   "File:Neugier der Waldkauz Ästlinge, Rombergpark Dortmund (27903789847).jpg",
+   "File:Owl with Rat.jpg",
+   "File:Owl with Rat cropped.jpg",
+   "File:Kattuggla, tonåring.jpg",
+   "File:Hoelk f Wuppertal Dönberg NSGHardenberger Bachtal.jpg",
+   "File:Kattuggla, Bergaholm, Salem, Sörmland, November 2017 (24972910018).jpg",
+   "File:Asleep (51116731229).jpg",
+   "File:Owl The Nightbird.jpg"
+  ],
+  "puszczyk.nest": [
+   "File:Strix aluco (AM LB10540-1).jpg",
+   "File:PSM V11 D162 The tawny owl of europe.jpg"
+  ],
+  "puszczyk.sound": [
+   "File:Strix aluco - Tawny Owl XC404476.mp3",
+   "File:Strix aluco - Tawny Owl XC457393.mp3",
+   "File:Strix aluco - Tawny Owl XC471318.mp3",
+   "File:Strix aluco - Tawny Owl XC565862.mp3",
+   "File:Strix aluco - Tawny Owl XC565861.mp3",
+   "File:Strix aluco - Tawny Owl XC583838.mp3",
+   "File:Strix aluco - Tawny Owl XC583837.mp3",
+   "File:Strix aluco - Tawny Owl XC583836.mp3"
+  ],
   "rudzik.flight": [
    "File:Danflug.jpg",
    "File:First strike. - Flickr - Free the Image.jpg",
@@ -573,16 +1191,7 @@
    "File:Erithacus rubecula -RHS Garden Harlow Carr-8c.jpg"
   ],
   "rudzik.main": [],
-  "rudzik.nest": [
-   "File:Egg of European Robin.jpg",
-   "File:Erithacus rubecula eggs.JPG",
-   "File:Danflug.jpg",
-   "File:Schädelnest.JPG",
-   "File:European robin (Erithacus rubecula) with nest material.jpg",
-   "File:Essays and photographs. Some birds of the Canary Islands and South Africa (1901) (14568737700).jpg",
-   "File:Erithacus.rubecula.-.lindsey.jpg",
-   "File:Robin Egg (21.4 mm x 15.2 mm Egg Size) (5922488628).jpg"
-  ],
+  "rudzik.nest": [],
   "rudzik.sound": [
    "File:Erithacus rubecula - European Robin XC542842.mp3",
    "File:Erithacus rubecula - European Robin XC473253.mp3",
@@ -592,6 +1201,69 @@
    "File:Erithacus rubecula - European Robin XC249306.mp3",
    "File:Erithacus rubecula - European Robin XC114615.mp3",
    "File:Erithacus rubecula - European Robin XC510540.mp3"
+  ],
+  "rybitwa.flight": [
+   "File:Common Tern (9305044267).jpg",
+   "File:A Steep Tern (8866470749).jpg",
+   "File:Black-headed gull with Common tern 2025 06 20.jpg",
+   "File:Common tern (Sterna hirundo) 2019.jpg",
+   "File:Common tern (Sterna hirundo) 2026.jpg",
+   "File:Common Tern (17640376202).jpg",
+   "File:Common tern (44224123142).jpg",
+   "File:Charrán común.JPG"
+  ],
+  "rybitwa.main": [],
+  "rybitwa.nest": [
+   "File:Common Tern Nest with Three Eggs (1) (3592958713).jpg",
+   "File:... The domestic cat; bird killer, mouser and destroyer of wild life; means of utilizing and controlling it (1916) (20370265263).jpg",
+   "File:New Marker and Old (3593866954).jpg",
+   "File:Common Tern Nest with Three Eggs and Three Rocks.jpg",
+   "File:Common Tern Nest with Five Eggs.jpg",
+   "File:Common Tern Nest with Three Eggs (2).jpg",
+   "File:Common Tern Nest with Three Eggs (2) (3593033259).jpg",
+   "File:Common Tern Nest with Five Eggs (3593856768).jpg"
+  ],
+  "rybolow.flight": [
+   "File:An osprey (Pandion haliaetus) kiting above the Gardner River (2) (46903428425).jpg",
+   "File:An osprey (Pandion haliaetus) kiting above the Gardner River (47767565602).jpg",
+   "File:Blast-off Bob Rottenberg (50710895416).jpg",
+   "File:20260410 osprey wethersfield cove PD03862 1.jpg",
+   "File:20260411 osprey wethersfield cove PD03910.jpg",
+   "File:20260411 osprey wethersfield cove PD03911.jpg",
+   "File:20260411 osprey wethersfield cove PD04100.jpg",
+   "File:A7R07131 (52047247288).jpg"
+  ],
+  "rybolow.main": [],
+  "rybolow.nest": [
+   "File:Banff Osprey Nest (222388111).jpg",
+   "File:Nesting Ospreys (3764511356).jpg",
+   "File:Nesting Ospreys (3823896513).jpg",
+   "File:Darling NWR 2016 6.JPG",
+   "File:Birds (4924475982).jpg",
+   "File:Juvenile osprey (Pandion haliaetus) testing its wings, Waquoit Bay National Estuarine Research Reserve, Maine, US (PPL1-Corrected) julesvernex2.jpg",
+   "File:Juvenile osprey (Pandion haliaetus) testing its wings, Waquoit Bay National Estuarine Research Reserve, Maine, US (PPL1-Corrected) julesvernex2-2.jpg",
+   "File:Juvenile osprey (Pandion haliaetus) testing its wings, Waquoit Bay National Estuarine Research Reserve, Maine, US (PPL1-Corrected) julesvernex2-3.jpg"
+  ],
+  "sarna.main": [],
+  "sarna.sign": [
+   "File:Roe deer droppings.jpg",
+   "File:Metskitse väljaheited.jpg",
+   "File:Powiat kościerski - Malary - 003.JPG",
+   "File:Послід Косулі (Capreolus capreolus) в заказнику Михайловичі.jpg",
+   "File:Roe deer feces Puy-de-Dome 2013-04-03.jpg",
+   "File:Capreolus capreolus 03.2025 (3).jpg",
+   "File:090405 Rehlosung web.jpg",
+   "File:Capreolus.capreolus.dung.jpg"
+  ],
+  "sarna.track": [
+   "File:Trace dans la neige - img 28451.jpg",
+   "File:Huella de corzo.jpg",
+   "File:Rådjursspår i snö i Väsmestorp, Sörby sn 3049.jpg",
+   "File:Bishop Monkton Ings 7 March 2020 (6).JPG",
+   "File:Bishop Monkton Ings 7 March 2020 (7).JPG",
+   "File:Capreolus capreolus 03.2025 (2).jpg",
+   "File:PL Piaski Duchowne, Wisla, 2016.07.16, fot I Nowicka (95).jpg",
+   "File:Capreolus.capreolus.tracks.jpg"
   ],
   "sierpowka.flight": [
    "File:A pair of Collared Doves in flight.jpg",
@@ -644,6 +1316,17 @@
    "File:Mystery mystery - Identity unknown XC571979.mp3",
    "File:Alauda arvensis - Eurasian Skylark XC528350.mp3"
   ],
+  "slowik.main": [],
+  "slowik.nest": [
+   "File:Atlas de poche des oiseaux de France, Suisse, et Belgique, utiles ou nuisibles (Pl. 26) (10069193966).jpg",
+   "File:Eggs of British Birds Seebohm 1896 Plate51.jpg"
+  ],
+  "slowik.sound": [
+   "File:Thrush Nightingale song.ogg",
+   "File:Luscinia luscinia.ogg",
+   "File:Singing of the Luscinia.ogg",
+   "File:Luscinia luscinia.wav"
+  ],
   "smieszka.flight": [
    "File:Black-headed gull (Chroicocephalus ridibundus) in Guwahati, Assam DSC 3677.jpg",
    "File:Black-headed Gull 2023 11 26 02.jpg",
@@ -655,16 +1338,7 @@
    "File:091 Wild Black-headed gull in flight at Lake Geneva during golden hour Photo by Giles Laurent.jpg"
   ],
   "smieszka.main": [],
-  "smieszka.nest": [
-   "File:Black-headed gulls (Chroicocephalus ridibundus) nesting.jpg",
-   "File:LachMoewenNest.jpg",
-   "File:Larus ridibundas Egg from Storhåll.jpg",
-   "File:Black-headed Gulls.JPG",
-   "File:Пара мартинів звичайних на гнізді (Larus ridibundus).jpg",
-   "File:Птенцы сизой чайки.jpg",
-   "File:Lachmöwen am Nest (Chroicocephalus ridibundus) im NSG Wagbachniederung 05.jpg",
-   "File:Naurulokki pesii.jpg"
-  ],
+  "smieszka.nest": [],
   "smieszka.sound": [
    "File:Chroicocephalus ridibundus - Black-headed Gull XC436937.mp3",
    "File:Chroicocephalus ridibundus - Black-headed Gull XC143894.mp3",
@@ -717,16 +1391,7 @@
    "File:Pie en vol avec une branche devant le Granier (mai 2020) 1.JPG"
   ],
   "sroka.main": [],
-  "sroka.nest": [
-   "File:Bomengroep aan fietspad om Langweerderwielen (Langwarder Wielen). Oostkant 03.jpg",
-   "File:Bomengroep aan fietspad om Langweerderwielen (Langwarder Wielen). Oostkant 05.jpg",
-   "File:Bomengroep aan fietspad om Langweerderwielen (Langwarder Wielen). Oostkant 02.jpg",
-   "File:Un nid de pie bavarde (2).JPG",
-   "File:Big nest found in dense Salix sp. shrubbery, Aug 2026 02.jpg",
-   "File:Pica pica.01.jpg",
-   "File:Un nid de pie bavarde (3).JPG",
-   "File:Magpie coming home (3492002692).jpg"
-  ],
+  "sroka.nest": [],
   "sroka.sound": [
    "File:Pica pica - Eurasian Magpie XC551758.mp3",
    "File:Pica pica - Eurasian Magpie XC432921.mp3",
@@ -736,6 +1401,33 @@
    "File:Pica pica-2015.6.11-part 1.flac",
    "File:Pica pica-2015.6.11-part 6.flac",
    "File:Pica pica-2015.6.11-part 4.flac"
+  ],
+  "strzyzyk.main": [
+   "File:صعوة نمنمة الشتاء.jpg",
+   "File:An unfortunate troglodyte - geograph.org.uk - 6330854.jpg",
+   "File:نمنمة الشتاء الصعوبة.jpg",
+   "File:Eurasian wren.jpg",
+   "File:صعوة من جبال ميثلون.jpg"
+  ],
+  "strzyzyk.nest": [
+   "File:Wren Nest 11-06-09 (3651653162).jpg",
+   "File:Wren Nest 23-05-09 (3648013940).jpg",
+   "File:Wren Nest 24-03-12 (7011861135).jpg",
+   "File:Wren (Troglodytes troglodytes) nest in beech tree, Coilsholm Wood, Failford. South Ayrshire, Scotland.jpg",
+   "File:Wren Nest 05-04-10 (4495049178).jpg",
+   "File:Wren Nest 03-05-10 (4576254490).jpg",
+   "File:Wren Nest 24-04-10 (4576271158).jpg",
+   "File:Troglodytes troglodytes eggs.JPG"
+  ],
+  "strzyzyk.sound": [
+   "File:XC27159 - Winterkoning - Troglodytes troglodytes.ogg",
+   "File:Troglodytes troglodytes - Eurasian Wren XC269087.mp3",
+   "File:Troglodytes troglodytes - Eurasian Wren XC27159.mp3",
+   "File:Troglodytes troglodytes - Eurasian Wren XC461185.mp3",
+   "File:Troglodytes troglodytes - Eurasian Wren XC474428.mp3",
+   "File:Troglodytes troglodytes - Eurasian Wren XC468705.mp3",
+   "File:Troglodytes troglodytes - Eurasian Wren XC425718.mp3",
+   "File:Troglodytes troglodytes - Eurasian Wren XC543697.mp3"
   ],
   "szczygiel.flight": [
    "File:Servian - Chardonnerets en groupe 02.jpg",
@@ -779,16 +1471,7 @@
    "File:Auffliegender Star.jpg"
   ],
   "szpak.main": [],
-  "szpak.nest": [
-   "File:Fodringstid ved stærekassen-3.jpg",
-   "File:Sturnus vulgaris (AM LB10589-1).jpg",
-   "File:Sturnus vulgaris (AM LB10590-1).jpg",
-   "File:Sturnus vulgaris (AM LB9538-1).jpg",
-   "File:Sturnus vulgaris (AM LB11523-1).jpg",
-   "File:Starling on a nest box (17890702180).jpg",
-   "File:Sturnus vulgaris (AM LB12832-1).jpg",
-   "File:Sturnus vulgaris (Star) 2024-04-25 (01).jpg"
-  ],
+  "szpak.nest": [],
   "szpak.sound": [
    "File:Sturnus vulgaris - Common Starling XC527723.mp3",
    "File:Sturnus vulgaris - Common Starling XC483803.mp3",
@@ -798,6 +1481,76 @@
    "File:Sturnus vulgaris - Common Starling XC473248.mp3",
    "File:Sturnus vulgaris - Common Starling XC401497.mp3",
    "File:Sturnus vulgaris - Common Starling XC478095.mp3"
+  ],
+  "uszatka.flight": [
+   "File:Long-eared Owl (16404618335).jpg",
+   "File:Long Eared Owl - Asio otus (50345975341).jpg",
+   "File:'Archimedes' (5736504846).jpg",
+   "File:Hornuggla, Örebro, Närke, March 2018 (44569194011).jpg",
+   "File:'Archimedes' (5721357639).jpg",
+   "File:'Archimedes' (5750009115).jpg",
+   "File:'Archimedes' and Laura - geograph.org.uk - 2379271.jpg",
+   "File:'Archimedes' (5720225464).jpg"
+  ],
+  "uszatka.main": [
+   "File:Becky Matsubara - Long-eared Owl 2018-01-13.jpg",
+   "File:Asio Otus Otus - Waldohreule - northern Germany, wild II.jpg",
+   "File:Asio otus (Périgné) 22052019 01.jpg",
+   "File:Asio otus (Périgné) 23052019 01.jpg",
+   "File:Asio otus (Périgné) 23052019 03.jpg",
+   "File:Asio otus Downsview Park Toronto 3.jpg",
+   "File:Asio otus Downsview Park Toronto 5.jpg",
+   "File:047 Long-eared owl in Avenches Photo by Giles Laurent.jpg"
+  ],
+  "uszatka.nest": [
+   "File:Mono Lake, California (ff4c4cb424fa417784496781a0c02627).jpg"
+  ],
+  "uszatka.sound": [
+   "File:Asio otus - Long-eared Owl XC528380.mp3",
+   "File:DM550073AsioOtus.ogg",
+   "File:Asio otus - Long-eared Owl XC513606.mp3",
+   "File:Asio otus - Long-eared Owl XC513605.mp3",
+   "File:Asio otus - Long-eared Owl XC513604.mp3",
+   "File:Asio otus - Long-eared Owl XC513602.mp3",
+   "File:Asio otus - Long-eared Owl XC571684.mp3",
+   "File:Asio otus - Long-eared Owl XC423552.mp3"
+  ],
+  "wiewiorka.main": [],
+  "wiewiorka.sign": [
+   "File:LipyPriRadaveHniezdoVeverice.jpg",
+   "File:Drey in a Tree (32517405005).jpg",
+   "File:Eichhoernchen (Kiel)-msu-1302.jpg",
+   "File:DSC 0459 гайно.jpg",
+   "File:Sciurus vulgaris in the Großer Tiergarten Berlin 2024-04-28 01.jpg",
+   "File:Sciurus vulgaris in the Großer Tiergarten Berlin 2024-04-28 02.jpg",
+   "File:Sciurus vulgaris in the Großer Tiergarten Berlin 2024-04-28 03.jpg",
+   "File:Sciurus vulgaris in the Großer Tiergarten Berlin 2024-04-28 04.jpg"
+  ],
+  "wilga.flight": [
+   "File:Flying (18699523879).jpg",
+   "File:Flying (18699550119).jpg",
+   "File:Flying (18888510231).jpg"
+  ],
+  "wilga.main": [],
+  "wilga.nest": [
+   "File:সোনালী বেনেবউ.jpg",
+   "File:গোল্ডেন ওরিওলের পরিবার.jpg",
+   "File:Wielewaal zittend op nest in boom Les oiseaux et leurs nids 2e Série Les oiseaux chanteurs (Suite). (serietitel), RP-F-2001-8-63.jpg",
+   "File:Wielewaal die een nest bouwt in een boom Les oiseaux et leurs nids 2e Série Les oiseaux chanteurs (Suite). (serietitel), RP-F-2001-8-64.jpg",
+   "File:Wielewaal zittend op tak naast nest in boom Les oiseaux et leurs nids 2e Série Les oiseaux chanteurs (Suite). (serietitel), RP-F-2001-8-65.jpg",
+   "File:Bird-hunting through wild Europe (1908) (20195494280).jpg",
+   "File:Oriolus oriolus Barcelona 6.jpg",
+   "File:Oriolus oriolus 2.jpg"
+  ],
+  "wilga.sound": [
+   "File:Oriolus oriolus - Eurasian Golden Oriole XC431707.mp3",
+   "File:Oriolus oriolus - Eurasian Golden Oriole XC481644.mp3",
+   "File:Oriolus oriolus - Eurasian Golden Oriole XC488226.mp3",
+   "File:Oriolus oriolus - Eurasian Golden Oriole XC563031.mp3",
+   "File:Oriolus oriolus voice.ogg",
+   "File:GoldenOriole OriolusOriolus song Slovakia OlympusDM550.ogg",
+   "File:Pirol Nähe Dahme-Mark (Andreas Plank, 21.05.2011).ogg",
+   "File:OriolusOriolus Call Slovakia OlympusDM550 file0176.ogg"
   ],
   "wrobel.flight": [
    "File:Passer domesticus -copulating Scotland-3.jpg",
@@ -861,6 +1614,18 @@
    "File:Corvus corone - Carrion Crow XC147235.mp3",
    "File:Corvus corone - Carrion Crow XC463048.mp3"
   ],
+  "zajac.main": [
+   "File:European hare, Lepus europaeus, Fälthare (50918191563).jpg",
+   "File:Feldhase im LSG Bergstraße Nord.jpg",
+   "File:2018-04-29 Halljänes.jpg",
+   "File:Feldhase auf Feld Naturschutzgebiet Frankfurter Grüngürtel.jpg",
+   "File:Feldhase - Flickr - Ralf Hüsges.jpg",
+   "File:Bähh - Flickr - Ralf Hüsges.jpg",
+   "File:Ackerland mit Feldhasen (Lepus europaeus) 1.jpg",
+   "File:Feldhase Lepus europaeus.jpg"
+  ],
+  "zajac.sign": [],
+  "zajac.track": [],
   "zieba.flight": [
    "File:Auffliegendes Buchfinkweibchen Fulda Juni 2012.JPG",
    "File:Sciurus vulgaris - ‘Quick hide !’ (51759741848).jpg",
@@ -891,7 +1656,89 @@
    "File:Fringilla coelebs - Common Chaffinch XC477972.mp3",
    "File:Fringilla coelebs - Common Chaffinch XC538310.mp3",
    "File:Fringilla coelebs - Common Chaffinch XC568882.mp3"
+  ],
+  "zimorodek.flight": [
+   "File:Common kingfisher in flight.jpg",
+   "File:Commin kingfisher flying.jpg",
+   "File:Ein Eisvogel im Schwebflug.jpg",
+   "File:Létající drahokam.jpg",
+   "File:Landschaftsschutzgebiet-Müritz-Seen-Park-msu-2024-1440-.jpg",
+   "File:Landschaftsschutzgebiet-Müritz-Seen-Park-msu-2024-1441-.jpg",
+   "File:Landschaftsschutzgebiet-Müritz-Seen-Park-msu-2024-1442-.jpg",
+   "File:Landschaftsschutzgebiet-Müritz-Seen-Park-msu-2024-1444-.jpg"
+  ],
+  "zimorodek.main": [],
+  "zimorodek.nest": [
+   "File:Kingfisher pellet - 2020-02-02 - Andy Mabbett - 01.jpg",
+   "File:L7A1658Ijsvogelbraakbaljpg.jpg"
+  ],
+  "zimorodek.sound": [],
+  "zubr.main": [],
+  "zubr.sign": [
+   "File:Wisent feces-Skupowo-2.jpg",
+   "File:Wisent feces-Siemianowka-1.jpg",
+   "File:Wisent feces-Skupowo-3a.jpg",
+   "File:Wisent feces-Skupowo-3b.jpg"
+  ],
+  "zuraw.flight": [
+   "File:Common Crane in flight from Little Rann of Kutch, Gujarat 02.jpg",
+   "File:Common Crane in flight from Little Rann of Kutch, Gujarat 03.jpg",
+   "File:Common crane in flight at Hula valley.jpg",
+   "File:Askania-Nova Steppe 21 (YDS 1666).jpg",
+   "File:Common Crane at Sunset.jpg",
+   "File:C7D22204 DxO.jpg",
+   "File:Common crane birding berlin 10.17.22 DSC 4973.jpg",
+   "File:Common crane - Pulken (26812460216).jpg"
+  ],
+  "zuraw.main": [],
+  "zuraw.nest": [
+   "File:Crane egg, Saal (LRM 20200628 163343-hdr).jpg",
+   "File:Magasin de zoologie BHL2266952.jpg"
+  ],
+  "zuraw.sound": [
+   "File:Gervės.ogg",
+   "File:Grus grus - Common Crane XC594758.mp3",
+   "File:Grus grus.ogg",
+   "File:Grus grus hunneberget.ogg",
+   "File:Gus grus shouting in the Teufelsbruch swamp (Berlin-Spandau) 03.ogg",
+   "File:Gus grus shouting in the Teufelsbruch swamp (Berlin-Spandau) 02.ogg",
+   "File:Gus grus shouting in the Teufelsbruch swamp (Berlin-Spandau) 01.ogg"
   ]
+ },
+ "bazant.main": {
+  "author": "",
+  "file": "assets/img/birds/bazant-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_2_tom_(Lukasz_Lukasik).jpg",
+  "title": "File:Phasianus colchicus 2 tom (Lukasz Lukasik).jpg"
+ },
+ "bazant.nest": {
+  "author": "Zerocool.marko",
+  "file": "assets/img/birds/bazant-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Jaja_fazana,_Djerdap_NP,_Srbija_(111).jpg",
+  "title": "File:Jaja fazana, Djerdap NP, Srbija (111).jpg"
+ },
+ "bielik.flight": {
+  "author": "Andreas Weith",
+  "file": "assets/img/birds/bielik-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Adult_white-tailed_eagle_(Haliaeetus_albicilla)_of_central_Poland_in_flight_(3).jpg",
+  "title": "File:Adult white-tailed eagle (Haliaeetus albicilla) of central Poland in flight (3).jpg"
+ },
+ "bielik.main": {
+  "author": "Karl Adami",
+  "file": "assets/img/birds/bielik-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Merikotkas_kanarbikus.jpg",
+  "title": "File:Merikotkas kanarbikus.jpg"
+ },
+ "bielik.nest": {
+  "author": "Nikola Veljković",
+  "file": "assets/img/birds/bielik-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:White-tailed_eagle%27s_nest_(Haliaeetus_albicilla).jpg",
+  "title": "File:White-tailed eagle's nest (Haliaeetus albicilla).jpg"
  },
  "bocian.flight": {
   "author": "Charles J. Sharp",
@@ -908,11 +1755,39 @@
   "title": "File:Ciconia ciconia - 01.jpg"
  },
  "bocian.nest": {
-  "author": "Charles J. Sharp",
+  "author": "Jakub Hałun",
   "file": "assets/img/birds/bocian-nest.jpg",
   "license": "CC BY-SA 4.0",
-  "src": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_in_flight_with_transmitter.jpg",
-  "title": "File:White stork (Ciconia ciconia) in flight with transmitter.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_nest,_Rust,_Burgenland,_Austria,_20220425_1329_5068.jpg",
+  "title": "File:Ciconia ciconia nest, Rust, Burgenland, Austria, 20220425 1329 5068.jpg"
+ },
+ "bocian.sound": {
+  "author": "felix.blume",
+  "file": "assets/audio/birds/bocian.mp3",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_bill-clattering.ogg",
+  "title": "File:Ciconia ciconia bill-clattering.ogg"
+ },
+ "bocian_czarny.flight": {
+  "author": "Aditya Pal",
+  "file": "assets/img/birds/bocian_czarny-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Black_stork_flying_in_Koshi_Tappu_Wildlife_Reserve.jpg",
+  "title": "File:Black stork flying in Koshi Tappu Wildlife Reserve.jpg"
+ },
+ "bocian_czarny.main": {
+  "author": "",
+  "file": "assets/img/birds/bocian_czarny-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra_1_(Lukasz_Lukasik)_edit.jpg",
+  "title": "File:Ciconia nigra 1 (Lukasz Lukasik) edit.jpg"
+ },
+ "bocian_czarny.nest": {
+  "author": "Charles J. Sharp",
+  "file": "assets/img/birds/bocian_czarny-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Black_storks_(Ciconia_nigra)_on_nest.jpg",
+  "title": "File:Black storks (Ciconia nigra) on nest.jpg"
  },
  "bogatka.flight": {
   "author": "Holger Uwe Schmitt",
@@ -942,6 +1817,41 @@
   "src": "https://commons.wikimedia.org/wiki/File:Parus_major_-_Great_Tit_XC402093.mp3",
   "title": "File:Parus major - Great Tit XC402093.mp3"
  },
+ "borsuk.main": {
+  "author": "Charles J. Sharp",
+  "file": "assets/img/animals/borsuk-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_Drenthe.jpg",
+  "title": "File:European badger (Meles meles taxus) Drenthe.jpg"
+ },
+ "czajka.flight": {
+  "author": "Simone Muffler",
+  "file": "assets/img/birds/czajka-flight.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:2015_05_24_Deutschland_Baden-W%C3%BCrttemberg_Landkreis_Sigmaringen_Naturschutzgebiet_Zielfinger_Vogelsee_(13).jpg",
+  "title": "File:2015 05 24 Deutschland Baden-Württemberg Landkreis Sigmaringen Naturschutzgebiet Zielfinger Vogelsee (13).jpg"
+ },
+ "czajka.main": {
+  "author": "Steve Garvie from Dunfermline, Fife, Scotland",
+  "file": "assets/img/birds/czajka-main.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Lapwing_(Vanellus_vanellus).jpg",
+  "title": "File:Flickr - Rainbirder - Lapwing (Vanellus vanellus).jpg"
+ },
+ "czajka.nest": {
+  "author": "Rob Bogaerts for Anefo",
+  "file": "assets/img/birds/czajka-nest.jpg",
+  "license": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:Wiegel_zoekt_kievitseieren_uit_protest_tegen_nieuwe_vogel_CdK_Wiegel_stopt_een_d,_Bestanddeelnr_933-2897.jpg",
+  "title": "File:Wiegel zoekt kievitseieren uit protest tegen nieuwe vogel CdK Wiegel stopt een d, Bestanddeelnr 933-2897.jpg"
+ },
+ "czajka.sound": {
+  "author": "Joost van Bruggen",
+  "file": "assets/audio/birds/czajka.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Vanellus_vanellus_-_Northern_Lapwing_XC436945.mp3",
+  "title": "File:Vanellus vanellus - Northern Lapwing XC436945.mp3"
+ },
  "czapla.flight": {
   "author": "Prasan Shrestha",
   "file": "assets/img/birds/czapla-flight.jpg",
@@ -962,6 +1872,62 @@
   "license": "CC BY-SA 3.0",
   "src": "https://commons.wikimedia.org/wiki/File:Reiherbaum_in_Goettingen.jpg",
   "title": "File:Reiherbaum in Goettingen.jpg"
+ },
+ "czapla.sound": {
+  "author": "Joost van Bruggen",
+  "file": "assets/audio/birds/czapla.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_-_Grey_Heron_XC436360.mp3",
+  "title": "File:Ardea cinerea - Grey Heron XC436360.mp3"
+ },
+ "dab.bark": {
+  "author": "Lichtblick2012",
+  "file": "assets/img/trees/dab-bark.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Plakettennummer_am_Naturdenkmal_Stieleiche_,Parzellenstra%C3%9Fe.jpg",
+  "title": "File:Plakettennummer am Naturdenkmal Stieleiche ,Parzellenstraße.jpg"
+ },
+ "dab.fruit": {
+  "author": "böhringer friedrich",
+  "file": "assets/img/trees/dab-fruit.jpg",
+  "license": "CC BY-SA 3.0 at",
+  "src": "https://commons.wikimedia.org/wiki/File:Acorns_of_Quercus_robur,_Eichel_der_Stieleiche_01.JPG",
+  "title": "File:Acorns of Quercus robur, Eichel der Stieleiche 01.JPG"
+ },
+ "dab.leaf": {
+  "author": "Димитър Найденов / Dimìtar Nàydenov",
+  "file": "assets/img/trees/dab-leaf.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%B8%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+  "title": "File:Обикновен дъб – листа.jpg"
+ },
+ "dab.main": {
+  "author": "Julo",
+  "file": "assets/img/trees/dab-main.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Rogalin,_D%C4%85b_Lech_-_fotopolska.eu_(244114).jpg",
+  "title": "File:Rogalin, Dąb Lech - fotopolska.eu (244114).jpg"
+ },
+ "daniel.main": {
+  "author": "Marek Szczepanek",
+  "file": "assets/img/animals/daniel-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Dama_dama_(Marek_Szczepanek).jpg",
+  "title": "File:Dama dama (Marek Szczepanek).jpg"
+ },
+ "daniel.sign": {
+  "author": "JonRichfield",
+  "file": "assets/img/animals/daniel-sign.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Shed_antler_of_Fallow_deer_IMG_6926.jpg",
+  "title": "File:Shed antler of Fallow deer IMG 6926.jpg"
+ },
+ "daniel.track": {
+  "author": "Leonhard Lenz",
+  "file": "assets/img/animals/daniel-track.jpg",
+  "license": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:Dama_dama_on_a_track_in_the_Spandauer_Forst_2020-04-11_06.jpg",
+  "title": "File:Dama dama on a track in the Spandauer Forst 2020-04-11 06.jpg"
  },
  "drozd.flight": {
   "author": "Mark Kilner",
@@ -990,6 +1956,34 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Turdus_philomelos_-_Song_Thrush_XC541754.mp3",
   "title": "File:Turdus philomelos - Song Thrush XC541754.mp3"
+ },
+ "dudek.flight": {
+  "author": "Giles Laurent",
+  "file": "assets/img/birds/dudek-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:027_Wild_Eurasian_hoopoe_in_flight_at_Pfyn-Finges_Photo_by_Giles_Laurent.jpg",
+  "title": "File:027 Wild Eurasian hoopoe in flight at Pfyn-Finges Photo by Giles Laurent.jpg"
+ },
+ "dudek.main": {
+  "author": "Arturo Nikolai",
+  "file": "assets/img/birds/dudek-main.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:ABUBILLA_(Upupa_epops).jpg",
+  "title": "File:ABUBILLA (Upupa epops).jpg"
+ },
+ "dudek.nest": {
+  "author": "PJeganathan",
+  "file": "assets/img/birds/dudek-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Hoopoe_nest_in_rock_crevices_Arittapatti_JEG5844.JPG",
+  "title": "File:Hoopoe nest in rock crevices Arittapatti JEG5844.JPG"
+ },
+ "dudek.sound": {
+  "author": "Alexander Kurthy",
+  "file": "assets/audio/birds/dudek.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Upupa_epops_-_Eurasian_Hoopoe_XC108366.mp3",
+  "title": "File:Upupa epops - Eurasian Hoopoe XC108366.mp3"
  },
  "dymowka.flight": {
   "author": "Prasan Shrestha",
@@ -1047,6 +2041,83 @@
   "src": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_-_Great_Spotted_Woodpecker_XC560953.mp3",
   "title": "File:Dendrocopos major - Great Spotted Woodpecker XC560953.mp3"
  },
+ "dzieciol_czarny.flight": {
+  "author": "Janus Mosbacher",
+  "file": "assets/img/birds/dzieciol_czarny-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Schwarzspecht_(Dryocopus_martius).jpg",
+  "title": "File:Schwarzspecht (Dryocopus martius).jpg"
+ },
+ "dzieciol_czarny.main": {
+  "author": "Estormiz",
+  "file": "assets/img/birds/dzieciol_czarny-main.jpg",
+  "license": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:Dryocopus_Martius_Haukipudas_20120429.JPG",
+  "title": "File:Dryocopus Martius Haukipudas 20120429.JPG"
+ },
+ "dzieciol_czarny.nest": {
+  "author": "Seebohm",
+  "file": "assets/img/birds/dzieciol_czarny-nest.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Eggs_of_British_Birds_Seebohm_1896_Plate48.jpg",
+  "title": "File:Eggs of British Birds Seebohm 1896 Plate48.jpg"
+ },
+ "dzieciol_czarny.sound": {
+  "author": "Alexander Kürthy",
+  "file": "assets/audio/birds/dzieciol_czarny.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Dryocopus_martius_-_Black_Woodpecker_XC311605.mp3",
+  "title": "File:Dryocopus martius - Black Woodpecker XC311605.mp3"
+ },
+ "dzieciol_zielony.flight": {
+  "author": "Alexis Lours",
+  "file": "assets/img/birds/dzieciol_zielony-flight.jpg",
+  "license": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Female_green_woodpecker_in_flight.jpg",
+  "title": "File:Female green woodpecker in flight.jpg"
+ },
+ "dzieciol_zielony.main": {
+  "author": "Henk Monster",
+  "file": "assets/img/birds/dzieciol_zielony-main.jpg",
+  "license": "CC BY 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Green_woodpecker_spitting_in_the_grass,_searching_for_ants_at_Divonne-les-Bains_-_panoramio.jpg",
+  "title": "File:Green woodpecker spitting in the grass, searching for ants at Divonne-les-Bains - panoramio.jpg"
+ },
+ "dzieciol_zielony.nest": {
+  "author": "Notafly",
+  "file": "assets/img/birds/dzieciol_zielony-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Picus_viridis_eggs.JPG",
+  "title": "File:Picus viridis eggs.JPG"
+ },
+ "dzieciol_zielony.sound": {
+  "author": "Joost van Bruggen",
+  "file": "assets/audio/birds/dzieciol_zielony.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Picus_viridis_-_European_Green_Woodpecker_XC433289.mp3",
+  "title": "File:Picus viridis - European Green Woodpecker XC433289.mp3"
+ },
+ "dzik.main": {
+  "author": "Jerzy Strzelecki",
+  "file": "assets/img/animals/dzik-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Locha(js).jpg",
+  "title": "File:Locha(js).jpg"
+ },
+ "dzik.sign": {
+  "author": "Tangopaso",
+  "file": "assets/img/animals/dzik-sign.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Ripped_ground_by_wild_pigs_in_the_bois_de_Vaires.jpg",
+  "title": "File:Ripped ground by wild pigs in the bois de Vaires.jpg"
+ },
+ "dzik.track": {
+  "author": "Lobo Lopez",
+  "file": "assets/img/animals/dzik-track.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:HuellasJabali.JPG",
+  "title": "File:HuellasJabali.JPG"
+ },
  "dzwoniec.flight": {
   "author": "caroline legg",
   "file": "assets/img/birds/dzwoniec-flight.jpg",
@@ -1074,6 +2145,27 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Chloris_chloris_-_European_Greenfinch_XC183761.mp3",
   "title": "File:Chloris chloris - European Greenfinch XC183761.mp3"
+ },
+ "gagol.flight": {
+  "author": "Ken Billington",
+  "file": "assets/img/birds/gagol-flight.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Goldeneye_(Bucephala_clangula)_(1).jpg",
+  "title": "File:Goldeneye (Bucephala clangula) (1).jpg"
+ },
+ "gagol.main": {
+  "author": "Jacob W. Frank",
+  "file": "assets/img/birds/gagol-main.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Common_goldeneyes_on_Lamar_River_(62b80a19-9da8-479a-879c-e3e48c8740e4).jpg",
+  "title": "File:Common goldeneyes on Lamar River (62b80a19-9da8-479a-879c-e3e48c8740e4).jpg"
+ },
+ "gagol.nest": {
+  "author": "Arnstein Rønning",
+  "file": "assets/img/birds/gagol-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Bucephala_clangula_no.JPG",
+  "title": "File:Bucephala clangula no.JPG"
  },
  "gawron.flight": {
   "author": "Jerzystrzelecki",
@@ -1103,6 +2195,34 @@
   "src": "https://commons.wikimedia.org/wiki/File:Birdsounds.wav",
   "title": "File:Birdsounds.wav"
  },
+ "gegawa.flight": {
+  "author": "Tony Hisgett from Birmingham, UK",
+  "file": "assets/img/birds/gegawa-flight.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Goose_in_Flight_1_(6353892937).jpg",
+  "title": "File:Goose in Flight 1 (6353892937).jpg"
+ },
+ "gegawa.main": {
+  "author": "Adrian Tync",
+  "file": "assets/img/birds/gegawa-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Anser_anser_Chorz%C3%B3w.jpg",
+  "title": "File:Anser anser Chorzów.jpg"
+ },
+ "gegawa.nest": {
+  "author": "Lämpel",
+  "file": "assets/img/birds/gegawa-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Graugans_G%C3%B6ssel_eine_Stunde_alt.jpg",
+  "title": "File:Graugans Gössel eine Stunde alt.jpg"
+ },
+ "gegawa.sound": {
+  "author": "Joost van Bruggen",
+  "file": "assets/audio/birds/gegawa.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Anser_anser_-_Greylag_Goose_XC436358.mp3",
+  "title": "File:Anser anser - Greylag Goose XC436358.mp3"
+ },
  "gil.flight": {
   "author": "Holger Uwe Schmitt",
   "file": "assets/img/birds/gil-flight.jpg",
@@ -1118,11 +2238,11 @@
   "title": "File:26 Gramm etwa wiegt ein Dompfaff Männchen. 17.jpg"
  },
  "gil.nest": {
-  "author": "API data\nCatalogue record\n\nPhoto",
+  "author": "nottsexminer",
   "file": "assets/img/birds/gil-nest.jpg",
-  "license": "CC BY 4.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Pyrrhula_pyrrhula_(AM_LB10340-1).jpg",
-  "title": "File:Pyrrhula pyrrhula (AM LB10340-1).jpg"
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Bullfinch_Nest_12-05-12_(7181655884).jpg",
+  "title": "File:Bullfinch Nest 12-05-12 (7181655884).jpg"
  },
  "gil.sound": {
   "author": "Benoît Van Hecke",
@@ -1132,11 +2252,11 @@
   "title": "File:Pyrrhula pyrrhula - Eurasian Bullfinch XC539302.mp3"
  },
  "golab.flight": {
-  "author": "Domtoon8",
+  "author": "Imran Shah from Islamabad, Pakistan",
   "file": "assets/img/birds/golab-flight.jpg",
-  "license": "CC0",
-  "src": "https://commons.wikimedia.org/wiki/File:Assignment1_Domrosalia_COM351.jpg",
-  "title": "File:Assignment1 Domrosalia COM351.jpg"
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Rock_Doves_(Columba_livia)_(33161549654).jpg",
+  "title": "File:Rock Doves (Columba livia) (33161549654).jpg"
  },
  "golab.main": {
   "author": "Cezary Piwowarski",
@@ -1146,11 +2266,11 @@
   "title": "File:Golab miejski.jpg"
  },
  "golab.nest": {
-  "author": "Kalispera Dell",
+  "author": "mogor",
   "file": "assets/img/birds/golab-nest.jpg",
-  "license": "CC BY 3.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Kirchplatz_14_Pirna_117843187.jpg",
-  "title": "File:Kirchplatz 14 Pirna 117843187.jpg"
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Columba_livia_nest_2_eggs.jpg",
+  "title": "File:Columba livia nest 2 eggs.jpg"
  },
  "golab.sound": {
   "author": "Marie-Lan Taÿ Pamart",
@@ -1174,11 +2294,11 @@
   "title": "File:Columba palumbus EM1B1397 (27445478998).jpg"
  },
  "grzywacz.nest": {
-  "author": "Anonimski",
+  "author": "nottsexminer",
   "file": "assets/img/birds/grzywacz-nest.jpg",
-  "license": "CC0",
-  "src": "https://commons.wikimedia.org/wiki/File:A_dove_in_its_nest.JPG",
-  "title": "File:A dove in its nest.JPG"
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Wood_Pigeon_Nest_12-06-09_(4483079508).jpg",
+  "title": "File:Wood Pigeon Nest 12-06-09 (4483079508).jpg"
  },
  "grzywacz.sound": {
   "author": "Benoît Van Hecke",
@@ -1186,6 +2306,69 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Columba_palumbus_-_Common_Wood_Pigeon_XC561877.mp3",
   "title": "File:Columba palumbus - Common Wood Pigeon XC561877.mp3"
+ },
+ "jastrzab.flight": {
+  "author": "Chris M Morris",
+  "file": "assets/img/birds/jastrzab-flight.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Northern_Goshawk_(14608759965).jpg",
+  "title": "File:Northern Goshawk (14608759965).jpg"
+ },
+ "jastrzab.main": {
+  "author": "Norbert Kenntner, Berlin",
+  "file": "assets/img/birds/jastrzab-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Northern_Goshawk_ad_M2.jpg",
+  "title": "File:Northern Goshawk ad M2.jpg"
+ },
+ "jastrzab.sound": {
+  "author": "Adrienne Eaton",
+  "file": "assets/audio/birds/jastrzab.mp3",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Accipiter_gentilis_-_Northern_Goshawk_XC124805.ogg",
+  "title": "File:Accipiter gentilis - Northern Goshawk XC124805.ogg"
+ },
+ "jelen.main": {
+  "author": "Lviatour",
+  "file": "assets/img/animals/jelen-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg",
+  "title": "File:Cervus elaphus Luc Viatour 6.jpg"
+ },
+ "jelen.sign": {
+  "author": "Emőke Dénes",
+  "file": "assets/img/animals/jelen-sign.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Em_-_Cervus_elaphus_elaphus_feces_-_2.jpg",
+  "title": "File:Em - Cervus elaphus elaphus feces - 2.jpg"
+ },
+ "jelen.track": {
+  "author": "Olag",
+  "file": "assets/img/animals/jelen-track.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Red_Deer_traces_in_the_snow.jpg",
+  "title": "File:Red Deer traces in the snow.jpg"
+ },
+ "jemiolowka.flight": {
+  "author": "Neal Herbert",
+  "file": "assets/img/birds/jemiolowka-flight.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Bohemian_waxwing_in_flight_(cec94144-2b0d-40e0-a2ec-c04fac2f34fe).jpg",
+  "title": "File:Bohemian waxwing in flight (cec94144-2b0d-40e0-a2ec-c04fac2f34fe).jpg"
+ },
+ "jemiolowka.main": {
+  "author": "Randen Pederson",
+  "file": "assets/img/birds/jemiolowka-main.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Bohemian_Wax_Wing.jpg",
+  "title": "File:Bohemian Wax Wing.jpg"
+ },
+ "jemiolowka.nest": {
+  "author": "Joseph Dixon",
+  "file": "assets/img/birds/jemiolowka-nest.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Bohemian_Waxwing_(0d74f4e967d94acfbd3ddac70ca88b82).jpg",
+  "title": "File:Bohemian Waxwing (0d74f4e967d94acfbd3ddac70ca88b82).jpg"
  },
  "jerzyk.flight": {
   "author": "Jacek Halicki",
@@ -1215,12 +2398,68 @@
   "src": "https://commons.wikimedia.org/wiki/File:Apus_apus_-_Common_Swift_XC554033.mp3",
   "title": "File:Apus apus - Common Swift XC554033.mp3"
  },
+ "jez.main": {
+  "author": "Jörg Hempel",
+  "file": "assets/img/animals/jez-main.jpg",
+  "license": "CC BY-SA 2.0 de",
+  "src": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg",
+  "title": "File:Erinaceus europaeus LC0119.jpg"
+ },
+ "jez.sign": {
+  "author": "W.carter",
+  "file": "assets/img/animals/jez-sign.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Hedgehog_in_its_nest_in_Tuntorp.jpg",
+  "title": "File:Hedgehog in its nest in Tuntorp.jpg"
+ },
+ "jez.sound": {
+  "author": "Fiver, der Hellseher",
+  "file": "assets/audio/animals/jez.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Sleeping_Hegehog.ogg",
+  "title": "File:Sleeping Hegehog.ogg"
+ },
+ "jez.track": {
+  "author": "Anneli Salo",
+  "file": "assets/img/animals/jez-track.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Hedgehog_(Erinaceus_europaeus)_feces_-_Siilin_uloste_C20170805_082336.jpg",
+  "title": "File:Hedgehog (Erinaceus europaeus) feces - Siilin uloste C20170805 082336.jpg"
+ },
+ "kania.flight": {
+  "author": "Leon Riether",
+  "file": "assets/img/birds/kania-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:A_milan_bird_flying_in_front_of_the_german_alps.jpg",
+  "title": "File:A milan bird flying in front of the german alps.jpg"
+ },
+ "kania.main": {
+  "author": "Thomas Kraft (ThKraft)",
+  "file": "assets/img/birds/kania-main.jpg",
+  "license": "CC BY-SA 2.5",
+  "src": "https://commons.wikimedia.org/wiki/File:Milvus_milvus_R(ThKraft).jpg",
+  "title": "File:Milvus milvus R(ThKraft).jpg"
+ },
+ "kania.nest": {
+  "author": "Internet Archive Book Images",
+  "file": "assets/img/birds/kania-nest.jpg",
+  "license": "No restrictions",
+  "src": "https://commons.wikimedia.org/wiki/File:Pictures_of_bird_life_-_on_woodland_meadow,_mountain_and_marsh_(1903)_(14563612330).jpg",
+  "title": "File:Pictures of bird life - on woodland meadow, mountain and marsh (1903) (14563612330).jpg"
+ },
+ "kania.sound": {
+  "author": "Pascal Christe",
+  "file": "assets/audio/birds/kania.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Milvus_milvus_-_Red_Kite_XC518958.mp3",
+  "title": "File:Milvus milvus - Red Kite XC518958.mp3"
+ },
  "kawka.flight": {
-  "author": "Estormiz",
+  "author": "Jaiiiiiiii",
   "file": "assets/img/birds/kawka-flight.jpg",
-  "license": "Public domain",
-  "src": "https://commons.wikimedia.org/wiki/File:Jackdaws_Tuira_Oulu_20101212.JPG",
-  "title": "File:Jackdaws Tuira Oulu 20101212.JPG"
+  "license": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Jackdaw_In_Flight.jpg",
+  "title": "File:Jackdaw In Flight.jpg"
  },
  "kawka.main": {
   "author": "Anna Czarnecka",
@@ -1243,12 +2482,40 @@
   "src": "https://commons.wikimedia.org/wiki/File:Coloeus_monedula_-_Western_Jackdaw_XC436939.mp3",
   "title": "File:Coloeus monedula - Western Jackdaw XC436939.mp3"
  },
- "kos.flight": {
-  "author": "Vera Buhl",
-  "file": "assets/img/birds/kos-flight.jpg",
+ "kormoran.flight": {
+  "author": "Joe Mabel",
+  "file": "assets/img/birds/kormoran-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Canalul_Mila_35_-_13_-_Cormorant_in_flight.jpg",
+  "title": "File:Canalul Mila 35 - 13 - Cormorant in flight.jpg"
+ },
+ "kormoran.main": {
+  "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "file": "assets/img/birds/kormoran-main.jpg",
   "license": "CC BY-SA 3.0",
-  "src": "https://commons.wikimedia.org/wiki/File:2009-12-18_(7)_Amsel,_Merl,_Turdus_merula.JPG",
-  "title": "File:2009-12-18 (7) Amsel, Merl, Turdus merula.JPG"
+  "src": "https://commons.wikimedia.org/wiki/File:Phalacrocorax_carbo_Vic.jpg",
+  "title": "File:Phalacrocorax carbo Vic.jpg"
+ },
+ "kormoran.nest": {
+  "author": "Rohitj6l",
+  "file": "assets/img/birds/kormoran-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Great_Cormorant_with_nest,_Periyar_Lake,_Kerala.jpg",
+  "title": "File:Great Cormorant with nest, Periyar Lake, Kerala.jpg"
+ },
+ "kormoran.sound": {
+  "author": "Sonothèque ADVL",
+  "file": "assets/audio/birds/kormoran.mp3",
+  "license": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:Cormor%C3%A1n_grande_(Phalacrocorax_carbo).mp3",
+  "title": "File:Cormorán grande (Phalacrocorax carbo).mp3"
+ },
+ "kos.flight": {
+  "author": "",
+  "file": "assets/img/birds/kos-flight.jpg",
+  "license": "Copyrighted free use",
+  "src": "https://commons.wikimedia.org/wiki/File:20060413-Blackbird-MrBlackInFlight.jpg",
+  "title": "File:20060413-Blackbird-MrBlackInFlight.jpg"
  },
  "kos.main": {
   "author": "Dion Art",
@@ -1272,11 +2539,11 @@
   "title": "File:Turdus merula - Common Blackbird XC533763.mp3"
  },
  "kowalik.flight": {
-  "author": "OlgaUnger",
+  "author": "C. Robiller / naturlichter.de (Hyla meridionalis)",
   "file": "assets/img/birds/kowalik-flight.jpg",
   "license": "CC BY-SA 3.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Kleiber_-_Sitta_europaea.jpg",
-  "title": "File:Kleiber - Sitta europaea.jpg"
+  "src": "https://commons.wikimedia.org/wiki/File:Kleiber_Flug.jpg",
+  "title": "File:Kleiber Flug.jpg"
  },
  "kowalik.main": {
   "author": "Luc Viatour",
@@ -1298,6 +2565,34 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_-_Eurasian_Nuthatch_XC433160.mp3",
   "title": "File:Sitta europaea - Eurasian Nuthatch XC433160.mp3"
+ },
+ "krogulec.flight": {
+  "author": "Jerzy Strzelecki",
+  "file": "assets/img/birds/krogulec-flight.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Accipiter_nisus,_Lodz_(Poland)_02(js).jpg",
+  "title": "File:Accipiter nisus, Lodz (Poland) 02(js).jpg"
+ },
+ "krogulec.main": {
+  "author": "Dion Art",
+  "file": "assets/img/birds/krogulec-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%81%D1%82%D1%80%D0%B5%D0%B1-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B5%D0%BB%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_(Accipiter_nisus,_m),_%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+  "title": "File:Ястреб-перепелятник (Accipiter nisus, m), Измайловский парк.jpg"
+ },
+ "krogulec.nest": {
+  "author": "nottsexminer",
+  "file": "assets/img/birds/krogulec-nest.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Sparrowhawk_Nest_01.07.12_(7521702834).jpg",
+  "title": "File:Sparrowhawk Nest 01.07.12 (7521702834).jpg"
+ },
+ "krogulec.sound": {
+  "author": "Jan Cibulka",
+  "file": "assets/audio/birds/krogulec.mp3",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Accipiter_nisus_-_Eurasian_Sparrowhawk_XC380491.mp3",
+  "title": "File:Accipiter nisus - Eurasian Sparrowhawk XC380491.mp3"
  },
  "kruk.flight": {
   "author": "Wizz4prep",
@@ -1342,11 +2637,11 @@
   "title": "File:Пара уток крякв (Anas platyrhynchos), Коломенское.jpg"
  },
  "krzyzowka.nest": {
-  "author": "Matěj Baťha",
+  "author": "Alan D. Wilson, www.naturespicsonline.com",
   "file": "assets/img/birds/krzyzowka-nest.jpg",
-  "license": "CC BY-SA 3.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Star%C3%A9_Pr%C3%A1ch%C5%88any_5679.jpg",
-  "title": "File:Staré Práchňany 5679.jpg"
+  "license": "CC BY-SA 2.5",
+  "src": "https://commons.wikimedia.org/wiki/File:Female_mallard_nest_-_natures_pics.jpg",
+  "title": "File:Female mallard nest - natures pics.jpg"
  },
  "krzyzowka.sound": {
   "author": "Jonathon Jongsma",
@@ -1368,6 +2663,13 @@
   "license": "CC BY-SA 3.0",
   "src": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus2.jpg",
   "title": "File:Cuculus canorus2.jpg"
+ },
+ "kukulka.nest": {
+  "author": "Grüner Flip",
+  "file": "assets/img/birds/kukulka-nest.jpg",
+  "license": "Copyrighted free use",
+  "src": "https://commons.wikimedia.org/wiki/File:Kuckuck-Gartenrotschwanz.JPG",
+  "title": "File:Kuckuck-Gartenrotschwanz.JPG"
  },
  "kukulka.sound": {
   "author": "Benoît Van Hecke",
@@ -1432,6 +2734,97 @@
   "src": "https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_-_Whooper_Swan_XC510800.mp3",
   "title": "File:Cygnus cygnus - Whooper Swan XC510800.mp3"
  },
+ "lis.main": {
+  "author": "ClaudiaTen",
+  "file": "assets/img/animals/lis-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(cropped).jpg",
+  "title": "File:Portrait of a red fox in Rautas fjällurskog (cropped).jpg"
+ },
+ "lis.sign": {
+  "author": "USFWS Mountain-Prairie",
+  "file": "assets/img/animals/lis-sign.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Fox_Den_4_(15015471148).jpg",
+  "title": "File:Fox Den 4 (15015471148).jpg"
+ },
+ "lis.track": {
+  "author": "K.Khedrup",
+  "file": "assets/img/animals/lis-track.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Footprint_of_Vulpes_vulpes.jpg",
+  "title": "File:Footprint of Vulpes vulpes.jpg"
+ },
+ "los.main": {
+  "author": "Donna Dewhurst",
+  "file": "assets/img/animals/los-main.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Bigbullmoose.jpg",
+  "title": "File:Bigbullmoose.jpg"
+ },
+ "los.sign": {
+  "author": "Ivan Kristensen",
+  "file": "assets/img/animals/los-sign.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Alces_alces_scat.jpg",
+  "title": "File:Alces alces scat.jpg"
+ },
+ "los.track": {
+  "author": "Larry from Charlottetown, PEI, Canada",
+  "file": "assets/img/animals/los-track.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Moose_Tracks,_Cape_Jourimain_Trail,_NB_(33238017084).jpg",
+  "title": "File:Moose Tracks, Cape Jourimain Trail, NB (33238017084).jpg"
+ },
+ "lyska.flight": {
+  "author": "Jakub Hałun",
+  "file": "assets/img/birds/lyska-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_and_Fulica_atra,_Frederiksberg_Have,_Denmark,_20220617_1639_6953.jpg",
+  "title": "File:Anas platyrhynchos and Fulica atra, Frederiksberg Have, Denmark, 20220617 1639 6953.jpg"
+ },
+ "lyska.main": {
+  "author": "Dion Art",
+  "file": "assets/img/birds/lyska-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%8B%D1%81%D1%83%D1%85%D0%B0_(Fulica_atra),_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4.jpg",
+  "title": "File:Лысуха (Fulica atra), Калининград.jpg"
+ },
+ "lyska.nest": {
+  "author": "Marikit Louppen",
+  "file": "assets/img/birds/lyska-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Coot_trying_to_lay_egg_on_its_floating_nest_-_panoramio.jpg",
+  "title": "File:Coot trying to lay egg on its floating nest - panoramio.jpg"
+ },
+ "lyska.sound": {
+  "author": "Joost van Bruggen",
+  "file": "assets/audio/birds/lyska.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fulica_atra_-_Eurasian_Coot_XC432891.mp3",
+  "title": "File:Fulica atra - Eurasian Coot XC432891.mp3"
+ },
+ "mewa_srebrzysta.flight": {
+  "author": "W. Bulach",
+  "file": "assets/img/birds/mewa_srebrzysta-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:00_4121_Larus_argentatus_in_flight.jpg",
+  "title": "File:00 4121 Larus argentatus in flight.jpg"
+ },
+ "mewa_srebrzysta.main": {
+  "author": "Lukasz Lukomski",
+  "file": "assets/img/birds/mewa_srebrzysta-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Larus_argentatus_argenteus01.jpg",
+  "title": "File:Larus argentatus argenteus01.jpg"
+ },
+ "mewa_srebrzysta.nest": {
+  "author": "Finn Rindahl",
+  "file": "assets/img/birds/mewa_srebrzysta-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Larus_argentatus_nest_with_eggs.jpg",
+  "title": "File:Larus argentatus nest with eggs.jpg"
+ },
  "modraszka.flight": {
   "author": "Villy Fink Isaksen",
   "file": "assets/img/birds/modraszka-flight.jpg",
@@ -1460,6 +2853,83 @@
   "src": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC416504.mp3",
   "title": "File:Cyanistes caeruleus - Eurasian Blue Tit XC416504.mp3"
  },
+ "mysikrolik.flight": {
+  "author": "Alpsdake",
+  "file": "assets/img/birds/mysikrolik-flight.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Regulus_regulus_japonensis_in_flight.JPG",
+  "title": "File:Regulus regulus japonensis in flight.JPG"
+ },
+ "mysikrolik.main": {
+  "author": "Dion Art",
+  "file": "assets/img/birds/mysikrolik-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B5%D0%BB%D1%82%D0%BE%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%BA_(Regulus_regulus),_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+  "title": "File:Желтоголовый королёк (Regulus regulus), Битцевский лес.jpg"
+ },
+ "mysikrolik.nest": {
+  "author": "API data\nCatalogue record\n\nPhoto",
+  "file": "assets/img/birds/mysikrolik-nest.jpg",
+  "license": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Regulus_regulus_(AM_LB12414-1).jpg",
+  "title": "File:Regulus regulus (AM LB12414-1).jpg"
+ },
+ "mysikrolik.sound": {
+  "author": "Alexander Kurthy",
+  "file": "assets/audio/birds/mysikrolik.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Regulus_regulus_-_Goldcrest_XC108347.mp3",
+  "title": "File:Regulus regulus - Goldcrest XC108347.mp3"
+ },
+ "mysz.flight": {
+  "author": "Kalispera Dell",
+  "file": "assets/img/birds/mysz-flight.jpg",
+  "license": "CC BY 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Am_Markt,_Pirna_120449846.jpg",
+  "title": "File:Am Markt, Pirna 120449846.jpg"
+ },
+ "mysz.main": {
+  "author": "caroline legg",
+  "file": "assets/img/birds/mysz-main.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Common_Buzzard_by_caroline_legg_(cropped).jpg",
+  "title": "File:Common Buzzard by caroline legg (cropped).jpg"
+ },
+ "mysz.nest": {
+  "author": "Dominicus Johannes Bergsma",
+  "file": "assets/img/birds/mysz-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Ei_van_een_Buizerd_(Buteo_buteo)_02.jpg",
+  "title": "File:Ei van een Buizerd (Buteo buteo) 02.jpg"
+ },
+ "mysz.sound": {
+  "author": "Benoît Van Hecke",
+  "file": "assets/audio/birds/mysz.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Buteo_buteo_-_Common_Buzzard_XC538678.mp3",
+  "title": "File:Buteo buteo - Common Buzzard XC538678.mp3"
+ },
+ "perkoz.flight": {
+  "author": "Mdkshots",
+  "file": "assets/img/birds/perkoz-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Great_crested_grebe_(Podiceps_cristatus)_running_on_water_before_flight.jpg",
+  "title": "File:Great crested grebe (Podiceps cristatus) running on water before flight.jpg"
+ },
+ "perkoz.main": {
+  "author": "Steve Garvie from Dunfermline, Fife, Scotland",
+  "file": "assets/img/birds/perkoz-main.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Great_Crested_Grebe_(Podiceps_cristatus).jpg",
+  "title": "File:Flickr - Rainbirder - Great Crested Grebe (Podiceps cristatus).jpg"
+ },
+ "perkoz.nest": {
+  "author": "nottsexminer",
+  "file": "assets/img/birds/perkoz-nest.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Great_Crested_Grebe_Nest_04-05-12_(6996975866).jpg",
+  "title": "File:Great Crested Grebe Nest 04-05-12 (6996975866).jpg"
+ },
  "pliszka.flight": {
   "author": "Ralf Hüsges",
   "file": "assets/img/birds/pliszka-flight.jpg",
@@ -1481,6 +2951,97 @@
   "src": "https://commons.wikimedia.org/wiki/File:Linerle_rede_23_BG_8.jpg",
   "title": "File:Linerle rede 23 BG 8.jpg"
  },
+ "pliszka.sound": {
+  "author": "Pascal Christe",
+  "file": "assets/audio/birds/pliszka.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Motacilla_alba_-_White_Wagtail_XC466458.mp3",
+  "title": "File:Motacilla alba - White Wagtail XC466458.mp3"
+ },
+ "plomykowka.flight": {
+  "author": "Worm That Turned",
+  "file": "assets/img/birds/plomykowka-flight.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Barn_Owl_in_Flight.jpg",
+  "title": "File:Barn Owl in Flight.jpg"
+ },
+ "plomykowka.main": {
+  "author": "Stevie B",
+  "file": "assets/img/birds/plomykowka-main.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Tyto_alba_close_up.jpg",
+  "title": "File:Tyto alba close up.jpg"
+ },
+ "plomykowka.nest": {
+  "author": "Dominicus Johannes Bergsma",
+  "file": "assets/img/birds/plomykowka-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Herfstwandeling_door_het_Wijnjeterper_Schar_22.jpg",
+  "title": "File:Herfstwandeling door het Wijnjeterper Schar 22.jpg"
+ },
+ "plomykowka.sound": {
+  "author": "Joost van Bruggen",
+  "file": "assets/audio/birds/plomykowka.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Tyto_alba_-_Western_Barn_Owl_XC436948.mp3",
+  "title": "File:Tyto alba - Western Barn Owl XC436948.mp3"
+ },
+ "pustulka.flight": {
+  "author": "Hari K  Patibanda",
+  "file": "assets/img/birds/pustulka-flight.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:A_Common_Kestrel_in_flight!_(49588521881).jpg",
+  "title": "File:A Common Kestrel in flight! (49588521881).jpg"
+ },
+ "pustulka.main": {
+  "author": "Andreas Trepte",
+  "file": "assets/img/birds/pustulka-main.jpg",
+  "license": "CC BY-SA 2.5",
+  "src": "https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg",
+  "title": "File:Common kestrel falco tinnunculus.jpg"
+ },
+ "pustulka.nest": {
+  "author": "HTO",
+  "file": "assets/img/birds/pustulka-nest.jpg",
+  "license": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:Kestrel_nest_01.JPG",
+  "title": "File:Kestrel nest 01.JPG"
+ },
+ "pustulka.sound": {
+  "author": "Marie-Lan Taÿ Pamart",
+  "file": "assets/audio/birds/pustulka.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Falco_tinnunculus_-_Common_Kestrel_XC485216.mp3",
+  "title": "File:Falco tinnunculus - Common Kestrel XC485216.mp3"
+ },
+ "puszczyk.flight": {
+  "author": "Peter Trimming",
+  "file": "assets/img/birds/puszczyk-flight.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%27Florence%27_-_geograph.org.uk_-_2495615.jpg",
+  "title": "File:'Florence' - geograph.org.uk - 2495615.jpg"
+ },
+ "puszczyk.main": {
+  "author": "Alexander Flume",
+  "file": "assets/img/birds/puszczyk-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Kautz.jpg",
+  "title": "File:Kautz.jpg"
+ },
+ "puszczyk.nest": {
+  "author": "Olle L",
+  "file": "assets/img/birds/puszczyk-nest.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Kattuggle%C3%A4gg.JPG",
+  "title": "File:Kattuggleägg.JPG"
+ },
+ "puszczyk.sound": {
+  "author": "Alexander Kurthy",
+  "file": "assets/audio/birds/puszczyk.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Strix_aluco_-_Tawny_Owl_XC86915.mp3",
+  "title": "File:Strix aluco - Tawny Owl XC86915.mp3"
+ },
  "rudzik.flight": {
   "author": "Joe Dyer from Buckhurst Hill, England",
   "file": "assets/img/birds/rudzik-flight.jpg",
@@ -1496,11 +3057,11 @@
   "title": "File:Erithacus rubecula with cocked head.jpg"
  },
  "rudzik.nest": {
-  "author": "nottsexminer",
+  "author": "Notafly",
   "file": "assets/img/birds/rudzik-nest.jpg",
-  "license": "CC BY-SA 2.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Robin_Egg_(21.4_mm_x_15.2_mm_Egg_Size)_(5921938693).jpg",
-  "title": "File:Robin Egg (21.4 mm x 15.2 mm Egg Size) (5921938693).jpg"
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_eggs.JPG",
+  "title": "File:Erithacus rubecula eggs.JPG"
  },
  "rudzik.sound": {
   "author": "Marie-Lan Taÿ Pamart",
@@ -1508,6 +3069,69 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC507779.mp3",
   "title": "File:Erithacus rubecula - European Robin XC507779.mp3"
+ },
+ "rybitwa.flight": {
+  "author": "Melissa McMasters from Memphis, TN, United States",
+  "file": "assets/img/birds/rybitwa-flight.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Common_tern_(27768026250).jpg",
+  "title": "File:Common tern (27768026250).jpg"
+ },
+ "rybitwa.main": {
+  "author": "Andreas Trepte",
+  "file": "assets/img/birds/rybitwa-main.jpg",
+  "license": "CC BY-SA 2.5",
+  "src": "https://commons.wikimedia.org/wiki/File:Sterna_hirundo_-_Common_Tern.jpg",
+  "title": "File:Sterna hirundo - Common Tern.jpg"
+ },
+ "rybitwa.nest": {
+  "author": "Michelle Kinsey Bruns",
+  "file": "assets/img/birds/rybitwa-nest.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Sterna_hirundo_-nest_with_three_eggs-8.jpg",
+  "title": "File:Sterna hirundo -nest with three eggs-8.jpg"
+ },
+ "rybolow.flight": {
+  "author": "Grace Rengifo",
+  "file": "assets/img/birds/rybolow-flight.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Ave_al_vuelo_(Delta_Amacuro).JPG",
+  "title": "File:Ave al vuelo (Delta Amacuro).JPG"
+ },
+ "rybolow.main": {
+  "author": "Mike Baird from Morro Bay, USA",
+  "file": "assets/img/birds/rybolow-main.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Osprey_mg_9605.jpg",
+  "title": "File:Osprey mg 9605.jpg"
+ },
+ "rybolow.nest": {
+  "author": "DLR German Aerospace Center",
+  "file": "assets/img/birds/rybolow-nest.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Birds_nesting_at_KSC_press_site_entrance_(5665400700).jpg",
+  "title": "File:Birds nesting at KSC press site entrance (5665400700).jpg"
+ },
+ "sarna.main": {
+  "author": "Henryk Bielamowicz",
+  "file": "assets/img/animals/sarna-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Przysieki,_sarny_(HB1).jpg",
+  "title": "File:Przysieki, sarny (HB1).jpg"
+ },
+ "sarna.sign": {
+  "author": "Krzysztof Maria Różański, (Upior polnocy)",
+  "file": "assets/img/animals/sarna-sign.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Deer_Feces_Skupowo.jpg",
+  "title": "File:Deer Feces Skupowo.jpg"
+ },
+ "sarna.track": {
+  "author": "W.carter",
+  "file": "assets/img/animals/sarna-track.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Roe_deer_tracks_on_a_muddy_path_in_Tuntorp.jpg",
+  "title": "File:Roe deer tracks on a muddy path in Tuntorp.jpg"
  },
  "sierpowka.flight": {
   "author": "Hari K  Patibanda",
@@ -1565,6 +3189,27 @@
   "src": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3",
   "title": "File:Alauda arvensis - Eurasian Skylark XC484052.mp3"
  },
+ "slowik.main": {
+  "author": "Dion Art",
+  "file": "assets/img/birds/slowik-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%BB%D0%BE%D0%B2%D0%B5%D0%B9_(Luscinia_luscinia),_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+  "title": "File:Восточный соловей (Luscinia luscinia), Битцевский лес.jpg"
+ },
+ "slowik.nest": {
+  "author": "Coward, T. A.",
+  "file": "assets/img/birds/slowik-nest.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:The_birds_of_the_British_Isles_and_their_eggs_(8263800805).jpg",
+  "title": "File:The birds of the British Isles and their eggs (8263800805).jpg"
+ },
+ "slowik.sound": {
+  "author": "Mats Havskogen",
+  "file": "assets/audio/birds/slowik.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Luscinia_luscinia_-_Thrush_Nightingale_XC537550.mp3",
+  "title": "File:Luscinia luscinia - Thrush Nightingale XC537550.mp3"
+ },
  "smieszka.flight": {
   "author": "Giles Laurent",
   "file": "assets/img/birds/smieszka-flight.jpg",
@@ -1580,11 +3225,11 @@
   "title": "File:Chroicocephalus ridibundus (summer).jpg"
  },
  "smieszka.nest": {
-  "author": "Maximiliane 88",
+  "author": "Stephan Sprinz",
   "file": "assets/img/birds/smieszka-nest.jpg",
-  "license": "CC BY-SA 4.0",
-  "src": "https://commons.wikimedia.org/wiki/File:NRW_Torfmoor.jpg",
-  "title": "File:NRW Torfmoor.jpg"
+  "license": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Lachm%C3%B6wen_am_Nest_(Chroicocephalus_ridibundus)_im_NSG_Wagbachniederung_05.jpg",
+  "title": "File:Lachmöwen am Nest (Chroicocephalus ridibundus) im NSG Wagbachniederung 05.jpg"
  },
  "smieszka.sound": {
   "author": "Joost van Bruggen",
@@ -1636,11 +3281,11 @@
   "title": "File:Pica pica - Compans Caffarelli - 2012-03-16.jpg"
  },
  "sroka.nest": {
-  "author": "Dominicus Johannes Bergsma",
+  "author": "Jean-Pierre Bazard Jpbazard",
   "file": "assets/img/birds/sroka-nest.jpg",
-  "license": "CC BY-SA 4.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Bomengroep_aan_fietspad_om_Langweerderwielen_(Langwarder_Wielen)._Oostkant_04.jpg",
-  "title": "File:Bomengroep aan fietspad om Langweerderwielen (Langwarder Wielen). Oostkant 04.jpg"
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Un_nid_de_pie_bavarde_(2).JPG",
+  "title": "File:Un nid de pie bavarde (2).JPG"
  },
  "sroka.sound": {
   "author": "Benoît Van Hecke",
@@ -1648,6 +3293,27 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Pica_pica_-_Eurasian_Magpie_XC537413.mp3",
   "title": "File:Pica pica - Eurasian Magpie XC537413.mp3"
+ },
+ "strzyzyk.main": {
+  "author": "حمزة راشد",
+  "file": "assets/img/birds/strzyzyk-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B5%D8%B9%D9%88%D8%A9.jpg",
+  "title": "File:الصعوة.jpg"
+ },
+ "strzyzyk.nest": {
+  "author": "nottsexminer",
+  "file": "assets/img/birds/strzyzyk-nest.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Wren_Nest_21-04-12_(7099573155).jpg",
+  "title": "File:Wren Nest 21-04-12 (7099573155).jpg"
+ },
+ "strzyzyk.sound": {
+  "author": "Dan Stowell",
+  "file": "assets/audio/birds/strzyzyk.mp3",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_-_Eurasian_Wren_XC125791.ogg",
+  "title": "File:Troglodytes troglodytes - Eurasian Wren XC125791.ogg"
  },
  "szczygiel.flight": {
   "author": "Fabian Holz",
@@ -1692,11 +3358,11 @@
   "title": "File:Common Starling (Sturnus vulgaris) Leek Wootton.jpg"
  },
  "szpak.nest": {
-  "author": "GerritR",
+  "author": "hedera.baltica from Wrocław, Poland",
   "file": "assets/img/birds/szpak-nest.jpg",
-  "license": "CC BY-SA 4.0",
-  "src": "https://commons.wikimedia.org/wiki/File:Loch_in_der_Entw%C3%A4sserungsrinne_erm%C3%B6glich_Zugang_f%C3%BCr_V%C3%B6gel.jpg",
-  "title": "File:Loch in der Entwässerungsrinne ermöglich Zugang für Vögel.jpg"
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Starling_on_a_nest_box_(17890702180).jpg",
+  "title": "File:Starling on a nest box (17890702180).jpg"
  },
  "szpak.sound": {
   "author": "Marie-Lan Taÿ Pamart",
@@ -1704,6 +3370,76 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_-_Common_Starling_XC516954.mp3",
   "title": "File:Sturnus vulgaris - Common Starling XC516954.mp3"
+ },
+ "uszatka.flight": {
+  "author": "Tarvo Kuus",
+  "file": "assets/img/birds/uszatka-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Owl_flying.jpg",
+  "title": "File:Owl flying.jpg"
+ },
+ "uszatka.main": {
+  "author": "Одинець Сергій",
+  "file": "assets/img/birds/uszatka-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Asio_otus_L._-_%D0%92%D1%83%D1%85%D0%B0%D1%82%D0%B0_%D1%81%D0%BE%D0%B2%D0%B0_-_%D0%A3%D1%88%D0%B0%D1%81%D1%82%D0%B0%D1%8F_%D1%81%D0%BE%D0%B2%D0%B0.jpg",
+  "title": "File:Asio otus L. - Вухата сова - Ушастая сова.jpg"
+ },
+ "uszatka.nest": {
+  "author": "U.S. Fish and Wildlife Service - Midwest Region",
+  "file": "assets/img/birds/uszatka-nest.jpg",
+  "license": "Public domain",
+  "src": "https://commons.wikimedia.org/wiki/File:Long-eared_owl_eggs_(53734190845).jpg",
+  "title": "File:Long-eared owl eggs (53734190845).jpg"
+ },
+ "uszatka.sound": {
+  "author": "Alexander Kurthy",
+  "file": "assets/audio/birds/uszatka.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Asio_otus_-_Long-eared_Owl_XC108293.mp3",
+  "title": "File:Asio otus - Long-eared Owl XC108293.mp3"
+ },
+ "wiewiorka.main": {
+  "author": "Mareckr Marek Rykiel",
+  "file": "assets/img/animals/wiewiorka-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Squirrel_by_mareckr.jpg",
+  "title": "File:Squirrel by mareckr.jpg"
+ },
+ "wiewiorka.sign": {
+  "author": "Sonnenscheinsusi",
+  "file": "assets/img/animals/wiewiorka-sign.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Rotes_Eichh%C3%B6rnchen_beim_Spielen.jpg",
+  "title": "File:Rotes Eichhörnchen beim Spielen.jpg"
+ },
+ "wilga.flight": {
+  "author": "Charles Lam from Hong Kong, China",
+  "file": "assets/img/birds/wilga-flight.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Flying_(18698000060).jpg",
+  "title": "File:Flying (18698000060).jpg"
+ },
+ "wilga.main": {
+  "author": "Apatura1955",
+  "file": "assets/img/birds/wilga-main.jpg",
+  "license": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:Rigogolo-(Oriolus_oriolus)_Lazio,_isola_di_Ventotene_(LT)_19.4.2024.png",
+  "title": "File:Rigogolo-(Oriolus oriolus) Lazio, isola di Ventotene (LT) 19.4.2024.png"
+ },
+ "wilga.nest": {
+  "author": "API data\nCatalogue record\n\nPhoto",
+  "file": "assets/img/birds/wilga-nest.jpg",
+  "license": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Oriolus_oriolus_(AM_LB10663-1).jpg",
+  "title": "File:Oriolus oriolus (AM LB10663-1).jpg"
+ },
+ "wilga.sound": {
+  "author": "Joost van Bruggen",
+  "file": "assets/audio/birds/wilga.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Oriolus_oriolus_-_Eurasian_Golden_Oriole_XC431993.mp3",
+  "title": "File:Oriolus oriolus - Eurasian Golden Oriole XC431993.mp3"
  },
  "wrobel.flight": {
   "author": "Dasrath Shrestha Beejukchhen (Bablu)",
@@ -1761,6 +3497,27 @@
   "src": "https://commons.wikimedia.org/wiki/File:Corvus_cornix_-_Hooded_Crow_XC347296.mp3",
   "title": "File:Corvus cornix - Hooded Crow XC347296.mp3"
  },
+ "zajac.main": {
+  "author": "Sgbeer",
+  "file": "assets/img/animals/zajac-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Feldhase_in_Deckung_im_Acker.JPG",
+  "title": "File:Feldhase in Deckung im Acker.JPG"
+ },
+ "zajac.sign": {
+  "author": "James Lindsey",
+  "file": "assets/img/animals/zajac-sign.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Lepus.europaeus.dung.jpg",
+  "title": "File:Lepus.europaeus.dung.jpg"
+ },
+ "zajac.track": {
+  "author": "Jylöstalo",
+  "file": "assets/img/animals/zajac-track.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Footprint_rabbit.jpg",
+  "title": "File:Footprint rabbit.jpg"
+ },
  "zieba.flight": {
   "author": "Gion1965",
   "file": "assets/img/birds/zieba-flight.jpg",
@@ -1788,5 +3545,75 @@
   "license": "CC BY-SA 4.0",
   "src": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_-_Common_Chaffinch_XC489896.mp3",
   "title": "File:Fringilla coelebs - Common Chaffinch XC489896.mp3"
+ },
+ "zimorodek.flight": {
+  "author": "Sunuwargr",
+  "file": "assets/img/birds/zimorodek-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Common_Kingfisher_in_Flight_over_Taudaha_Lake,_Kathmandu_Valley.jpg",
+  "title": "File:Common Kingfisher in Flight over Taudaha Lake, Kathmandu Valley.jpg"
+ },
+ "zimorodek.main": {
+  "author": "Artemy Voikhansky",
+  "file": "assets/img/birds/zimorodek-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg",
+  "title": "File:Alcedo Atthis.jpg"
+ },
+ "zimorodek.nest": {
+  "author": "Notafly",
+  "file": "assets/img/birds/zimorodek-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Alcedoatthiseggs.JPG",
+  "title": "File:Alcedoatthiseggs.JPG"
+ },
+ "zimorodek.sound": {
+  "author": "Marie-Lan Taÿ Pamart",
+  "file": "assets/audio/birds/zimorodek.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-_Common_Kingfisher_XC476785.mp3",
+  "title": "File:Alcedo atthis - Common Kingfisher XC476785.mp3"
+ },
+ "zubr.main": {
+  "author": "Charles J. Sharp",
+  "file": "assets/img/animals/zubr-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Bia%C5%82owieza.jpg",
+  "title": "File:European bison (Bison bonasus) male Białowieza.jpg"
+ },
+ "zubr.sign": {
+  "author": "Krzysztof Maria Różański, (Upior polnocy)",
+  "file": "assets/img/animals/zubr-sign.jpg",
+  "license": "CC BY 2.5",
+  "src": "https://commons.wikimedia.org/wiki/File:Wisent_feces-Skupowo-1.jpg",
+  "title": "File:Wisent feces-Skupowo-1.jpg"
+ },
+ "zuraw.flight": {
+  "author": "Gannu03",
+  "file": "assets/img/birds/zuraw-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Common_Crane_in_flight_from_Little_Rann_of_Kutch,_Gujarat_01.jpg",
+  "title": "File:Common Crane in flight from Little Rann of Kutch, Gujarat 01.jpg"
+ },
+ "zuraw.main": {
+  "author": "Andreas Trepte",
+  "file": "assets/img/birds/zuraw-main.jpg",
+  "license": "CC BY-SA 2.5",
+  "src": "https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg",
+  "title": "File:Common crane grus grus.jpg"
+ },
+ "zuraw.nest": {
+  "author": "Ivar Leidus",
+  "file": "assets/img/birds/zuraw-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Grus_grus_egg_-_Niitv%C3%A4lja_bog.jpg",
+  "title": "File:Grus grus egg - Niitvälja bog.jpg"
+ },
+ "zuraw.sound": {
+  "author": "Benoît Van Hecke",
+  "file": "assets/audio/birds/zuraw.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Grus_grus_-_Common_Crane_XC596509.mp3",
+  "title": "File:Grus grus - Common Crane XC596509.mp3"
  }
 }

@@ -32,7 +32,8 @@ BAD = re.compile(
     r"skelet|skull|specimen|museum|taxiderm|stuffed|mounted|diagram|logo|coat.of.arms|"
     r"herbar|painting|sculpture|\bcoin\b|postcard|\bbook\b|\bscan\b|emblem|heraldry|chart|"
     r"poster|cartoon|\btoy\b|figurine|ceramic|banknote|x-ray|microscop|\bsem\b|"
-    r"naturalis|zoologische|\bnhm\b|collection of)", re.I)
+    r"naturalis|zoologische|\bnhm\b|collection of|\(AM LB\d|MWNH|Bestanddeelnr|seebohm|brehm|"
+    r"british birds|bird notes|\(1[789]\d\d\)|\bRP-F-|\bpl\.\s?\d|plate\s?\d)", re.I)
 
 GROUP_SLOTS = {
     "birds": {
@@ -56,19 +57,23 @@ GROUP_SLOTS = {
     },
 }
 
-_last = [0.0]
+_last = {}
 
 
-def _throttle():
-    wait = _last[0] + MIN_GAP - time.time()
+def _throttle(url):
+    """Osobne tempo dla API i dla pobierania plików (upload.wikimedia.org)."""
+    upload = "upload.wikimedia.org" in url
+    gap = min(MIN_GAP, 2.0) if upload else MIN_GAP
+    k = "upload" if upload else "api"
+    wait = _last.get(k, 0) + gap - time.time()
     if wait > 0:
         time.sleep(wait)
-    _last[0] = time.time()
+    _last[k] = time.time()
 
 
 def http(url, retries=6):
     for i in range(retries):
-        _throttle()
+        _throttle(url)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=90) as r:
@@ -88,9 +93,9 @@ def http(url, retries=6):
     return None
 
 
-def api(params, base=API):
+def api(params, base=API, tries=5):
     params = dict(params, format="json", formatversion="2")
-    for i in range(5):
+    for i in range(tries):
         raw = http(base + "?" + urllib.parse.urlencode(params))
         d = json.loads(raw) if raw else {}
         code = (d.get("error") or {}).get("code", "")
@@ -123,19 +128,82 @@ def parse_info(p, key="imageinfo"):
             "rank": p.get("index", 0)}
 
 
-def search_infos(query, audio=False, limit=20):
-    """Jedno zapytanie: wyszukiwanie plików + metadane."""
-    params = {"action": "query", "generator": "search", "gsrsearch": query,
-              "gsrnamespace": 6, "gsrlimit": limit}
+def _props(params, audio):
     if audio:
         params.update(prop="videoinfo", viprop="url|mime|size|extmetadata|derivatives",
                       viextmetadatafilter=EXT)
     else:
         params.update(prop="imageinfo", iiprop="url|size|mime|extmetadata",
                       iiurlwidth=THUMB_W, iiextmetadatafilter=EXT)
-    d = api(params)
+    return params
+
+
+def search_infos(query, audio=False, limit=20, tries=1):
+    """Wyszukiwarka Commons (CirrusSearch) – tylko jako plan B, bywa przeciążona."""
+    d = api(_props({"action": "query", "generator": "search", "gsrsearch": query,
+                    "gsrnamespace": 6, "gsrlimit": limit}, audio), tries=tries)
     out = [parse_info(p, "videoinfo" if audio else "imageinfo") for p in d.get("query", {}).get("pages", [])]
     return sorted([o for o in out if o], key=lambda o: o["rank"])
+
+
+def cat_files(cat, audio=False, limit=50):
+    """Pliki z kategorii Commons (zwykłe zapytanie do bazy, bez wyszukiwarki)."""
+    d = api(_props({"action": "query", "generator": "categorymembers", "gcmtitle": "Category:" + cat,
+                    "gcmtype": "file", "gcmlimit": limit}, audio))
+    out = [parse_info(p, "videoinfo" if audio else "imageinfo") for p in d.get("query", {}).get("pages", [])]
+    return [o for o in out if o]
+
+
+_subs = {}
+
+
+def subcats(cat, depth=0):
+    """Podkategorie kategorii gatunku; obsługuje {{Category redirect}}."""
+    if cat in _subs:
+        return _subs[cat]
+    d = api({"action": "query", "list": "categorymembers", "cmtitle": "Category:" + cat,
+             "cmtype": "subcat", "cmlimit": 500})
+    names = [m["title"][9:] for m in d.get("query", {}).get("categorymembers", [])]
+    if not names and depth == 0:
+        d = api({"action": "query", "titles": "Category:" + cat, "prop": "revisions",
+                 "rvprop": "content", "rvslots": "main"})
+        try:
+            txt = d["query"]["pages"][0]["revisions"][0]["slots"]["main"]["content"]
+            m = re.search(r"\{\{\s*Category redirect\s*\|\s*(?:Category:)?([^}|]+)", txt, re.I)
+            if m:
+                names = subcats(m.group(1).strip(), 1)
+        except (KeyError, IndexError):
+            pass
+    _subs[cat] = names
+    return names
+
+
+SLOT_RX = {
+    "flight": r"in flight|flying",
+    "nest": r"\bnests?\b|\beggs\b|nest ?box|nesting|pellets",
+    "track": r"\btracks?\b|footprints?|trails?\b",
+    "sign": r"signs|wallow|ripped|rooting|dropping|scat\b|faeces|feces|spraint|burrow|\bdens?\b|"
+            r"\bsetts?\b|lodges?\b|\bdams?\b|gnaw|felled|molehill|spawn|anthill|mound|\bnests?\b|"
+            r"antlers?|fraying|browsing|feeding|eaten|latrine|hazelnut",
+    "leaf": r"leaves|\bleaf\b|foliage|needles",
+    "bark": r"\bbark\b|trunks?",
+    "fruit": r"fruits?|cones\b|seeds|acorns|nuts\b|berries|catkins|arils|samaras?|pods\b|conkers|beechnut",
+    "sound": r"audio|sounds|songs|vocali[sz]ations|\bcalls\b",
+}
+SUB_BAD = re.compile(
+    r"(illustrat|museum|specimen|herbar|\bmaps?\b|\bart\b|\bdead\b|historical|low quality|disease|"
+    r"by country|by location|by month|by season|cultivar|anatomy|protein|microscop|folklore|religion|"
+    r"legend|products|dishes|hunting|\bzoos?\b|video|with other species|quality images|valued images|"
+    r"people with|captive|drawings|\bflowers\b)", re.I)
+
+
+def slot_cats(item, slot, extra=()):
+    rx = SLOT_RX.get(slot)
+    names = list(extra)
+    if rx:
+        names += [c for c in subcats(item["latin"]) if re.search(rx, c, re.I) and not SUB_BAD.search(c)
+                  and c not in names]
+    return names
 
 
 def titles_infos(titles):
@@ -170,11 +238,6 @@ def score_image(info):
     r = w / max(h, 1)
     s += 3 if 1.1 <= r <= 1.8 else (-5 if r < 0.65 or r > 2.4 else 0)
     return s - info.get("rank", 0) * 0.35
-
-
-def cat_query(cats, latin):
-    names = [c.format(L=latin).replace(" ", "_") for c in cats]
-    return "incategory:" + "|".join(names) if names else None
 
 
 def shrink(path):
@@ -217,16 +280,24 @@ def fetch_slot(item, slot, spec, media, overrides, pageinfo):
         if pageinfo and score_image(dict(pageinfo, rank=0)) > 0:
             cands.append(pageinfo)
         if not cands:
-            cands = search_infos(latin)
+            cands = [c for c in cat_files(latin) if score_image(c) > 0]
     else:
-        cq = cat_query(q.get("cats", []) + (spec or {}).get("cats", []), latin)
-        if cq:
-            cands = [c for c in search_infos(cq) if score_image(c) > 0]
-        for s in q.get("search", []) + [x.format(L=latin) for x in (spec or {}).get("search", [])]:
+        seen = set()
+        for cat in slot_cats(item, slot, [c.format(L=latin) for c in q.get("cats", [])])[:4]:
             if len(cands) >= 3:
                 break
-            cands += [c for c in search_infos(s) if score_image(c) > 0 and c["title"] not in {x["title"] for x in cands}]
-    ranked = sorted([c for c in cands if score_image(c) > 0], key=score_image, reverse=True)
+            new = [c for c in cat_files(cat) if score_image(c) > 0 and c["title"] not in seen]
+            seen |= {c["title"] for c in new}
+            cands += new
+        if not cands:   # plan B: wyszukiwarka, max 2 zapytania
+            for s in (q.get("search", []) + [x.format(L=latin) for x in (spec or {}).get("search", [])])[:2]:
+                cands += [c for c in search_infos(s) if score_image(c) > 0 and c["title"] not in seen]
+                seen |= {c["title"] for c in cands}
+                if len(cands) >= 3:
+                    break
+    kw = SLOT_RX.get(slot)
+    bonus = lambda c: 2 if kw and re.search(kw, c["title"], re.I) else 0
+    ranked = sorted([c for c in cands if score_image(c) > 0], key=lambda c: score_image(c) + bonus(c), reverse=True)
     if slot == "main" and pageinfo and ranked and ranked[0]["title"] != pageinfo["title"] and pageinfo in cands:
         ranked.remove(pageinfo)
         ranked.insert(0, pageinfo)
@@ -296,10 +367,13 @@ def save_audio(item, info, media, alts=()):
 
 def fetch_sound(item, media):
     cands = []
-    for s in item.get("q", {}).get("sound", {}).get("search", []) + [item["latin"]]:
-        cands += search_infos(f"{s} filemime:audio", audio=True, limit=25)
-        if any(score_audio(item, c) > 0 for c in cands):
-            break
+    for cat in slot_cats(item, "sound")[:2]:
+        cands += cat_files(cat, audio=True)
+    if not any(score_audio(item, c) > 0 for c in cands):
+        for s in (item.get("q", {}).get("sound", {}).get("search", []) + [item["latin"]])[:2]:
+            cands += search_infos(f"{s} filemime:audio", audio=True, limit=25)
+            if any(score_audio(item, c) > 0 for c in cands):
+                break
     ranked = sorted([c for c in cands if score_audio(item, c) > 0], key=lambda c: -score_audio(item, c))
     for best in ranked[:2]:
         if save_audio(item, best, media, [c["title"] for c in ranked if c is not best]):
@@ -353,7 +427,9 @@ def main():
     items = [it for it in load_items() if not only or it["id"] in only]
 
     def save():
-        json.dump(media, open(mpath, "w"), ensure_ascii=False, indent=1, sort_keys=True)
+        with open(mpath + ".tmp", "w") as f:
+            json.dump(media, f, ensure_ascii=False, indent=1, sort_keys=True)
+        os.replace(mpath + ".tmp", mpath)
 
     def have(key):
         return key in media and os.path.exists(os.path.join(ROOT, media[key]["file"])) and not force
