@@ -825,6 +825,11 @@
   ],
   "iwa.leaf": [],
   "iwa.main": [],
+  "jalowiec.bark": [
+   "File:Ruhland, Rosa-Luxemburg-Str. 19, Gewöhnlicher Wacholder, Stamm und Rinde, 01.jpg",
+   "File:Ruhland, Grenzstr. 3, Gemeiner Wacholder, Rinde, 02.jpg",
+   "File:Ruhland, Grenzstr. 3, Gemeiner Wacholder, Rinde, 01.jpg"
+  ],
   "jalowiec.fruit": [
    "File:Juniperus communis female cones TK 2023-04-16 2.jpg",
    "File:Juniperus communis female cones TK 2023-04-16 3.jpg",
@@ -1995,6 +2000,16 @@
    "File:Mystery mystery - Identity unknown XC571979.mp3",
    "File:Alauda arvensis - Eurasian Skylark XC528350.mp3"
   ],
+  "slowik.flight": [
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 07.jpg",
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 04.jpg",
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 01.jpg",
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 08.jpg",
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 06.jpg",
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 03.jpg",
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 05.jpg",
+   "File:Bluethroat a sapphire-throated secret, hidden among the whispers of the reeds 02.jpg"
+  ],
   "slowik.main": [],
   "slowik.nest": [
    "File:Atlas de poche des oiseaux de France, Suisse, et Belgique, utiles ou nuisibles (Pl. 26) (10069193966).jpg",
@@ -2361,6 +2376,16 @@
    "File:Sciurus vulgaris in the Großer Tiergarten Berlin 2024-04-28 03.jpg",
    "File:Sciurus vulgaris in the Großer Tiergarten Berlin 2024-04-28 04.jpg",
    "File:Sciurus vulgaris in the Großer Tiergarten Berlin 2024-04-28 05.jpg"
+  ],
+  "wiewiorka.track": [
+   "File:St. Petersburg. Squirrel on the tracks Yelagin Island.JPG",
+   "File:Red squirrel tracks (15314171953).jpg",
+   "File:On the track (33603973640).jpg",
+   "File:Red Squirrel in the Abernethy Forest (14006578002).jpg",
+   "File:Red squirrel footprints in snow.jpg",
+   "File:Har- och ekorrspår Åbo vinter 2010.jpg",
+   "File:Leftovers from a squrrel dinner at Myrstigen trail.jpg",
+   "File:Ekorrspår i snö, Sörby sn 9489.jpg"
   ],
   "wilga.flight": [
    "File:Flying (18699523879).jpg",
@@ -3524,6 +3549,13 @@
   "license": "CC0",
   "src": "https://commons.wikimedia.org/wiki/File:20150316Salix_caprea01.jpg",
   "title": "File:20150316Salix caprea01.jpg"
+ },
+ "jalowiec.bark": {
+  "author": "Wilhelm Zimmerling PAR",
+  "file": "assets/img/trees/jalowiec-bark.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Ruhland,_Rosa-Luxemburg-Str._19,_Gew%C3%B6hnlicher_Wacholder,_Stamm_und_Rinde,_02.jpg",
+  "title": "File:Ruhland, Rosa-Luxemburg-Str. 19, Gewöhnlicher Wacholder, Stamm und Rinde, 02.jpg"
  },
  "jalowiec.fruit": {
   "author": "T. Kebert",
@@ -5337,6 +5369,13 @@
   "license": "CC BY-SA 3.0",
   "src": "https://commons.wikimedia.org/wiki/File:Squirrel_by_mareckr.jpg",
   "title": "File:Squirrel by mareckr.jpg"
+ },
+ "wiewiorka.track": {
+  "author": "Peter Trimming from Croydon, England",
+  "file": "assets/img/animals/wiewiorka-track.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Red_Squirrel_Tracks_(8406804611).jpg",
+  "title": "File:Red Squirrel Tracks (8406804611).jpg"
  },
  "wilga.flight": {
   "author": "Charles Lam from Hong Kong, China",

@@ -495,6 +495,7 @@ def main():
                 if os.path.exists(p):
                     os.remove(p)
                 media.pop(k, None)
+                save()
             continue
         if media.get(k, {}).get("title") == v and not force:
             continue
