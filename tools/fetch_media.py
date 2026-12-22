@@ -391,6 +391,25 @@ def save_audio(item, info, media, alts=()):
     return True
 
 
+def wikidata_audio(item):
+    """Plik dźwiękowy z właściwości P51 elementu Wikidanych (bez wyszukiwarki)."""
+    d = api({"action": "query", "titles": item["latin"], "prop": "pageprops", "ppprop": "wikibase_item",
+             "redirects": 1}, base="https://en.wikipedia.org/w/api.php")
+    qid = next((p.get("pageprops", {}).get("wikibase_item") for p in d.get("query", {}).get("pages", [])
+                if p.get("pageprops")), None)
+    if not qid:
+        return []
+    e = api({"action": "wbgetentities", "ids": qid, "props": "claims"},
+            base="https://www.wikidata.org/w/api.php").get("entities", {}).get(qid, {})
+    files = ["File:" + c["mainsnak"]["datavalue"]["value"] for c in e.get("claims", {}).get("P51", [])
+             if c.get("mainsnak", {}).get("datavalue")]
+    if not files:
+        return []
+    d = api({"action": "query", "titles": "|".join(files[:5]), "prop": "videoinfo",
+             "viprop": "url|mime|size|extmetadata|derivatives", "viextmetadatafilter": EXT})
+    return [i for i in (parse_info(p, "videoinfo") for p in d.get("query", {}).get("pages", [])) if i]
+
+
 def fetch_sound(item, media):
     cands = []
     for cat in slot_cats(item, "sound")[:2]:
@@ -400,6 +419,8 @@ def fetch_sound(item, media):
             cands += search_infos(f"{s} filemime:audio", audio=True, limit=25)
             if any(score_audio(item, c) > 0 for c in cands):
                 break
+    if not any(score_audio(item, c) > 0 for c in cands):   # plan C: nagranie wskazane w Wikidanych (P51)
+        cands += [dict(c, rank=0) for c in wikidata_audio(item)]
     ranked = sorted([c for c in cands if score_audio(item, c) > 0], key=lambda c: -score_audio(item, c))
     for best in ranked[:2]:
         if save_audio(item, best, media, [c["title"] for c in ranked if c is not best]):
@@ -482,7 +503,9 @@ def main():
                      "viprop": "url|mime|size|extmetadata|derivatives", "viextmetadatafilter": EXT})
             ps = d.get("query", {}).get("pages", [])
             inf = parse_info(ps[0], "videoinfo") if ps else None
-            if inf:
+            if inf and not free_license(inf):
+                print(f"  ! override {k}: licencja {inf.get('license')!r} nie jest wolna")
+            elif inf:
                 save_audio(by_id[iid], inf, media)
         else:
             inf = titles_infos([v]).get(v)

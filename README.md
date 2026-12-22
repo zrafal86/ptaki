@@ -29,11 +29,13 @@ index.html, css/style.css, js/app.js     strona
 js/data.js                                dane wygenerowane (nie edytować)
 data/birds.json, animals.json, trees.json treści (ręcznie pisane)
 data/media.json                           pobrane media + autorzy/licencje
-data/overrides.json                       ręczne poprawki wyboru zdjęć
+data/overrides.json                       ręczne poprawki wyboru zdjęć i nagrań
+data/rejects.json                         pliki odrzucone przy przeglądzie (nie wybierać ponownie)
 assets/img, assets/audio                  zdjęcia (800 px) i nagrania (MP3, 30 s)
 tools/fetch_media.py                      pobieranie z Wikimedia Commons
 tools/build_data.py                       składanie js/data.js
 tools/contact_sheet.py                    plansze kontrolne do przeglądu zdjęć
+tools/preview_alts.py                     plansze z alternatywami dla wskazanych slotów
 ```
 
 ## Aktualizacja mediów
@@ -46,8 +48,27 @@ WIKI_CONTACT="https://twoja-strona" .venv/bin/python tools/fetch_media.py   # do
 
 Bez `WIKI_CONTACT` skrypt mieści się w limicie Wikimedia dla anonimowych klientów (10 zapytań/min),
 więc jest wolny. Z adresem kontaktowym w User-Agencie limit rośnie do 200 zapytań/min.
-Złe zdjęcie podmieniasz w `data/overrides.json`, np. `{"kos.flight": "File:Inny plik.jpg"}`
-(propozycje są w `data/media.json` → `_alts`), a `null` usuwa zdjęcie.
+
+Skąd skrypt bierze pliki (w tej kolejności):
+
+1. `data/overrides.json`, czyli ręczne wybory;
+2. zdjęcie główne z artykułu Wikipedii (dla drzew najpierw kategorie typu „Solitary …”);
+3. podkategorie gatunku na Commons dobrane słowami kluczowymi („… in flight”, „Nests of …”, „… tracks”,
+   „… (leaves)”, „Audio files of …”);
+4. wyszukiwarka Commons, tylko jako plan B, bo dla anonimowych klientów jest często przeciążona
+   (`SEARCH_TRIES=4` każe czekać dłużej);
+5. dla nagrań: plik wskazany w Wikidanych (właściwość P51).
+
+Przegląd i poprawki:
+
+```bash
+.venv/bin/python tools/contact_sheet.py /tmp/plansze trees leaf      # co pobrano
+.venv/bin/python tools/preview_alts.py /tmp/alt jesion.leaf kos.flight  # 0 = obecne, 1..n = _alts
+```
+
+Wybrany plik wpisz do `data/overrides.json`, np. `{"kos.flight": "File:Inny plik.jpg"}`, a `null` usuwa slot.
+Żeby skrypt poszukał czegoś innego, dopisz obecny plik do `data/rejects.json`, usuń wpis z `media.json`
+i uruchom pobieranie ponownie.
 
 ## Licencje
 
