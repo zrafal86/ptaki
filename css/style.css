@@ -181,6 +181,8 @@ h3 { font-size: 18px; font-weight: 800; }
 dialog {
   border: 0; padding: 0; border-radius: 24px; width: min(980px, 96vw); max-height: 94vh; background: var(--paper);
   color: var(--ink); box-shadow: 0 30px 80px -20px rgba(0,0,0,.5);
+  /* wyśrodkowane w bezpiecznym obszarze, nie pod paskiem stanu ani paskiem gestów */
+  inset: var(--sat) 0 var(--sab) 0; max-height: calc(94vh - var(--sat) - var(--sab));
 }
 dialog::backdrop { background: rgba(28, 38, 25, .55); backdrop-filter: blur(3px); }
 .dt { display: grid; grid-template-columns: 1.15fr 1fr; min-height: 0; }
@@ -317,7 +319,7 @@ dialog::backdrop { background: rgba(28, 38, 25, .55); backdrop-filter: blur(3px)
   .hero-art { font-size: 44px; order: -1; }
   .dt { grid-template-columns: 1fr; }
   .dt-body { max-height: none; }
-  dialog { max-height: 96vh; overflow-y: auto; }
+  dialog { max-height: calc(96vh - var(--sat) - var(--sab)); overflow-y: auto; }
   .dt-media .big img { max-height: 44vh; }
   .brand-text small { display: none; }
   .mem { grid-template-columns: repeat(3, 1fr); }

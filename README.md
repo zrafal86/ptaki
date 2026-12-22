@@ -44,6 +44,9 @@ capacitor.config.json, android/, ios/     aplikacja do Google Play i App Store (
 privacy.html                              polityka prywatności (adres dla sklepów, działa też w aplikacji)
 js/gate.js                                bramka dla rodzica przed linkami na zewnątrz (tylko w aplikacji)
 store/                                    teksty do sklepów, odpowiedzi do formularzy, node store/check.mjs
+store/graphics, store/screenshots         grafika promocyjna, ikona Google Play, zrzuty ekranu
+tools/make_store_graphics.py              grafiki do sklepów i konwersja zrzutów do JPEG
+tools/screenshots/                        automatyczne zrzuty ekranu z symulatorów i emulatorów
 ```
 
 ## GitHub Pages i telefon (PWA)
@@ -123,6 +126,26 @@ Różnice w aplikacji (`js/app.js`, `NATIVE`):
 - linki na zewnątrz (np. do Wikimedia Commons) są za bramką dla rodzica (proste mnożenie), czego
   wymagają App Store (kategoria Kids) i Google Play (Families);
 - na iOS dźwięk gra także przy wyciszonym dzwonku (`AVAudioSession` w `AppDelegate.swift`).
+
+## Zrzuty ekranu i grafiki do sklepów
+
+`tools/screenshots/ios.sh` i `android.sh` dokładają do kopii aplikacji w projekcie natywnym
+przykładowe postępy (`seed.js`) i przejście przez 7 ekranów (`tour.js`), robią zrzuty z ustawionym
+paskiem stanu (9:41, pełna bateria) i na koniec przywracają czystą kopię (`npm run sync`).
+
+```bash
+tools/screenshots/ios.sh <UDID iPhone 17 Pro Max> /tmp/zrzuty/iphone      # 1320 × 2868
+tools/screenshots/ios.sh <UDID iPad Pro 13"> /tmp/zrzuty/ipad              # 2064 × 2752
+tools/screenshots/android.sh emulator-5554 /tmp/zrzuty/android-phone       # telefon, proporcje ≤ 2:1
+tools/screenshots/android.sh emulator-5556 /tmp/zrzuty/android-tablet      # tablet
+.venv/bin/python tools/make_store_graphics.py --font Nunito.ttf --shots /tmp/zrzuty
+```
+
+UDID symulatorów: `xcrun simctl list devices`. Google Play nie przyjmuje zrzutów o proporcjach
+ponad 2:1, a współczesne telefony (np. Pixel 10 Pro) są wyższe – do zrzutów z telefonu potrzebny jest
+emulator 1080 × 2160 (w Android Studio: Device Manager → nowe urządzenie o tej rozdzielczości).
+Emulator nie może mieć blokady ekranu. Krój Nunito (SIL OFL) do napisów na grafice promocyjnej:
+https://github.com/google/fonts/tree/main/ofl/nunito.
 
 ## Licencje
 

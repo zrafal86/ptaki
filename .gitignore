@@ -9,3 +9,6 @@ assets/audio/_raw*
 # Capacitor / npm
 node_modules/
 www/
+
+# zrzuty do sklepów – odtwarzane przez tools/screenshots/ i tools/make_store_graphics.py
+store/screenshots/

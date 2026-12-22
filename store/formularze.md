@@ -22,11 +22,13 @@ za bramką dla rodzica (`js/gate.js`); uprawnienia Androida: tylko `INTERNET` (d
 | Polityka prywatności | https://zrafal86.github.io/ptaki/privacy.html |
 | Dane kontaktowe | **e-mail wymagany i publiczny** – do ustalenia |
 
-Grafiki wymagane w Google Play (jeszcze do przygotowania):
+Grafiki do Google Play (gotowe):
 
-- ikona 512 × 512 PNG (można pomniejszyć `resources/icon-only.png`),
-- grafika promocyjna 1024 × 500,
-- 2–8 zrzutów ekranu z telefonu; zrzuty z tabletu 7" i 10" są potrzebne, żeby aplikacja była polecana na tabletach.
+- ikona 512 × 512: `store/graphics/play-icon-512.png`,
+- grafika promocyjna 1024 × 500: `store/graphics/feature-graphic-1024x500.png`,
+- zrzuty z telefonu (1080 × 2160): `store/screenshots/android-phone/` (7 sztuk, limit 2–8),
+- zrzuty z tabletu 10" (2560 × 1600): `store/screenshots/android-tablet/` – te same pliki można wgrać
+  też jako tablet 7".
 
 Nowe konto osobiste: przed publikacją dla wszystkich **zamknięty test z co najmniej 12 testerami przez 14 dni**.
 
@@ -44,10 +46,15 @@ Nowe konto osobiste: przed publikacją dla wszystkich **zamknięty test z co naj
 | Polityka prywatności | https://zrafal86.github.io/ptaki/privacy.html |
 | Prawa autorskie | „2026 …” – imię i nazwisko albo nazwa do ustalenia |
 
-Zrzuty ekranu wymagane w App Store (jeszcze do przygotowania):
+Zrzuty ekranu do App Store (gotowe):
 
-- iPhone 6,9" (1320 × 2868), 1–10 sztuk,
-- iPad 13" (2064 × 2752), 1–10 sztuk – wymagane, bo aplikacja działa też na iPadzie.
+- iPhone 6,9" (1320 × 2868): `store/screenshots/iphone/` (7 sztuk, limit 1–10),
+- iPad 13" (2064 × 2752): `store/screenshots/ipad/` (7 sztuk) – wymagane, bo aplikacja działa też na iPadzie.
+
+Kolejność zrzutów: start, atlas ptaków, karta gatunku, quiz (poziom Maluch), memory, wyprawa, album.
+
+Katalog `store/screenshots/` nie jest w repo (`.gitignore`); po sklonowaniu odtwórz go skryptami
+z `tools/screenshots/` (opis w README).
 
 ### Uwagi dla recenzenta (App Review Information → Notes)
 

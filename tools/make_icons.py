@@ -82,21 +82,26 @@ def splash(size=2732, icon=760):
     return im
 
 
-os.makedirs(OUT, exist_ok=True)
-for name, size, scale, rounded in (
-    ("icon-192.png", 192, 0.92, True),
-    ("icon-512.png", 512, 0.92, True),
-    ("maskable-512.png", 512, 0.78, False),
-    ("apple-touch-icon.png", 180, 0.86, False),
-):
-    render(size, scale, rounded).save(os.path.join(OUT, name), optimize=True)
-    print("assets/icons/" + name)
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    for name, size, scale, rounded in (
+        ("icon-192.png", 192, 0.92, True),
+        ("icon-512.png", 512, 0.92, True),
+        ("maskable-512.png", 512, 0.78, False),
+        ("apple-touch-icon.png", 180, 0.86, False),
+    ):
+        render(size, scale, rounded).save(os.path.join(OUT, name), optimize=True)
+        print("assets/icons/" + name)
 
-os.makedirs(RES, exist_ok=True)
-render(1024, 0.86, False).save(os.path.join(RES, "icon-only.png"))
-render(1024, 0.70, False, bg=False).save(os.path.join(RES, "icon-foreground.png"))
-Image.new("RGB", (1024, 1024), MOSS).save(os.path.join(RES, "icon-background.png"))
-sp = splash()
-sp.save(os.path.join(RES, "splash.png"))
-sp.save(os.path.join(RES, "splash-dark.png"))
-print("resources/: icon-only, icon-foreground, icon-background, splash, splash-dark")
+    os.makedirs(RES, exist_ok=True)
+    render(1024, 0.86, False).save(os.path.join(RES, "icon-only.png"))
+    render(1024, 0.70, False, bg=False).save(os.path.join(RES, "icon-foreground.png"))
+    Image.new("RGB", (1024, 1024), MOSS).save(os.path.join(RES, "icon-background.png"))
+    sp = splash()
+    sp.save(os.path.join(RES, "splash.png"))
+    sp.save(os.path.join(RES, "splash-dark.png"))
+    print("resources/: icon-only, icon-foreground, icon-background, splash, splash-dark")
+
+
+if __name__ == "__main__":
+    main()
