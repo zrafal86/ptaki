@@ -52,6 +52,51 @@
    "File:Parus major - Great Tit XC516976.mp3",
    "File:Parus major - Great Tit XC518420.mp3"
   ],
+  "czapla.flight": [
+   "File:Heron jamuna.jpg",
+   "File:Ardea cinerea, Lake Kerkini.jpg",
+   "File:Ardea cinerea flying 2022 03 06.jpg",
+   "File:Grey heron in flight (Ardea cinerea).jpg",
+   "File:Grue cendrée en vol - Maldives.jpg",
+   "File:Ardea cinerea Luc Viatour.jpg",
+   "File:Ardea cinerea in flight.jpg",
+   "File:Graureiher im Flug-20170219-RM-085815.jpg"
+  ],
+  "czapla.main": [],
+  "czapla.nest": [
+   "File:Airone cenerino in atterraggio.jpg",
+   "File:Ardea cinerea (Graureiher) 2024-03-03 01.jpg",
+   "File:20140504 098 Kessel Weerdbeemden (14104376445).jpg",
+   "File:Großer Garten, Dresden (918).jpg",
+   "File:Ardea cinerea EM1B2916 (35309123196).jpg",
+   "File:Heron's Nest (3419618762).jpg",
+   "File:Ardea cinerea EM1B2917 (35181968842).jpg",
+   "File:Nesting Grey Heron (19155248590).jpg"
+  ],
+  "drozd.flight": [
+   "File:Song Thrush (Turdus philomelos) in flight.jpg"
+  ],
+  "drozd.main": [],
+  "drozd.nest": [
+   "File:Turdus philomelos (AM LB9536-1).jpg",
+   "File:Turdus philomelos (AM LB10095-1).jpg",
+   "File:Turdus philomelos (AM LB10901-1).jpg",
+   "File:Turdus philomelos (AM LB10097-1).jpg",
+   "File:Turdus philomelos (AM LB10761-1).jpg",
+   "File:Turdus philomelos (AM LB10965-1).jpg",
+   "File:Turdus philomelos (AM LB11300-1).jpg",
+   "File:Turdus philomelos (AM LB6291-1).jpg"
+  ],
+  "drozd.sound": [
+   "File:Turdus philomelos - Song Thrush XC436363.mp3",
+   "File:Turdus philomelos - Song Thrush XC541198.mp3",
+   "File:Turdus philomelos - Song Thrush XC432917.mp3",
+   "File:Turdus philomelos - Song Thrush XC464869.mp3",
+   "File:Turdus philomelos - Song Thrush XC475943.mp3",
+   "File:Turdus philomelos - Song Thrush XC321571.mp3",
+   "File:Turdus philomelos - Song Thrush XC434600.mp3",
+   "File:Turdus philomelos - Song Thrush XC107864.mp3"
+  ],
   "dymowka.flight": [
    "File:080 Wild Barn swallow in flight at Pfyn-Finges Photo by Giles Laurent.jpg",
    "File:Barn-Swallow.jpg",
@@ -243,6 +288,28 @@
    "File:Corvus corone - Carrion Crow XC524682.mp3",
    "File:Corvus corone - Carrion Crow XC524681.mp3"
   ],
+  "jerzyk.flight": [
+   "File:Common Swift 2025 07 18 02.jpg",
+   "File:Common Swift 2025 07 18 01.jpg",
+   "File:Common swift 2024 04 21.jpg",
+   "File:Apus apus Pekinensis (Beijing Swifts) observed in Beihai Park, Beijing, China.jpg",
+   "File:Common Swift (Apus apus) (19557327050).jpg",
+   "File:Apus apus flock flying.jpg",
+   "File:Zwei mauersegler schraeglage.jpg",
+   "File:Common Swift by paulomartins.jpg"
+  ],
+  "jerzyk.main": [],
+  "jerzyk.nest": [
+   "File:Common Swift by andrey polstianoi.jpg",
+   "File:ApusApusKlausRoggel06.jpg",
+   "File:Sarlósfecske fészekalja.jpg"
+  ],
+  "jerzyk.sound": [
+   "File:Little Swift (Apus affinis) from Choorakkattukara ML155355721.wav",
+   "File:Apus barbatus, roep te Skeerpoort, a.mp3",
+   "File:Apus affinis, swerm sirkel oor Austin Roberts-vr, Pta, a.mp3",
+   "File:LL-Q33424 (iba)-Song GK-apus.wav"
+  ],
   "kawka.flight": [
    "File:Corvus-01.jpg",
    "File:Corvus monedula Oulu 20100905.JPG",
@@ -376,6 +443,54 @@
    "File:Anas platyrhynchos - Mallard XC518422.mp3",
    "File:Anas platyrhynchos - Mallard XC62258.mp3"
   ],
+  "kukulka.flight": [
+   "File:Cuckoo (51190988411).jpg",
+   "File:Cuckoo in flight.jpg",
+   "File:Cuckoo (Cuculus canorus) (1).jpg",
+   "File:Common Cuckoo (48967278753).jpg",
+   "File:Koekoek-2 (28569130321).jpg",
+   "File:Koekoek-1 (28541535872).jpg",
+   "File:Koekoek-5 (28103970903).jpg",
+   "File:Cuckoo - Minsmere (7873177286).jpg"
+  ],
+  "kukulka.main": [],
+  "kukulka.sound": [
+   "File:Cuculus canorus - Common Cuckoo XC546155.mp3",
+   "File:Cuculus canorus - Common Cuckoo XC539049.mp3",
+   "File:Cuculus canorus - Common Cuckoo XC457076.mp3",
+   "File:Cuculus canorus - Common Cuckoo XC542432.mp3",
+   "File:Cuculus canorus - Common Cuckoo XC552150.mp3",
+   "File:Cuculus canorus - Common Cuckoo XC84060.mp3",
+   "File:Cuculus canorus - Common Cuckoo XC541195.mp3",
+   "File:Cuculus canorus - Common Cuckoo XC537460.mp3"
+  ],
+  "kwiczol.flight": [
+   "File:Birds of Britain (1907) (14755370855).jpg",
+   "File:Turdus pilaris, winter, flying.jpg"
+  ],
+  "kwiczol.main": [
+   "File:Turdus pilaris on Crataegus in winter.jpg",
+   "File:Turdus-pilaris-on-grass-2025.jpg",
+   "File:Kwiczoł na drzewie w Krakowie, 20240406 1018 7114.jpg",
+   "File:Björktrast (Turdus pilaris)-4.jpg",
+   "File:Turdus pilaris Fieldfare Wacholderdrossel bird MD284.jpg",
+   "File:Turdus pilaris Oulu 20230225 05.jpg",
+   "File:Чикотень (Turdus pilaris) 01.jpg",
+   "File:Чикотень (Turdus pilaris) 02.jpg"
+  ],
+  "kwiczol.nest": [
+   "File:Ewolucja 2.JPG",
+   "File:Drozd čvikota, Prešov 21 Slovakia 2.jpg",
+   "File:Turdus pilaris (AM LB11843-1).jpg",
+   "File:Birdryd.jpg",
+   "File:Fieldfare 7.jpg",
+   "File:Turdus pilaris nest (2017).JPG",
+   "File:Fieldfare 6.jpg",
+   "File:Turdus pilaris (AM LB11116-1).jpg"
+  ],
+  "kwiczol.sound": [
+   "File:Turdus pilaris - Fieldfare XC403028.mp3"
+  ],
   "labedz.flight": [
    "File:Mute swan flying.jpg",
    "File:Mute swan in flight in Jamaica Bay Wildlife Refuge (94074).jpg",
@@ -429,6 +544,27 @@
    "File:Cyanistes caeruleus - Eurasian Blue Tit XC541811.mp3",
    "File:Cyanistes caeruleus - Eurasian Blue Tit XC541761.mp3"
   ],
+  "pliszka.flight": [
+   "File:Motacilla alba, Kalkara, (2026) (02).jpg",
+   "File:Motacilla alba - Bergeronnette grise04.jpg",
+   "File:BirdsAsiaJohnGoIVGoul 0256.jpg",
+   "File:Flying (6421494713).jpg",
+   "File:Motacilla alba, Kalkara, (2026) (01).jpg",
+   "File:Flying (6239297834).jpg",
+   "File:Motacilla alba - Bergeronnette grise05.jpg",
+   "File:Bergeronnette gris Oued Esoud (Site Ramsar) Sidi Bou Ali IMG 60640.png"
+  ],
+  "pliszka.main": [],
+  "pliszka.nest": [
+   "File:Linerle unger 23 BG 8.jpg",
+   "File:Motacilla alba eggs close.jpg",
+   "File:Motacilla alba eggs full shot.jpg",
+   "File:Bachstelzen-Nest IMG 1067.jpg",
+   "File:Гнездо трясогузки, свитое в почтовом ящике. Уфа. 2020.jpg",
+   "File:Wagtail - geograph.org.uk - 185168.jpg",
+   "File:Bachstelzennest.JPG",
+   "File:Linerleegg.JPG"
+  ],
   "rudzik.flight": [
    "File:Danflug.jpg",
    "File:First strike. - Flickr - Free the Image.jpg",
@@ -480,6 +616,33 @@
   ],
   "sierpowka.sound": [
    "File:Sonus naturalis - Soundscape XC254830.mp3"
+  ],
+  "skowronek.flight": [
+   "File:Skylark (Alauda arvensis) (13).JPG",
+   "File:Sanglerke. (Alauda arvensis) (Eurasian skylark) Steinodden. Lista. Norway.jpg",
+   "File:Skylark at Kenfig Burrows (4908).jpg",
+   "File:Laverca dos campos 01.jpg",
+   "File:Sanglerke (Alauda arvensis) (Eurasian skylark) Steinodden, Lista. Norway.jpg",
+   "File:Skylark (Alauda arvensis) (14).JPG",
+   "File:Alauda arvensis -Midtjylland, Denmark -flying-8.jpg",
+   "File:Skylark (Alauda arvensis) in flight.jpg"
+  ],
+  "skowronek.main": [],
+  "skowronek.nest": [
+   "File:Alauda arvensis nest in İzmir, Turkey.jpg",
+   "File:Bird notes (1911) (14725541876).jpg",
+   "File:Alauda arvensis (AM LB10232-1).jpg",
+   "File:Alauda arvensis nest.jpg",
+   "File:Alauda arvensis (AM LB10599-1).jpg",
+   "File:Bird notes (1911) (14562085567).jpg",
+   "File:Alauda arvensis nest in Bergama, İzmir.jpg",
+   "File:Alauda arvensis (AM LB9533-1).jpg"
+  ],
+  "skowronek.sound": [
+   "File:Alauda arvensis - Eurasian Skylark XC482777.mp3",
+   "File:Alauda arvensis - Eurasian Skylark XC423566.mp3",
+   "File:Mystery mystery - Identity unknown XC571979.mp3",
+   "File:Alauda arvensis - Eurasian Skylark XC528350.mp3"
   ],
   "smieszka.flight": [
    "File:Black-headed gull (Chroicocephalus ridibundus) in Guwahati, Assam DSC 3677.jpg",
@@ -779,6 +942,55 @@
   "src": "https://commons.wikimedia.org/wiki/File:Parus_major_-_Great_Tit_XC402093.mp3",
   "title": "File:Parus major - Great Tit XC402093.mp3"
  },
+ "czapla.flight": {
+  "author": "Prasan Shrestha",
+  "file": "assets/img/birds/czapla-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Gray_heron_in_taudaha_lake_during_winter_in_kirtipur_kathmandu_nepal.jpg",
+  "title": "File:Gray heron in taudaha lake during winter in kirtipur kathmandu nepal.jpg"
+ },
+ "czapla.main": {
+  "author": "Laitche",
+  "file": "assets/img/birds/czapla-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Grey_heron,_October_2015_II.jpg",
+  "title": "File:Grey heron, October 2015 II.jpg"
+ },
+ "czapla.nest": {
+  "author": "Biodehio",
+  "file": "assets/img/birds/czapla-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Reiherbaum_in_Goettingen.jpg",
+  "title": "File:Reiherbaum in Goettingen.jpg"
+ },
+ "drozd.flight": {
+  "author": "Mark Kilner",
+  "file": "assets/img/birds/drozd-flight.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Song_Thrush_(Turdus_philomelos)_take-off.jpg",
+  "title": "File:Song Thrush (Turdus philomelos) take-off.jpg"
+ },
+ "drozd.main": {
+  "author": "Dion Art",
+  "file": "assets/img/birds/drozd-main.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D0%B2%D1%87%D0%B8%D0%B9_%D0%B4%D1%80%D0%BE%D0%B7%D0%B4_%D0%BD%D0%B0_%D0%BF%D0%B5%D0%BD%D1%8C%D0%BA%D0%B5_(Turdus_philomelos),_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+  "title": "File:Певчий дрозд на пеньке (Turdus philomelos), Битцевский лес.jpg"
+ },
+ "drozd.nest": {
+  "author": "API data\nCatalogue record\n\nPhoto",
+  "file": "assets/img/birds/drozd-nest.jpg",
+  "license": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Turdus_philomelos_(AM_LB10094-1).jpg",
+  "title": "File:Turdus philomelos (AM LB10094-1).jpg"
+ },
+ "drozd.sound": {
+  "author": "Benoît Van Hecke",
+  "file": "assets/audio/birds/drozd.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Turdus_philomelos_-_Song_Thrush_XC541754.mp3",
+  "title": "File:Turdus philomelos - Song Thrush XC541754.mp3"
+ },
  "dymowka.flight": {
   "author": "Prasan Shrestha",
   "file": "assets/img/birds/dymowka-flight.jpg",
@@ -975,6 +1187,34 @@
   "src": "https://commons.wikimedia.org/wiki/File:Columba_palumbus_-_Common_Wood_Pigeon_XC561877.mp3",
   "title": "File:Columba palumbus - Common Wood Pigeon XC561877.mp3"
  },
+ "jerzyk.flight": {
+  "author": "Jacek Halicki",
+  "file": "assets/img/birds/jerzyk-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:2024_Szko%C5%82a_Podstawowa_Nr_1_w_K%C5%82odzku_(13).jpg",
+  "title": "File:2024 Szkoła Podstawowa Nr 1 w Kłodzku (13).jpg"
+ },
+ "jerzyk.main": {
+  "author": "pau.artigas",
+  "file": "assets/img/birds/jerzyk-main.jpg",
+  "license": "CC BY-SA 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Apus_apus_-Barcelona,_Spain-8_(1).jpg",
+  "title": "File:Apus apus -Barcelona, Spain-8 (1).jpg"
+ },
+ "jerzyk.nest": {
+  "author": "Notafly",
+  "file": "assets/img/birds/jerzyk-nest.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Apusapuseggs.JPG",
+  "title": "File:Apusapuseggs.JPG"
+ },
+ "jerzyk.sound": {
+  "author": "Luis Alvarez Menendez",
+  "file": "assets/audio/birds/jerzyk.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Apus_apus_-_Common_Swift_XC554033.mp3",
+  "title": "File:Apus apus - Common Swift XC554033.mp3"
+ },
  "kawka.flight": {
   "author": "Estormiz",
   "file": "assets/img/birds/kawka-flight.jpg",
@@ -1115,6 +1355,55 @@
   "src": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_-_Mallard_XC112828.mp3",
   "title": "File:Anas platyrhynchos - Mallard XC112828.mp3"
  },
+ "kukulka.flight": {
+  "author": "Mildeep",
+  "file": "assets/img/birds/kukulka-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Common-Cuckoo.jpg",
+  "title": "File:Common-Cuckoo.jpg"
+ },
+ "kukulka.main": {
+  "author": "GabrielBuissart",
+  "file": "assets/img/birds/kukulka-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus2.jpg",
+  "title": "File:Cuculus canorus2.jpg"
+ },
+ "kukulka.sound": {
+  "author": "Benoît Van Hecke",
+  "file": "assets/audio/birds/kukulka.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_-_Common_Cuckoo_XC554785.mp3",
+  "title": "File:Cuculus canorus - Common Cuckoo XC554785.mp3"
+ },
+ "kwiczol.flight": {
+  "author": "Oleh325",
+  "file": "assets/img/birds/kwiczol-flight.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fieldfare_flying_off.jpg",
+  "title": "File:Fieldfare flying off.jpg"
+ },
+ "kwiczol.main": {
+  "author": "Martin Olsson (mnemo on en/sv wikipedia and commons, martin@minimum.se).",
+  "file": "assets/img/birds/kwiczol-main.jpg",
+  "license": "CC BY-SA 3.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fieldfare_aka_Turdus_pilaris.jpg",
+  "title": "File:Fieldfare aka Turdus pilaris.jpg"
+ },
+ "kwiczol.nest": {
+  "author": "Frank Vassen from Brussels, Belgium",
+  "file": "assets/img/birds/kwiczol-nest.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Fieldfare_feeding_chicks_in_a_tree_trunk,_Biebrza_National_Park,_Poland_(4664642460).jpg",
+  "title": "File:Fieldfare feeding chicks in a tree trunk, Biebrza National Park, Poland (4664642460).jpg"
+ },
+ "kwiczol.sound": {
+  "author": "Benoît Van Hecke",
+  "file": "assets/audio/birds/kwiczol.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Turdus_pilaris_-_Fieldfare_XC531160.mp3",
+  "title": "File:Turdus pilaris - Fieldfare XC531160.mp3"
+ },
  "labedz.flight": {
   "author": "Giles Laurent",
   "file": "assets/img/birds/labedz-flight.jpg",
@@ -1171,6 +1460,27 @@
   "src": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC416504.mp3",
   "title": "File:Cyanistes caeruleus - Eurasian Blue Tit XC416504.mp3"
  },
+ "pliszka.flight": {
+  "author": "Ralf Hüsges",
+  "file": "assets/img/birds/pliszka-flight.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Bachstelze_mit_Kleinlibelle_(54518172552).jpg",
+  "title": "File:Bachstelze mit Kleinlibelle (54518172552).jpg"
+ },
+ "pliszka.main": {
+  "author": "Hobbyfotowiki",
+  "file": "assets/img/birds/pliszka-main.jpg",
+  "license": "CC0",
+  "src": "https://commons.wikimedia.org/wiki/File:White_wagtail_(Motacilla_alba).jpg",
+  "title": "File:White wagtail (Motacilla alba).jpg"
+ },
+ "pliszka.nest": {
+  "author": "Bingar1234",
+  "file": "assets/img/birds/pliszka-nest.jpg",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Linerle_rede_23_BG_8.jpg",
+  "title": "File:Linerle rede 23 BG 8.jpg"
+ },
  "rudzik.flight": {
   "author": "Joe Dyer from Buckhurst Hill, England",
   "file": "assets/img/birds/rudzik-flight.jpg",
@@ -1226,6 +1536,34 @@
   "license": "CC BY-SA 3.0",
   "src": "https://commons.wikimedia.org/wiki/File:Streptopelia_decaocto_-_Eurasian_Collared_Dove_XC82758.mp3",
   "title": "File:Streptopelia decaocto - Eurasian Collared Dove XC82758.mp3"
+ },
+ "skowronek.flight": {
+  "author": "Mike Prince from Bangalore, India",
+  "file": "assets/img/birds/skowronek-flight.jpg",
+  "license": "CC BY 2.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Eurasian_Skylark_(49643129661).jpg",
+  "title": "File:Eurasian Skylark (49643129661).jpg"
+ },
+ "skowronek.main": {
+  "author": "Daniel Pettersson",
+  "file": "assets/img/birds/skowronek-main.jpg",
+  "license": "CC BY-SA 2.5 se",
+  "src": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_2.jpg",
+  "title": "File:Alauda arvensis 2.jpg"
+ },
+ "skowronek.nest": {
+  "author": "API data\nCatalogue record\n\nPhoto",
+  "file": "assets/img/birds/skowronek-nest.jpg",
+  "license": "CC BY 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_(AM_LB12827-1).jpg",
+  "title": "File:Alauda arvensis (AM LB12827-1).jpg"
+ },
+ "skowronek.sound": {
+  "author": "Marie-Lan Taÿ Pamart",
+  "file": "assets/audio/birds/skowronek.mp3",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3",
+  "title": "File:Alauda arvensis - Eurasian Skylark XC484052.mp3"
  },
  "smieszka.flight": {
   "author": "Giles Laurent",
