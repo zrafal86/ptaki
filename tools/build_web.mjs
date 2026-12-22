@@ -15,7 +15,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
 const APP = args.includes("--app");
 const OUT = resolve(ROOT, args.find((a) => !a.startsWith("--")) || "www");
-const FILES = ["index.html", "css", "js", "assets/img", "assets/audio", "assets/icons",
+const FILES = ["index.html", "privacy.html", "css", "js", "assets/img", "assets/audio", "assets/icons",
   ...(APP ? [] : ["manifest.webmanifest", "sw.js"])];
 
 rmSync(OUT, { recursive: true, force: true });

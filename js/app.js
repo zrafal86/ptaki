@@ -857,20 +857,8 @@
     offlineStatus();
   }
 
-  // ---------- Aplikacja: bramka dla rodzica ----------
-  // Aplikacje dla dzieci (App Store – Kids, Google Play – Families) nie mogą wypuszczać dziecka
-  // poza aplikację bez sprawdzenia, czy to dorosły.
-  if (NATIVE) {
-    $("#offline-link")?.remove();
-    document.addEventListener("click", (e) => {
-      const a = e.target.closest?.("a[href]");
-      if (!a || !/^https?:/i.test(a.getAttribute("href"))) return;
-      e.preventDefault();
-      const x = 6 + Math.floor(Math.random() * 4), y = 6 + Math.floor(Math.random() * 4);
-      const ans = window.prompt(`Ten link otworzy przeglądarkę.\nPytanie dla rodzica: ile to ${x} × ${y}?`);
-      if (ans !== null && +ans.trim() === x * y) window.open(a.href, "_blank");
-    }, true);
-  }
+  // W aplikacji nie ma strony „Bez zasięgu” (wszystko jest w paczce). Bramka dla rodzica: js/gate.js.
+  if (NATIVE) $("#offline-link")?.remove();
 
   // ---------- Start ----------
   const lv = $("#level");

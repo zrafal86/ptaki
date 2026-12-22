@@ -41,6 +41,9 @@ tools/build_web.mjs                       składa stronę do _site/ (Pages) albo
 manifest.webmanifest, sw.js               aplikacja na telefon (PWA) i działanie bez internetu
 .github/workflows/pages.yml               publikacja na GitHub Pages
 capacitor.config.json, android/, ios/     aplikacja do Google Play i App Store (Capacitor)
+privacy.html                              polityka prywatności (adres dla sklepów, działa też w aplikacji)
+js/gate.js                                bramka dla rodzica przed linkami na zewnątrz (tylko w aplikacji)
+store/                                    teksty do sklepów, odpowiedzi do formularzy, node store/check.mjs
 ```
 
 ## GitHub Pages i telefon (PWA)

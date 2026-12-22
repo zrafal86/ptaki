@@ -6,13 +6,15 @@
  * Zdjęcia i nagrania: najpierw pamięć. Adresy mają ?v=<skrót zawartości> (tools/build_data.py),
  * więc zmieniony plik dostaje nowy adres. Nieaktualne wpisy usuwa strona (js/app.js, pruneMedia).
  */
-const SHELL_CACHE = "shell-v1";
+const SHELL_CACHE = "shell-v2";
 const MEDIA_CACHE = "media-v1"; // ta sama nazwa jest w js/app.js
 const SHELL = [
   "./",
   "index.html",
+  "privacy.html",
   "css/style.css",
   "js/app.js",
+  "js/gate.js",
   "js/data.js",
   "manifest.webmanifest",
   "assets/icons/icon-192.png",

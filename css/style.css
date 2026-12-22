@@ -90,6 +90,8 @@ button, select { font: inherit; color: inherit; }
 
 main { max-width: 1200px; margin: 0 auto; padding: 18px clamp(12px, 3vw, 28px) 40px; outline: none; }
 main { padding-left: calc(clamp(12px, 3vw, 28px) + var(--sal)); padding-right: calc(clamp(12px, 3vw, 28px) + var(--sar)); }
+/* strona bez nagłówka (privacy.html): treść poniżej paska stanu */
+body > main:first-child { padding-top: calc(18px + var(--sat)); }
 .foot { text-align: center; color: var(--muted); font-size: 14px; padding: 24px 12px calc(40px + var(--sab)); }
 .foot p { margin: 6px 0 0; font-size: 12px; }
 
