@@ -4,7 +4,11 @@
 //   node scripts/build.mjs                      strona i Android (APK debug)
 //   node scripts/build.mjs web                  tylko strona → _site/
 //   node scripts/build.mjs android              tylko Android → APK debug
-//   node scripts/build.mjs android --release    AAB i APK release (niepodpisane)
+//   node scripts/build.mjs android --release    podpisane AAB i APK release
+//   node scripts/build.mjs android --install    dodatkowo instaluje APK na podłączonym telefonie
+//
+// Klucze są w android/keystore/. Hasło do klucza release: zmienna PTAKI_KEYSTORE_PASSWORD
+// albo android/keystore.properties (password=...), poza repozytorium.
 //
 // JDK 21+ i Android SDK są wyszukiwane w typowych miejscach, gdy JAVA_HOME lub ANDROID_HOME
 // nie są ustawione albo wskazują na coś nieodpowiedniego.
@@ -18,7 +22,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const ANDROID = join(ROOT, "android");
 const WIN = process.platform === "win32";
 const MIN_JDK = 21; // android/app/capacitor.build.gradle: JavaVersion.VERSION_21
-const USAGE = "Użycie: node scripts/build.mjs [web|android|all] [--release]";
+const USAGE = "Użycie: node scripts/build.mjs [web|android|all] [--release] [--install]";
 
 function fail(msg) {
   console.error(`\nBłąd: ${msg}`);
@@ -79,7 +83,14 @@ function buildWeb() {
   return [join(ROOT, "_site")];
 }
 
-function buildAndroid(release) {
+function checkReleasePassword() {
+  const props = join(ANDROID, "keystore.properties");
+  if (process.env.PTAKI_KEYSTORE_PASSWORD) return;
+  if (existsSync(props) && /^password=\S/m.test(readFileSync(props, "utf8"))) return;
+  fail("brak hasła do klucza release. Ustaw PTAKI_KEYSTORE_PASSWORD albo wpisz password=... do android/keystore.properties.");
+}
+
+function buildAndroid(release, install) {
   const env = { ...process.env, JAVA_HOME: findJdk(), ANDROID_HOME: findSdk() };
   delete env.ANDROID_SDK_ROOT; // sprzeczne wartości obu zmiennych zatrzymują Gradle
   console.log(`JDK: ${env.JAVA_HOME}\nAndroid SDK: ${env.ANDROID_HOME}`);
@@ -94,9 +105,9 @@ function buildAndroid(release) {
     { cwd: ANDROID, env, shell: WIN });
 
   const out = join(ANDROID, "app", "build", "outputs");
-  return release
-    ? [join(out, "bundle/release/app-release.aab"), join(out, "apk/release/app-release-unsigned.apk")]
-    : [join(out, "apk/debug/app-debug.apk")];
+  const apk = join(out, release ? "apk/release/app-release.apk" : "apk/debug/app-debug.apk");
+  if (install) run(join(env.ANDROID_HOME, "platform-tools", WIN ? "adb.exe" : "adb"), ["install", "-r", apk]);
+  return release ? [join(out, "bundle/release/app-release.aab"), apk] : [apk];
 }
 
 const args = process.argv.slice(2);
@@ -105,13 +116,15 @@ if (args.includes("--help") || args.includes("-h")) {
   process.exit(0);
 }
 const release = args.includes("--release");
-const [target = "all", ...extra] = args.filter((a) => a !== "--release");
+const install = args.includes("--install");
+const [target = "all", ...extra] = args.filter((a) => a !== "--release" && a !== "--install");
 if (!["web", "android", "all"].includes(target) || extra.length) fail(`nieznane argumenty.\n${USAGE}`);
-if (release && target === "web") fail(`--release dotyczy tylko Androida.\n${USAGE}`);
+if ((release || install) && target === "web") fail(`--release i --install dotyczą tylko Androida.\n${USAGE}`);
+if (release) checkReleasePassword();
 
 const outputs = [
   ...(target !== "android" ? buildWeb() : []),
-  ...(target !== "web" ? buildAndroid(release) : []),
+  ...(target !== "web" ? buildAndroid(release, install) : []),
 ];
 
 console.log("\nGotowe:");
@@ -120,4 +133,3 @@ for (const path of outputs) {
   const s = statSync(path);
   console.log(`  ${path}${s.isFile() ? ` (${(s.size / 1e6).toFixed(1)} MB)` : ""}`);
 }
-if (release) console.log("Pliki release są niepodpisane; przed wysłaniem do Google Play trzeba je podpisać.");

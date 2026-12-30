@@ -7,6 +7,15 @@ def junitVersion = rootProject.ext.junitVersion
 def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
+// Klucze są w repozytorium (android/keystore/), hasło do klucza release nie: pochodzi ze zmiennej
+// PTAKI_KEYSTORE_PASSWORD albo z android/keystore.properties (plik ignorowany przez git).
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('keystore.properties')
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+def releasePassword = System.getenv('PTAKI_KEYSTORE_PASSWORD') ?: keystoreProperties['password']
+
 android {
     namespace = "pl.inzordaz.rafal.ptaki"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -22,8 +31,27 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        debug {
+            storeFile rootProject.file('keystore/debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+        if (releasePassword) {
+            release {
+                storeFile rootProject.file('keystore/release.keystore')
+                storePassword releasePassword
+                keyAlias 'ptaki'
+                keyPassword releasePassword
+            }
+        }
+    }
     buildTypes {
         release {
+            if (releasePassword) {
+                signingConfig signingConfigs.release
+            }
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

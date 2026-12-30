@@ -124,8 +124,15 @@ uruchomieniu instaluje zależności npm):
 node scripts/build.mjs                     # strona (_site/) i APK debug
 node scripts/build.mjs web                 # tylko strona
 node scripts/build.mjs android             # tylko APK debug
-node scripts/build.mjs android --release   # AAB i APK release, niepodpisane
+node scripts/build.mjs android --release   # podpisane AAB i APK release
+node scripts/build.mjs android --install   # APK debug i instalacja na podłączonym telefonie
 ```
+
+Skróty: `npm run android:debug`, `android:release`, `android:install`.
+
+Klucze do podpisywania są w `android/keystore/`. Klucz debug ma standardowe hasło `android`. Hasła do
+klucza release nie ma w repozytorium: skrypt bierze je ze zmiennej `PTAKI_KEYSTORE_PASSWORD` albo
+z pliku `android/keystore.properties` (`password=...`), którego git nie śledzi.
 
 Różnice w aplikacji (`js/app.js`, `NATIVE`):
 

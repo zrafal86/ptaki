@@ -9,6 +9,9 @@
     "build:web": "node tools/build_web.mjs www --app",
     "sync": "npm run build:web && cap sync",
     "android": "npm run sync && cap open android",
+    "android:debug": "node scripts/build.mjs android",
+    "android:release": "node scripts/build.mjs android --release",
+    "android:install": "node scripts/build.mjs android --install",
     "ios": "npm run sync && cap open ios",
     "assets": "capacitor-assets generate --android --ios --assetPath resources --iconBackgroundColor '#2f6b3a' --iconBackgroundColorDark '#2f6b3a' --splashBackgroundColor '#f5f1e6' --splashBackgroundColorDark '#f5f1e6'"
   },
