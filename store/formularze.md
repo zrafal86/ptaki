@@ -3,7 +3,8 @@
 Stan aplikacji, na którym opierają się odpowiedzi (sprawdź ponownie, jeśli coś się zmieni):
 brak kont, reklam, analityki, zakupów i zewnętrznych SDK; postępy tylko na urządzeniu
 (`localStorage` i `@capacitor/preferences`); żadnych żądań sieciowych w aplikacji; linki na zewnątrz
-za bramką dla rodzica (`js/gate.js`); uprawnienia Androida: tylko `INTERNET` (domyślne w Capacitorze).
+za bramką dla rodzica (`js/gate.js`); uprawnienia Androida: tylko `INTERNET` (domyślne w Capacitorze);
+kopia zapasowa Androida wyłączona (`allowBackup="false"`), żeby postępy nie trafiały na Dysk Google.
 
 ## Google Play Console
 
@@ -31,6 +32,7 @@ Grafiki do Google Play (gotowe):
   też jako tablet 7".
 
 Nowe konto osobiste: przed publikacją dla wszystkich **zamknięty test z co najmniej 12 testerami przez 14 dni**.
+Kolejne kroki i wiadomość do testerów: [test-zamkniety.md](test-zamkniety.md).
 
 ## App Store Connect
 

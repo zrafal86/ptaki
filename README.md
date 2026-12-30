@@ -159,6 +159,8 @@ Ustawienia w Settings → Secrets and variables → Actions:
 Pierwsze AAB trzeba wysłać ręcznie w Play Console. Dopóki aplikacja ma tam stan „Wersja robocza”,
 Google przyjmuje z API tylko wydania `draft`.
 
+Test zamknięty (12 testerów przez 14 dni) krok po kroku: [store/test-zamkniety.md](store/test-zamkniety.md).
+
 Różnice w aplikacji (`js/app.js`, `NATIVE`):
 
 - czytanie na głos przez wtyczkę `@capacitor-community/text-to-speech` (WebView Androida nie ma
