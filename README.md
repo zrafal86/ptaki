@@ -38,6 +38,7 @@ tools/contact_sheet.py                    plansze kontrolne do przeglądu zdję�
 tools/preview_alts.py                     plansze z alternatywami dla wskazanych slotów
 tools/make_icons.py                       ikony (assets/icons) i źródła ikon aplikacji (resources/)
 scripts/build.mjs                         buduje stronę i aplikację na Androida jednym poleceniem
+scripts/key_fingerprint.mjs               wypisuje odcisk SHA-256 klucza release
 tools/build_web.mjs                       składa stronę do _site/ (Pages) albo www/ (aplikacja, --app)
 manifest.webmanifest, sw.js               aplikacja na telefon (PWA) i działanie bez internetu
 .github/workflows/pages.yml               publikacja na GitHub Pages
@@ -133,6 +134,7 @@ Skróty: `npm run android:debug`, `android:release`, `android:install`.
 Klucze do podpisywania są w `android/keystore/`. Klucz debug ma standardowe hasło `android`. Hasła do
 klucza release nie ma w repozytorium: skrypt bierze je ze zmiennej `PTAKI_KEYSTORE_PASSWORD` albo
 z pliku `android/keystore.properties` (`password=...`), którego git nie śledzi.
+Odcisk SHA-256 klucza release wypisuje `node scripts/key_fingerprint.mjs`.
 
 ### Wydanie do testów w Google Play
 
