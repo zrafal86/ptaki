@@ -1,0 +1,74 @@
+name: Android → Google Play
+
+# Tag vX.Y.Z buduje podpisaną aplikację i wysyła ją do testów w Google Play.
+# Uruchomienie ręczne tylko buduje (najnowsza wersja z CHANGELOG.md), bez wysyłania.
+on:
+  push:
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Opis zmian z CHANGELOG.md
+        id: notes
+        env:
+          TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+        run: node scripts/release_notes.mjs ${TAG:+"$TAG"} --out "$RUNNER_TEMP/whatsnew"
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Zbuduj podpisane AAB i APK
+        env:
+          PTAKI_KEYSTORE_PASSWORD: ${{ secrets.PTAKI_KEYSTORE_PASSWORD }}
+          PTAKI_VERSION_NAME: ${{ steps.notes.outputs.version }}
+        run: |
+          # Google Play wymaga coraz wyższego numeru; 100 zostawia miejsce na wersje wysłane ręcznie.
+          export PTAKI_VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
+          echo "Wersja $PTAKI_VERSION_NAME ($PTAKI_VERSION_CODE)" | tee -a "$GITHUB_STEP_SUMMARY"
+          node scripts/build.mjs android --release
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ptaki-${{ steps.notes.outputs.version }}
+          path: |
+            android/app/build/outputs/bundle/release/app-release.aab
+            android/app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      # Cudza akcja dostaje klucz do Google Play, dlatego jest przypięta do konkretnego commita.
+      - name: Wyślij do Google Play
+        if: github.event_name == 'push' && github.ref_type == 'tag'
+        uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5 # v1.1.5
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: pl.inzordaz.rafal.ptaki
+          releaseFiles: android/app/build/outputs/bundle/release/app-release.aab
+          releaseName: ${{ steps.notes.outputs.version }}
+          # internal = testy wewnętrzne, alpha = testy zamknięte
+          track: ${{ vars.PLAY_TRACK || 'internal' }}
+          # draft jest potrzebny, dopóki aplikacja w Play Console ma stan „Wersja robocza”
+          status: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
+          whatsNewDirectory: ${{ runner.temp }}/whatsnew

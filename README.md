@@ -134,6 +134,29 @@ Klucze do podpisywania są w `android/keystore/`. Klucz debug ma standardowe has
 klucza release nie ma w repozytorium: skrypt bierze je ze zmiennej `PTAKI_KEYSTORE_PASSWORD` albo
 z pliku `android/keystore.properties` (`password=...`), którego git nie śledzi.
 
+### Wydanie do testów w Google Play
+
+`.github/workflows/android.yml` po wypchnięciu tagu `vX.Y.Z` buduje podpisane AAB i wysyła je do testów
+wewnętrznych razem z opisem zmian. Kolejność:
+
+1. dopisz na górze `CHANGELOG.md` sekcję `## 1.1.0` (najwyżej 500 znaków) i sprawdź ją: `node scripts/release_notes.mjs`;
+2. zrób commit, a potem `git tag v1.1.0 && git push origin main v1.1.0`.
+
+Nazwa wersji pochodzi z tagu, a `versionCode` to 100 + numer uruchomienia workflow. Uruchomienie ręczne
+(Actions → Run workflow) tylko buduje i zostawia pliki do pobrania.
+
+Ustawienia w Settings → Secrets and variables → Actions:
+
+| Nazwa | Rodzaj | Wartość |
+|---|---|---|
+| `PTAKI_KEYSTORE_PASSWORD` | secret | hasło do klucza release |
+| `PLAY_SERVICE_ACCOUNT_JSON` | secret | cały plik JSON klucza konta usługi z Google Cloud |
+| `PLAY_TRACK` | variable, opcjonalna | `internal` (domyślnie) albo `alpha` (testy zamknięte) |
+| `PLAY_RELEASE_STATUS` | variable, opcjonalna | `completed` (domyślnie) albo `draft` |
+
+Pierwsze AAB trzeba wysłać ręcznie w Play Console. Dopóki aplikacja ma tam stan „Wersja robocza”,
+Google przyjmuje z API tylko wydania `draft`.
+
 Różnice w aplikacji (`js/app.js`, `NATIVE`):
 
 - czytanie na głos przez wtyczkę `@capacitor-community/text-to-speech` (WebView Androida nie ma
