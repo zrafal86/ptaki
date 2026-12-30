@@ -5,6 +5,7 @@
   "description": "Mały Przyrodnik Pomorza – strona (GitHub Pages) i aplikacja na Androida i iOS (Capacitor)",
   "type": "module",
   "scripts": {
+    "build": "node scripts/build.mjs",
     "build:web": "node tools/build_web.mjs www --app",
     "sync": "npm run build:web && cap sync",
     "android": "npm run sync && cap open android",

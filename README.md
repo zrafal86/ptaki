@@ -37,6 +37,7 @@ tools/build_data.py                       składanie js/data.js
 tools/contact_sheet.py                    plansze kontrolne do przeglądu zdjęć
 tools/preview_alts.py                     plansze z alternatywami dla wskazanych slotów
 tools/make_icons.py                       ikony (assets/icons) i źródła ikon aplikacji (resources/)
+scripts/build.mjs                         buduje stronę i aplikację na Androida jednym poleceniem
 tools/build_web.mjs                       składa stronę do _site/ (Pages) albo www/ (aplikacja, --app)
 manifest.webmanifest, sw.js               aplikacja na telefon (PWA) i działanie bez internetu
 .github/workflows/pages.yml               publikacja na GitHub Pages
@@ -115,6 +116,16 @@ npm run assets      # ikony i ekran startowy z resources/ (po zmianie tools/make
 ```
 
 Po każdej zmianie strony lub mediów trzeba uruchomić `npm run sync`.
+
+Budowanie bez otwierania Android Studio (skrypt sam znajduje JDK 21+ i Android SDK, a przy pierwszym
+uruchomieniu instaluje zależności npm):
+
+```bash
+node scripts/build.mjs                     # strona (_site/) i APK debug
+node scripts/build.mjs web                 # tylko strona
+node scripts/build.mjs android             # tylko APK debug
+node scripts/build.mjs android --release   # AAB i APK release, niepodpisane
+```
 
 Różnice w aplikacji (`js/app.js`, `NATIVE`):
 
